@@ -1,0 +1,46 @@
+name: Pull Open FI$Cal data
+
+# Downloads Open FI$Cal department spending files and commits small aggregates
+# to data/open-fiscal/, so California Counts posts can be written and checked
+# from figures in the repo. Fetch only: no API keys, no model calls.
+#
+# To pull more departments, add rows to data/open-fiscal/request.csv and push
+# (on any branch), or run this workflow by hand from the Actions tab.
+
+on:
+  push:
+    paths:
+      - "data/open-fiscal/request.csv"
+      - "scripts/open_fiscal/**"
+      - ".github/workflows/open-fiscal-pull.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: open-fiscal-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pandas openpyxl
+      - name: Find download links
+        run: python scripts/open_fiscal/discover.py
+      - name: Download and aggregate requested departments
+        run: python scripts/open_fiscal/pull.py
+      - name: Commit results
+        run: |
+          git config user.name "open-fiscal-pull"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/open-fiscal
+          git diff --cached --quiet && { echo "nothing new"; exit 0; }
+          git commit -m "open-fiscal-pull: discovery and department aggregates"
+          git push

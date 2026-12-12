@@ -1,5 +1,14 @@
 name: Deploy to GitHub Pages
 
+# Builds the Quartz garden at the repo root (content/) and deploys it.
+# The Jekyll build that used to run here was removed in PR #34, which replaced
+# the Jekyll site with Quartz, so every run since 2026-04-07 failed at that step.
+#
+# One-time setting this needs: Settings > Pages > Build and deployment >
+# Source = "GitHub Actions". With the old "Deploy from a branch" source, GitHub
+# keeps running its own Jekyll build ("pages build and deployment"), which also
+# fails now that the repo has no Jekyll site.
+
 on:
   push:
     branches: [master]
@@ -21,48 +30,27 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
         with:
-          fetch-depth: 1
+          fetch-depth: 0 # Quartz reads git history for page dates
 
-      # --- Build Jekyll (main site) ---
-      - name: Setup Ruby
-        uses: ruby/setup-ruby@v1
-        with:
-          ruby-version: "3.1"
-          bundler-cache: true
-
-      - name: Build Jekyll site
-        run: bundle exec jekyll build --destination ./_site
-        env:
-          JEKYLL_ENV: production
-
-      # --- Build Quartz (California Counts) ---
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
           node-version: "22"
+          cache: npm
 
-      - name: Install Quartz dependencies
-        working-directory: ./california-counts
+      - name: Install dependencies
         run: npm ci
 
       - name: Build Quartz site
-        working-directory: ./california-counts
         run: npx quartz build
 
-      # --- Combine outputs ---
-      - name: Copy Quartz output into Jekyll output
-        run: |
-          mkdir -p ./_site/california-counts
-          cp -r ./california-counts/public/* ./_site/california-counts/
-
-      # --- Deploy ---
       - name: Setup Pages
-        uses: actions/configure-pages@v4
+        uses: actions/configure-pages@v5
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ./_site
+          path: ./public
 
   deploy:
     environment:
