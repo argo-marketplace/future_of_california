@@ -1,0 +1,192 @@
+fiscal_year_begin,account_sub_category,sum,count
+2019,"Deductions (Trust, Agency, Fee",375994726.43,10
+2019,External,43958860.39,1413
+2019,Other Special Items of Expense,32550970.62,296
+2019,Civil Service Employees,27020790.14,3230
+2019,Departmental Services,8993530.65,1396
+2019,Retirment Benefits,8080897.72,1585
+2019,"Overtime, Holiday & Other",4367444.07,1558
+2019,Training,3332676.25,398
+2019,Facilities Operation,2966403.22,2101
+2019,General Benefits,2462779.11,8342
+2019,Interdepartmental,1719253.62,2349
+2019,Consolidated Data Centers,1441054.34,160
+2019,Information Technology,1290042.87,2686
+2019,Other Items of Expense,921878.79,20118
+2019,Equipment,473538.53,789
+2019,General Expense,205949.58,2766
+2019,Communications - Other,205195.69,1955
+2019,In-State Travel,151125.31,4166
+2019,Printing,83823.23,1391
+2019,Insurance,25448.94,31
+2019,Delivery Services,14269.50,69
+2019,Special Adjustments,4900.00,11
+2019,Postage,4454.16,19
+2019,Out-of-State Travel,1565.07,26
+2019,Communications - Central,1106.80,52
+2019,Personal Services - Other,-0.00,37
+2019,Unappropriated Expenses,-25614.21,274
+2019,Internal Cost Recovery,-8996503.76,78
+2020,"Deductions (Trust, Agency, Fee",407595299.24,14
+2020,External,38188844.82,1253
+2020,Other Special Items of Expense,31000277.65,328
+2020,Civil Service Employees,26148610.69,2498
+2020,Departmental Services,9308633.55,1757
+2020,Retirment Benefits,7111462.56,1127
+2020,"Overtime, Holiday & Other",4445931.83,986
+2020,Facilities Operation,2808468.75,1339
+2020,General Benefits,2342158.44,6579
+2020,Information Technology,1960122.08,2999
+2020,Consolidated Data Centers,1262596.52,511
+2020,Training,1199087.45,237
+2020,Interdepartmental,1098673.87,2029
+2020,Equipment,430711.04,480
+2020,Communications - Other,213475.82,1449
+2020,General Expense,130951.27,1663
+2020,Intangible Assets,84000.00,3
+2020,Printing,61155.99,934
+2020,In-State Travel,28348.19,763
+2020,Delivery Services,19050.00,80
+2020,Insurance,8759.83,46
+2020,Postage,3832.52,45
+2020,Communications - Central,75.00,106
+2020,Special Adjustments,0.00,12
+2020,Vehicle Ops excl Insur & Depr,0.00,4
+2020,Unappropriated Expenses,-11773.67,80
+2020,Other Items of Expense,-1012904.34,10946
+2020,Internal Cost Recovery,-9291078.59,84
+2021,"Deductions (Trust, Agency, Fee",477634497.42,6
+2021,External,36470899.25,1436
+2021,Civil Service Employees,31472590.28,2735
+2021,Other Special Items of Expense,27144185.52,222
+2021,Departmental Services,10615661.12,2109
+2021,Retirment Benefits,8469702.84,1188
+2021,"Overtime, Holiday & Other",4290706.95,1023
+2021,General Benefits,3550357.55,7359
+2021,Training,2986130.62,381
+2021,Facilities Operation,2657626.62,1274
+2021,Information Technology,1906955.52,2628
+2021,Interdepartmental,1694022.60,2334
+2021,Consolidated Data Centers,1470876.89,939
+2021,Other Items of Expense,1015407.07,7742
+2021,Equipment,329076.32,779
+2021,General Expense,195409.06,1828
+2021,Communications - Other,190702.53,1874
+2021,Printing,94219.91,1324
+2021,In-State Travel,39065.81,292
+2021,Postage,12570.98,40
+2021,Delivery Services,12042.00,80
+2021,Insurance,11238.58,42
+2021,Personal Services - Other,0.00,71
+2021,Unappropriated Expenses,-31673.77,184
+2021,Special Adjustments,-475474.68,111
+2021,Internal Cost Recovery,-10631762.86,110
+2022,"Deductions (Trust, Agency, Fee",479664336.44,6
+2022,Other Special Items of Expense,43694251.44,704
+2022,Civil Service Employees,32689312.32,2587
+2022,External,26216861.09,955
+2022,Departmental Services,13550923.17,1994
+2022,Retirment Benefits,9815493.12,1130
+2022,Information Technology,4987911.35,2239
+2022,"Overtime, Holiday & Other",4562359.99,1173
+2022,Training,3124601.83,214
+2022,General Benefits,2935452.54,7588
+2022,Interdepartmental,2344847.76,2390
+2022,Facilities Operation,2129710.81,821
+2022,Consolidated Data Centers,1553931.95,929
+2022,Equipment,364054.14,765
+2022,General Expense,343938.76,1495
+2022,Communications - Other,240153.92,1797
+2022,Printing,74576.84,1226
+2022,In-State Travel,53834.85,649
+2022,Delivery Services,15257.00,70
+2022,Special Adjustments,11860.24,44
+2022,Insurance,8772.58,26
+2022,Out-of-State Travel,5283.80,31
+2022,Other Items of Expense,5192.07,7824
+2022,Postage,3101.01,29
+2022,Utilities,2718.75,4
+2022,Unappropriated Expenses,-47783.11,43
+2022,Internal Cost Recovery,-13535815.63,119
+2023,"Deductions (Trust, Agency, Fee",552658236.55,8
+2023,Other Special Items of Expense,51545546.31,601
+2023,Civil Service Employees,39433649.73,3646
+2023,External,19227646.29,994
+2023,Departmental Services,17251210.10,2480
+2023,Retirment Benefits,12091672.77,1254
+2023,"Overtime, Holiday & Other",5770862.12,1234
+2023,General Benefits,4124600.32,10189
+2023,Interdepartmental,3654586.66,3039
+2023,Training,3570317.86,208
+2023,Facilities Operation,3473717.29,1078
+2023,Information Technology,3030804.80,2533
+2023,Consolidated Data Centers,2008111.33,1206
+2023,Equipment,943365.66,999
+2023,General Expense,308229.82,1286
+2023,Communications - Other,260243.06,2318
+2023,Printing,104591.64,1440
+2023,In-State Travel,59985.27,585
+2023,Delivery Services,15947.00,57
+2023,Other Items of Expense,14685.30,7754
+2023,Postage,13093.44,40
+2023,Insurance,7668.00,18
+2023,Other Tangible Assets,3447.13,15
+2023,Out-of-State Travel,1305.54,36
+2023,Unappropriated Expenses,-4496.35,57
+2023,Internal Cost Recovery,-17488870.48,202
+2024,"Deductions (Trust, Agency, Fee",627192882.80,8
+2024,Other Special Items of Expense,57703862.17,554
+2024,Civil Service Employees,42928593.76,3865
+2024,Departmental Services,20331773.55,3773
+2024,External,19661919.78,1964
+2024,Retirment Benefits,10796954.30,1477
+2024,"Overtime, Holiday & Other",6541352.00,1290
+2024,General Benefits,4977797.01,12263
+2024,Interdepartmental,4826547.14,2993
+2024,Facilities Operation,4270295.71,1522
+2024,Information Technology,3421255.02,3077
+2024,Training,2908508.00,200
+2024,,2372834.30,380
+2024,Consolidated Data Centers,1624654.09,1503
+2024,General Expense,586522.85,1821
+2024,Equipment,214948.06,844
+2024,Printing,164142.76,765
+2024,Communications - Other,128244.19,3819
+2024,In-State Travel,115003.15,1354
+2024,Other Items of Expense,46756.48,8615
+2024,Insurance,24049.72,31
+2024,Delivery Services,20996.00,61
+2024,Postage,10204.70,44
+2024,Out-of-State Travel,1044.38,18
+2024,Other Tangible Assets,1037.92,32
+2024,Unappropriated Expenses,-25221.83,66
+2024,Special Adjustments,-2016524.92,135
+2024,Internal Cost Recovery,-20383148.56,187
+2025,"Deductions (Trust, Agency, Fee",713556128.33,7
+2025,Other Special Items of Expense,65313032.60,582
+2025,Civil Service Employees,43995100.67,5403
+2025,Departmental Services,19798038.32,3674
+2025,External,18987902.53,1830
+2025,Retirment Benefits,13153399.88,2809
+2025,"Overtime, Holiday & Other",7005057.00,2435
+2025,General Benefits,4181373.59,16021
+2025,Facilities Operation,3510478.80,1851
+2025,,2934959.87,1896
+2025,Training,2694037.89,219
+2025,Consolidated Data Centers,1926166.38,1657
+2025,Information Technology,1281556.61,1828
+2025,Special Adjustments,1224524.92,165
+2025,Interdepartmental,907788.67,2892
+2025,Equipment,230909.21,661
+2025,General Expense,164663.24,1813
+2025,Communications - Other,146331.25,3251
+2025,Printing,113721.97,579
+2025,In-State Travel,102635.08,1771
+2025,Other Items of Expense,18663.28,7780
+2025,Delivery Services,18084.00,61
+2025,Capital Asset Construction,10524.79,4
+2025,Postage,4674.69,25
+2025,Insurance,2265.98,19
+2025,Out-of-State Travel,2139.28,47
+2025,Unappropriated Expenses,-2312.53,354
+2025,Internal Cost Recovery,-19828222.48,199

@@ -1,0 +1,157 @@
+fiscal_year_begin,account_category_1,sum,count
+2019,Salaries & Wages,319170622.12,86956
+2019,Staff Benefits,152756149.07,214935
+2019,Facilities Operation,46192355.38,30985
+2019,Consulting & Professional Svcs,29607086.01,17608
+2019,Consolidated Data Centers,10556472.65,567
+2019,Other Items of Expense,8952801.91,36624
+2019,Information Technology,8918122.13,15768
+2019,Non-Capital Asset Purchases,7891227.49,16179
+2019,Travel,6687673.54,129741
+2019,Communications,4290359.89,40569
+2019,Postage,2353328.73,12093
+2019,"Deductions (Trust, Agency, Fee",1641648.89,14
+2019,General Expense,1268766.30,16953
+2019,Capital Asset Purchases,1214888.85,935
+2019,Printing,512828.79,4746
+2019,Training,503762.39,7262
+2019,Utilities,172910.15,3412
+2019,Insurance,46121.54,376
+2019,Departmental Services,313.51,1
+2019,Capital Asset Construction,30.48,35
+2019,Unappropriated Expenses,0.00,86
+2019,Prior Year Adjustments,-0.00,3
+2019,Personal Services - Other,-2149775.04,1499
+2020,Salaries & Wages,309221642.26,92529
+2020,Staff Benefits,140385169.50,228322
+2020,Consulting & Professional Svcs,46900134.20,17141
+2020,Facilities Operation,42600070.22,27193
+2020,Consolidated Data Centers,9808100.18,614
+2020,Other Items of Expense,7477757.43,22060
+2020,Information Technology,7396043.71,11888
+2020,Communications,5453829.62,46045
+2020,Non-Capital Asset Purchases,2856150.87,5747
+2020,Postage,2078909.38,11782
+2020,Personal Services - Other,2033093.18,2499
+2020,"Deductions (Trust, Agency, Fee",1783176.02,10
+2020,General Expense,875819.79,8295
+2020,Capital Asset Purchases,868821.99,724
+2020,Travel,618982.46,13662
+2020,Training,522954.88,5024
+2020,Utilities,266555.26,2296
+2020,Printing,259479.61,2497
+2020,Insurance,21295.52,328
+2020,Departmental Services,700.44,612
+2020,Internal Cost Recovery,0.00,166
+2020,Unappropriated Expenses,-36630.15,259
+2021,Salaries & Wages,340836051.01,69136
+2021,Staff Benefits,162403951.42,205627
+2021,Facilities Operation,46916506.92,24015
+2021,Consulting & Professional Svcs,33568658.44,18904
+2021,Information Technology,7716136.44,8468
+2021,Other Items of Expense,6616046.01,21678
+2021,Consolidated Data Centers,6019156.28,485
+2021,Communications,5584377.91,50115
+2021,Postage,2310204.74,13471
+2021,Non-Capital Asset Purchases,2061741.89,5498
+2021,"Deductions (Trust, Agency, Fee",1172982.56,7
+2021,General Expense,905891.09,9177
+2021,Travel,832793.64,21952
+2021,Training,348422.69,5056
+2021,Printing,293921.55,2322
+2021,Utilities,241247.46,2358
+2021,Capital Asset Purchases,164687.80,319
+2021,Insurance,19713.62,435
+2021,Departmental Services,852.66,511
+2021,Unappropriated Expenses,-81324.89,630
+2021,Personal Services - Other,-186717.08,1172
+2022,Salaries & Wages,347929097.50,65769
+2022,Staff Benefits,177460629.24,201764
+2022,Facilities Operation,29879714.41,10874
+2022,Consulting & Professional Svcs,27907051.65,16602
+2022,Information Technology,8529967.48,7891
+2022,Consolidated Data Centers,7058272.95,524
+2022,Other Items of Expense,5668832.97,27921
+2022,Communications,4329838.76,31418
+2022,Postage,3038698.35,12744
+2022,Non-Capital Asset Purchases,2419505.74,5967
+2022,Travel,2305389.07,43122
+2022,"Deductions (Trust, Agency, Fee",1311204.48,7
+2022,General Expense,1067319.02,8578
+2022,Capital Asset Purchases,1064278.84,352
+2022,Training,568172.11,5572
+2022,Printing,465903.41,1961
+2022,Utilities,268385.32,1990
+2022,Insurance,18914.31,329
+2022,Departmental Services,5203.42,175
+2022,Capital Asset Construction,0.00,99
+2022,Personal Services - Other,-60905.08,1012
+2022,Unappropriated Expenses,-34656851.32,565
+2023,Salaries & Wages,351280093.29,69342
+2023,Staff Benefits,188459999.60,218547
+2023,Facilities Operation,28527468.44,11652
+2023,Consulting & Professional Svcs,27149675.18,18031
+2023,Information Technology,9031728.69,8081
+2023,Consolidated Data Centers,8515454.28,561
+2023,Other Items of Expense,7976379.43,28725
+2023,Capital Asset Purchases,5840978.68,882
+2023,Travel,4220393.99,68109
+2023,Communications,3126776.42,29448
+2023,Postage,2865766.30,12687
+2023,Non-Capital Asset Purchases,1741071.55,4427
+2023,"Deductions (Trust, Agency, Fee",1203230.65,12
+2023,General Expense,1078905.47,6982
+2023,Training,537452.63,4860
+2023,Utilities,323609.03,2095
+2023,Printing,288518.02,1048
+2023,Departmental Services,251573.88,451
+2023,Personal Services - Other,25339.26,299
+2023,Insurance,19657.61,408
+2023,Unappropriated Expenses,-705907.47,518
+2024,Salaries & Wages,362433398.34,67216
+2024,Staff Benefits,177430054.04,230152
+2024,Facilities Operation,34099654.06,8506
+2024,Consulting & Professional Svcs,24972410.22,16037
+2024,Consolidated Data Centers,9102051.14,643
+2024,Information Technology,8578414.37,6448
+2024,Travel,3656832.74,61870
+2024,Other Items of Expense,3168667.84,24975
+2024,Postage,2408017.97,10643
+2024,Non-Capital Asset Purchases,1719749.97,4924
+2024,"Deductions (Trust, Agency, Fee",1347011.86,12
+2024,Communications,923985.51,12844
+2024,General Expense,559075.25,5440
+2024,Printing,492155.50,1284
+2024,Utilities,326311.70,1108
+2024,Training,282850.11,3078
+2024,Capital Asset Purchases,221516.90,220
+2024,Insurance,32666.44,416
+2024,Personal Services - Other,0.00,196
+2024,,0.00,128
+2024,Departmental Services,0.00,229
+2024,Debt Service,0.00,3
+2024,Other Special Items of Expense,0.00,2
+2024,Unappropriated Expenses,-1357345.27,287
+2025,Salaries & Wages,358890483.49,75864
+2025,Staff Benefits,188999490.79,243643
+2025,Facilities Operation,39342900.74,8735
+2025,Consulting & Professional Svcs,21398732.11,17421
+2025,Information Technology,11757987.59,7488
+2025,Consolidated Data Centers,6832164.07,580
+2025,Other Items of Expense,5995107.06,28679
+2025,Travel,4562711.20,63531
+2025,Non-Capital Asset Purchases,3271508.60,5840
+2025,Postage,2576747.40,10613
+2025,Communications,1196189.62,14094
+2025,"Deductions (Trust, Agency, Fee",956717.75,8
+2025,General Expense,707076.80,8012
+2025,Printing,319314.74,1339
+2025,Utilities,252103.67,1095
+2025,Training,203906.23,3777
+2025,Capital Asset Purchases,88170.78,254
+2025,Insurance,21264.98,380
+2025,,1806.61,133
+2025,Departmental Services,1305.23,154
+2025,Personal Services - Other,-0.00,243
+2025,Unappropriated Expenses,-322490.02,608
+2025,Other Special Items of Expense,-653000.00,9

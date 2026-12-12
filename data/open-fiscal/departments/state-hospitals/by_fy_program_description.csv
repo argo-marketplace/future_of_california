@@ -1,0 +1,125 @@
+fiscal_year_begin,program_description,sum,count
+2019,Patton,386487393.85,55955
+2019,Napa,374946879.24,74732
+2019,Coalinga,328957985.55,67151
+2019,Atascadero,289983844.49,45766
+2019,Metropolitan,253826650.46,39197
+2019,Unscheduled Items of Approp,170202622.78,288
+2019,,92758365.13,47337
+2019,Hospital Administration,90109804.56,5118
+2019,Headquarters Administration,47202624.85,8809
+2019,Jail Based Competency Treatmnt,31640145.98,558
+2019,Other Contracted Services,27074362.22,160
+2019,Conditional Release Program,26202731.19,901
+2019,"Admission, Eval, Stabilization",19039161.20,110
+2019,In-Patient Services,8905194.40,8885
+2019,CRP-Sexually Violent Predators,5812639.92,330
+2019,State Hospital Police Academy,383928.52,80
+2019,Program Administration,277747.52,65
+2019,Conditional Release,-6681.61,17
+2020,Patton,389063856.28,44591
+2020,Napa,375398221.57,51598
+2020,Coalinga,327310761.11,50455
+2020,Atascadero,286643441.51,28797
+2020,Metropolitan,264369550.60,31662
+2020,Unscheduled Items of Approp,166993010.40,198
+2020,Hospital Administration,100840258.21,5795
+2020,Headquarters Administration,87038454.32,6727
+2020,Jail Based Competency Treatmnt,54865300.77,544
+2020,Other Contracted Services,54086285.69,351
+2020,,44571935.86,50970
+2020,Conditional Release Program,30870595.06,661
+2020,"Admission, Eval, Stabilization",10062523.82,99
+2020,CRP-Sexually Violent Predators,7275459.90,325
+2020,State Hospital Police Academy,177481.53,73
+2020,Program Administration,0.00,9
+2020,In-Patient Services,0.00,466
+2021,Patton,438633056.40,55942
+2021,Napa,403674951.53,66210
+2021,Atascadero,361543153.62,50725
+2021,Coalinga,356873398.32,77833
+2021,Metropolitan,320212172.10,126702
+2021,Unscheduled Items of Approp,162113222.39,162
+2021,Hospital Administration,96130678.79,4351
+2021,Headquarters Administration,72601614.52,7087
+2021,Jail Based Competency Treatmnt,63562173.57,614
+2021,,63548971.44,44696
+2021,Other Contracted Services,45614878.40,260
+2021,Conditional Release Program,38577830.43,986
+2021,CRP-Sexually Violent Predators,7438618.51,315
+2021,"Admission, Eval, Stabilization",5226435.45,95
+2021,State Hospital Police Academy,277370.04,94
+2021,In-Patient Services,0.00,4
+2022,Patton,457332294.25,81014
+2022,Napa,419948107.06,83564
+2022,Coalinga,387784774.18,119964
+2022,Atascadero,347166048.06,61295
+2022,Metropolitan,321489942.44,171805
+2022,Unscheduled Items of Approp,162921193.68,164
+2022,Hospital Administration,128828767.22,3885
+2022,Jail Based Treatment Programs,77311903.33,595
+2022,Headquarters Administration,66137427.52,7422
+2022,Other Contracted Services,60651112.41,259
+2022,Conditional Release Program,51568443.19,844
+2022,,49021760.94,107725
+2022,Community Based IST Programs,45749897.84,361
+2022,Offender with Mental Disorder,16638428.56,851
+2022,Incompetent Stand Trial Srvcs,13673815.02,1071
+2022,CRP-Sexually Violent Predators,9872306.67,262
+2022,Jail Based Competency Treatmnt,4851178.61,84
+2022,State Hospital Police Academy,214699.83,103
+2022,"Admission, Eval, Stabilization",-409.73,6
+2023,Patton,473722485.14,60444
+2023,Napa,460092566.40,59555
+2023,Coalinga,420802741.54,79535
+2023,Metropolitan,366104244.58,57310
+2023,Atascadero,343322467.60,31849
+2023,Community Based IST Programs,173565117.00,487
+2023,Unscheduled Items of Approp,153530525.14,169
+2023,Jail Based Treatment Programs,131919077.07,686
+2023,Hospital Administration,122843058.56,3845
+2023,Headquarters Administration,83610915.27,7942
+2023,Conditional Release Program,63200108.38,941
+2023,,35319689.56,48263
+2023,Other Contracted Services,31033005.19,216
+2023,Offender with Mental Disorder,19576762.25,1033
+2023,Incompetent Stand Trial Srvcs,16328340.87,983
+2023,CRP-Sexually Violent Predators,10278242.21,285
+2023,Jail Based Competency Treatmnt,382212.12,42
+2023,State Hospital Police Academy,296873.11,84
+2024,Patton,490488363.67,96032
+2024,Napa,453522858.53,61643
+2024,Coalinga,429335720.52,55929
+2024,Metropolitan,356836348.79,108158
+2024,Atascadero,346968064.70,31812
+2024,Hospital Administration,163907731.24,6100
+2024,Unscheduled Items of Approp,151667813.11,131
+2024,Community Based IST Programs,115665064.36,591
+2024,Jail Based Treatment Programs,98995231.64,731
+2024,Other Contracted Services,84157911.17,207
+2024,Headquarters Administration,84070941.81,8338
+2024,Conditional Release Program,66384788.61,813
+2024,,40210598.76,34057
+2024,Offender with Mental Disorder,18334120.73,878
+2024,CRP-Sexually Violent Predators,13347243.37,388
+2024,Jail Based Competency Treatmnt,11491741.53,23
+2024,Incompetent Stand Trial Srvcs,2866291.08,736
+2024,State Hospital Police Academy,46537.12,19
+2025,Patton,500667229.77,38313
+2025,Napa,472240445.43,54923
+2025,Coalinga,437165263.85,51545
+2025,Metropolitan,404344681.47,34701
+2025,Atascadero,363933421.81,33463
+2025,Community Based IST Programs,224813136.07,598
+2025,Unscheduled Items of Approp,170908908.25,125
+2025,Hospital Administration,167900451.71,6561
+2025,Jail Based Treatment Programs,128764741.14,683
+2025,Headquarters Administration,92793326.83,8975
+2025,,71017528.91,34914
+2025,Conditional Release Program,68939970.99,739
+2025,Other Contracted Services,55403887.75,182
+2025,Offender with Mental Disorder,17575048.50,617
+2025,CRP-Sexually Violent Predators,15259602.35,388
+2025,Incompetent Stand Trial Srvcs,12826953.30,730
+2025,Jail Based Competency Treatmnt,9307760.60,35
+2025,State Hospital Police Academy,280.32,1
