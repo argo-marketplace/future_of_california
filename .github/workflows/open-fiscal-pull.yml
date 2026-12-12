@@ -6,6 +6,7 @@ name: Pull Open FI$Cal data
 #
 # To pull more departments, add rows to data/open-fiscal/request.csv and push
 # (on any branch), or run this workflow by hand from the Actions tab.
+# Departments already pulled are skipped unless their row says refresh=yes.
 
 on:
   push:
@@ -23,24 +24,80 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  pull:
+  plan:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    outputs:
+      todo: ${{ steps.plan.outputs.todo }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install pandas openpyxl
+      - run: pip install pandas
       - name: Find download links
         run: python scripts/open_fiscal/discover.py
-      - name: Download and aggregate requested departments
-        run: python scripts/open_fiscal/pull.py
+      - id: plan
+        run: echo "todo=$(python scripts/open_fiscal/pull.py --plan)" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: discovery
+          path: data/open-fiscal/discovery
+
+  pull:
+    needs: plan
+    if: needs.plan.outputs.todo != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix:
+        dept: ${{ fromJSON(needs.plan.outputs.todo) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: discovery
+          path: data/open-fiscal/discovery
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pandas
+      - name: Pull ${{ matrix.dept.name }}
+        run: python scripts/open_fiscal/pull.py "${{ matrix.dept.bu }}" "${{ matrix.dept.slug }}" "${{ matrix.dept.name }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: dept-${{ matrix.dept.slug }}
+          path: data/open-fiscal/departments/${{ matrix.dept.slug }}
+          if-no-files-found: ignore
+
+  commit:
+    needs: [plan, pull]
+    if: always() && needs.plan.result == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: discovery
+          path: data/open-fiscal/discovery
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: dept-*
+          path: artifacts
       - name: Commit results
         run: |
+          shopt -s nullglob
+          for d in artifacts/dept-*; do
+            slug="${d#artifacts/dept-}"
+            mkdir -p "data/open-fiscal/departments/$slug"
+            cp -r "$d"/. "data/open-fiscal/departments/$slug/"
+          done
           git config user.name "open-fiscal-pull"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/open-fiscal
           git diff --cached --quiet && { echo "nothing new"; exit 0; }
           git commit -m "open-fiscal-pull: discovery and department aggregates"
-          git push
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done
+          exit 1

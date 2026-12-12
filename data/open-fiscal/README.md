@@ -11,6 +11,8 @@ runners and commits small aggregates here.
   with the time it was read. `discovery/pages/` keeps the page text it came from.
 - `departments/<slug>/manifest.json` names each file read: its URL, retrieval
   time, sha256 and size, so any figure can be checked against the original.
-- `departments/<slug>/by_fy*.csv` are the totals a post draws on.
+- `departments/<slug>/by_fy*.csv` and `by_period.csv` are the totals a post
+  draws on: per fiscal year (`fiscal_year_begin`, so 2023 is FY 2023-24), per
+  account category, fund, program, and month.
 
 Figures are unaudited expenditure data, as Open FI$Cal publishes them.
