@@ -1,0 +1,90 @@
+{
+ "retrieved": "2026-12-12T03:02:07+00:00",
+ "pages_fetched": [
+  "https://open.fiscal.ca.gov/datasets.html",
+  "https://open.fiscal.ca.gov/dept_spending_transaction.html",
+  "https://open.fiscal.ca.gov/dept_vendor_transaction.html",
+  "https://open.fiscal.ca.gov/download-expenditures.html",
+  "https://open.fiscal.ca.gov/included_dept.html",
+  "https://open.fiscal.ca.gov/js/bootstrap.min.js",
+  "https://open.fiscal.ca.gov/js/csv_to_html_table.js",
+  "https://open.fiscal.ca.gov/js/dataTables.bootstrap5.min.js",
+  "https://open.fiscal.ca.gov/js/jquery-3.7.1.min.js",
+  "https://open.fiscal.ca.gov/js/jquery.csv.min.js",
+  "https://open.fiscal.ca.gov/js/jquery.dataTables.min.js",
+  "https://open.fiscal.ca.gov/js/jquery.min.js",
+  "https://open.fiscal.ca.gov/learning-center/included-departments.html",
+  "https://open.fiscal.ca.gov/learning-center/libs/gitbook-2.6.7/js/app.min.js",
+  "https://open.fiscal.ca.gov/learning-center/libs/gitbook-2.6.7/js/clipboard.min.js",
+  "https://open.fiscal.ca.gov/learning-center/libs/gitbook-2.6.7/js/jquery.highlight.js",
+  "https://open.fiscal.ca.gov/learning-center/libs/gitbook-2.6.7/js/lunr.js",
+  "https://open.fiscal.ca.gov/learning-center/libs/gitbook-2.6.7/js/plugin-bookdown.js",
+  "https://open.fiscal.ca.gov/learning-center/libs/gitbook-2.6.7/js/plugin-clipboard.js",
+  "https://open.fiscal.ca.gov/learning-center/libs/gitbook-2.6.7/js/plugin-fontsettings.js",
+  "https://open.fiscal.ca.gov/learning-center/libs/gitbook-2.6.7/js/plugin-search.js",
+  "https://open.fiscal.ca.gov/learning-center/libs/gitbook-2.6.7/js/plugin-sharing.js",
+  "https://open.fiscal.ca.gov/learning-center/libs/jquery-2.2.3/jquery.min.js",
+  "https://open.fiscal.ca.gov/monthly_spending_transaction.html",
+  "https://open.fiscal.ca.gov/monthly_vendor_transaction.html"
+ ],
+ "errors": {
+  "https://open.fiscal.ca.gov/search_index.json": "<HTTPError 404: 'Not Found'>"
+ },
+ "files": [
+  {
+   "url": "https://adwoutputfilesadlsstore.blob.core.windows.net/transparency/DepartmentSpendingTransactionPointer/DepartmentSpendingTransactionPointer.csv",
+   "found_on": [
+    "https://open.fiscal.ca.gov/dept_spending_transaction.html",
+    "https://open.fiscal.ca.gov/dept_vendor_transaction.html"
+   ]
+  },
+  {
+   "url": "https://adwoutputfilesadlsstore.blob.core.windows.net/transparency/DepartmentVendorTransactionPointer/DepartmentVendorTransactionPointer.csv",
+   "found_on": [
+    "https://open.fiscal.ca.gov/dept_vendor_transaction.html"
+   ]
+  },
+  {
+   "url": "https://adwoutputfilesadlsstore.blob.core.windows.net/transparency/MonthlySpendingTransactionPointer/MonthlySpendingTransactionPointer.csv",
+   "found_on": [
+    "https://open.fiscal.ca.gov/monthly_spending_transaction.html"
+   ]
+  },
+  {
+   "url": "https://adwoutputfilesadlsstore.blob.core.windows.net/transparency/MonthlyVendorTransactionPointer/MonthlyVendorTransactionPointer.csv",
+   "found_on": [
+    "https://open.fiscal.ca.gov/monthly_vendor_transaction.html"
+   ]
+  },
+  {
+   "url": "https://fiscal.ca.gov/wp-content/uploads/Deferred-Departments-08.11.2023.xlsx",
+   "found_on": [
+    "https://open.fiscal.ca.gov/included_dept.html"
+   ]
+  },
+  {
+   "url": "https://fiscal.ca.gov/wp-content/uploads/Exempt-Departments-08.11.2023.xlsx",
+   "found_on": [
+    "https://open.fiscal.ca.gov/included_dept.html"
+   ]
+  },
+  {
+   "url": "https://open.fiscal.ca.gov/docs/Deferred-Departments-10.10.24ADA-1.xlsx",
+   "found_on": [
+    "https://open.fiscal.ca.gov/included_dept.html"
+   ]
+  },
+  {
+   "url": "https://open.fiscal.ca.gov/docs/Exempt-Departments-09.16.2023ADA.xlsx",
+   "found_on": [
+    "https://open.fiscal.ca.gov/included_dept.html"
+   ]
+  },
+  {
+   "url": "https://open.fiscal.ca.gov/search_index.json",
+   "found_on": [
+    "https://open.fiscal.ca.gov/learning-center/libs/gitbook-2.6.7/js/plugin-search.js"
+   ]
+  }
+ ]
+}

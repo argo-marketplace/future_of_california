@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="" xml:lang="">
+<head>
+
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>Included Departments | Open FI$Cal Learning Center</title>
+  <meta name="description" content="Learn about the information on Open FI$Cal and how to use it." />
+  <meta name="generator" content="bookdown 0.17 and GitBook 2.6.7" />
+
+  <meta property="og:title" content="Included Departments | Open FI$Cal Learning Center" />
+  <meta property="og:type" content="book" />
+  
+  
+  <meta property="og:description" content="Learn about the information on Open FI$Cal and how to use it." />
+  
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Included Departments | Open FI$Cal Learning Center" />
+  
+  <meta name="twitter:description" content="Learn about the information on Open FI$Cal and how to use it." />
+  
+
+
+
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  
+  
+<link rel="prev" href="expenditures.html"/>
+<link rel="next" href="spending-vs-vendor-reports.html"/>
+<script src="libs/jquery-2.2.3/jquery.min.js"></script>
+<link href="libs/gitbook-2.6.7/css/style.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-table.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-bookdown.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-highlight.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-search.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-fontsettings.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-clipboard.css" rel="stylesheet" />
+
+
+<link rel="stylesheet" href="style.css" type="text/css" />
+<link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,600,700" rel="stylesheet">
+<link type="text/css" href="/css/openfiscal-global-header.css?v=20260716-align6" rel="stylesheet">
+<link type="text/css" href="/css/openfiscal-global.css" rel="stylesheet">
+<link type="text/css" href="/learning-center/style-override.css?v=20260716d" rel="stylesheet">
+
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-125643297-1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-125643297-1');
+</script>
+
+</head>
+
+<body>
+
+<header>
+  <!--<link rel="stylesheet" href="/css/font-awesome.min.css">-->
+<link rel="stylesheet" href="/css/all.min.css">
+
+<div class="topnavigation">
+    <div class="topcontent">
+        <div class="ca-logo">
+            <a href="https://www.ca.gov/" tabindex="3"><img src="/images/ca-logo.png" alt="CA.gov" height="25px"
+                    width="45px"></a>
+        </div>
+        <!--<p class="official-tag" style="margin: auto; color: white;">Official website of the State of California</p>-->
+
+        <div class="social-icons">
+            <!--<div><a href="https://www.linkedin.com/company/fi-cal-project" aria-label="to our LinkedIn" tabindex="7"><i class="fa fa-linkedin" aria-hidden="true"></i></a></div>
+      <div><a href="https://www.youtube.com/channel/UCw6Dnnb_djBG4fRTqKobQ5w" aria-label="to our YouTube channel" tabindex="6"><i class="fa fa-youtube-play" aria-hidden="true"></i></a></div>
+      <div><a href="https://twitter.com/calfiscal" aria-label="to our X" tabindex="5"><i class="fa fa-twitter" aria-hidden="true"></i></a></div>
+      <div><a href="https://www.facebook.com/CalFiscal" aria-label="to our Facebook" tabindex="4"><i class="fa fa-facebook" aria-hidden="true"></i></a></div>-->
+
+
+            <div><a href="https://www.linkedin.com/company/fi-cal-project" aria-label="to our LinkedIn" tabindex="7"><i
+                        class="fa-brands fa-linkedin" aria-hidden="true"></i></a></div>
+            <div><a href="https://www.youtube.com/channel/UCw6Dnnb_djBG4fRTqKobQ5w" aria-label="to our YouTube channel"
+                    tabindex="6"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a></div>
+            <div><a href="https://x.com/calfiscal" aria-label="to our X" tabindex="5"><i class="fa-brands fa-x-twitter"
+                        aria-hidden="true"></i></a></div>
+            <div><a href="https://www.facebook.com/CalFiscal" aria-label="to our Facebook" tabindex="4"><i
+                        class="fa-brands fa-facebook" aria-hidden="true"></i></a></div>
+            <div><a href="https://www.Instagram.com/CalFiscal" aria-label="to our Instagram" tabindex="5"><i
+                        class="fa-brands fa-instagram" aria-hidden="true"></i></a></div>
+        </div>
+    </div>
+
+
+
+</div>
+
+<div class="navigation-of">
+    <nav>
+        <div class="logo">
+            <a href="http://fiscal.ca.gov/"><img src="/images/FICal-Logo-2026.png" style="max-width: 165px;" width="165"
+                    height="61" alt="FI$Cal  - One state. One system." /></a>
+        </div>
+
+        <div class="menu-item">
+            <a href="/index.html" data-nav="home">Home</a>
+            <a href="/datasets.html" data-nav="datasets">Data Sets</a>
+            <a href="/about.html" data-nav="about">About</a>
+            <a href="/learn.html" data-nav="learn">Learn</a>
+            <a href="/other-data.html" data-nav="other-data">Other Data</a>
+            <a href="#" onclick="myFunction()" role="button" data-nav="feedback"
+                aria-label="You will be taken to our survey to provide feedback">Feedback</a>
+            <a href="/contacts.html" data-nav="contacts">Contacts</a>
+        </div>
+    </nav>
+</div>
+<script>
+function myFunction() {
+  var r = confirm("You will be taken to our survey. Are you sure you want to leave Open FI$Cal?");
+  if (r == true) {
+    window.location.href = "https://www.surveymonkey.com/r/9L9YNLR";
+  }
+}
+(function () {
+  var path = (window.location.pathname || "/").toLowerCase();
+  if (path.length > 1 && path.charAt(path.length - 1) === "/") {
+    path = path.slice(0, -1);
+  }
+
+  var section = null;
+  if (path.indexOf("/learning-center") === 0 || path === "/learn.html" || path === "/faq.html") {
+    section = "learn";
+  } else if (
+    path === "/datasets.html" ||
+    path === "/transparency.html" ||
+    path === "/transparency2.html" ||
+    path === "/download-expenditures.html" ||
+    path.indexOf("/monthly_") === 0 ||
+    path.indexOf("/dept_") === 0
+  ) {
+    section = "datasets";
+  } else if (
+    path === "/about.html" ||
+    path === "/included_dept.html" ||
+    path === "/terms-of-use.html"
+  ) {
+    section = "about";
+  } else if (path === "/other-data.html") {
+    section = "other-data";
+  } else if (path === "/contacts.html") {
+    section = "contacts";
+  } else if (path === "" || path === "/" || path === "/index.html") {
+    section = "home";
+  }
+
+  if (!section) {
+    return;
+  }
+
+  var links = document.querySelectorAll(".menu-item a[data-nav]");
+  for (var i = 0; i < links.length; i++) {
+    var link = links[i];
+    if (link.getAttribute("data-nav") === section) {
+      link.classList.add("active");
+      link.setAttribute("aria-current", "page");
+    }
+  }
+})();
+</script>
+</header>
+
+
+  <div class="book without-animation with-summary font-size-2 font-family-1" data-basepath=".">
+
+    <div class="book-summary">
+      <nav role="navigation">
+
+<ul class="summary">
+
+<li class="divider"></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html"><i class="fa fa-check"></i>Open FI$Cal Learning Center</a></li>
+<li class="part"><span><b>What’s On the Site</b></span></li>
+<li class="chapter" data-level="" data-path="expenditures.html"><a href="expenditures.html"><i class="fa fa-check"></i>Expenditures</a></li>
+<li class="chapter" data-level="" data-path="included-departments.html"><a href="included-departments.html"><i class="fa fa-check"></i>Included Departments</a></li>
+<li class="chapter" data-level="" data-path="spending-vs-vendor-reports.html"><a href="spending-vs-vendor-reports.html"><i class="fa fa-check"></i>Spending vs. Vendor Reports</a></li>
+<li class="chapter" data-level="" data-path="confidential-and-excluded-vendors.html"><a href="confidential-and-excluded-vendors.html"><i class="fa fa-check"></i>Confidential and Excluded Vendors</a></li>
+<li class="chapter" data-level="" data-path="accounting-basis.html"><a href="accounting-basis.html"><i class="fa fa-check"></i>Accounting Basis</a></li>
+<li class="chapter" data-level="" data-path="key-terms-and-concepts.html"><a href="key-terms-and-concepts.html"><i class="fa fa-check"></i>Key Terms and Concepts</a><ul>
+<li class="chapter" data-level="" data-path="key-terms-and-concepts.html"><a href="key-terms-and-concepts.html#account"><i class="fa fa-check"></i>Account</a></li>
+<li class="chapter" data-level="" data-path="key-terms-and-concepts.html"><a href="key-terms-and-concepts.html#program"><i class="fa fa-check"></i>Program</a></li>
+<li class="chapter" data-level="" data-path="key-terms-and-concepts.html"><a href="key-terms-and-concepts.html#fund"><i class="fa fa-check"></i>Fund</a></li>
+<li class="chapter" data-level="" data-path="key-terms-and-concepts.html"><a href="key-terms-and-concepts.html#budget-reference"><i class="fa fa-check"></i>Budget Reference</a></li>
+<li class="chapter" data-level="" data-path="key-terms-and-concepts.html"><a href="key-terms-and-concepts.html#year-of-enactment"><i class="fa fa-check"></i>Year of Enactment</a></li>
+<li class="chapter" data-level="" data-path="key-terms-and-concepts.html"><a href="key-terms-and-concepts.html#clearing-account"><i class="fa fa-check"></i>Clearing Account</a></li>
+<li class="chapter" data-level="" data-path="key-terms-and-concepts.html"><a href="key-terms-and-concepts.html#negative-expenditures"><i class="fa fa-check"></i>Negative Expenditures</a></li>
+<li class="chapter" data-level="" data-path="key-terms-and-concepts.html"><a href="key-terms-and-concepts.html#sco-inbound-interface"><i class="fa fa-check"></i>SCO Inbound Interface</a></li>
+</ul></li>
+<li class="part"><span><b>How To Use It</b></span></li>
+<li class="chapter" data-level="" data-path="available-reports.html"><a href="available-reports.html"><i class="fa fa-check"></i>Available Reports</a></li>
+<li class="chapter" data-level="" data-path="filtering.html"><a href="filtering.html"><i class="fa fa-check"></i>Filtering and Drilling Down</a></li>
+<li class="chapter" data-level="" data-path="simplifying-your-view.html"><a href="simplifying-your-view.html"><i class="fa fa-check"></i>Simplifying Your View</a></li>
+<li class="chapter" data-level="" data-path="help-us-help-you.html"><a href="help-us-help-you.html"><i class="fa fa-check"></i>Help Us Help You</a></li>
+<li class="divider"></li>
+<li><a href="https://open.fiscal.ca.gov/faq.html" target="blank">FAQ</a></li>
+
+</ul>
+
+      </nav>
+    </div>
+
+    <div class="book-body">
+      <div class="body-inner">
+<div class="page-wrapper" tabindex="-1" role="main">
+          <div class="page-inner">
+
+            <section class="normal" id="section-">
+<div id="included-departments" class="section level1 unnumbered">
+<h1>Included Departments</h1>
+<!--<p>Open FI$Cal currently contains data from 153 FI$Cal departments and 31 non-FI$Cal departments, representing approximately 79% of California’s budgetary expenditures.</p>-->
+<p>Open FI$Cal currently contains data from 153 departments, totaling 191 business units. This includes FI$Cal departments and a subset of non-FI$Cal departments, representing approximately 79% of California’s budgetary expenditures.</p>
+<p>The percentage of the state’s expenditures available has increased over time, as more state departments have transitioned to using FI$Cal for their accounting.</p>
+<figure>
+<img src="images/YearPlot(JAN26).png" alt="Bar graph showing growth in departments on the site by fiscal year." class="center"/>
+</figure>
+<p>For the 2025-26 fiscal year, the following chart highlights the portion of each agency’s expenditures that is available on Open FI$Cal. The portion of each agency’s expenditures that is not on Open FI$Cal includes some of the departments that do not use FI$Cal for their accounting as well as statewide expenditures such as bond payments.</p>
+<figure>
+<img src="images/AgencyPlot25_26.png" alt="Bar graph showing portion of each state agency's expenditures that is available on Open FI$Cal." class="center" style="width: 120%;"/>
+</figure>
+<p><a href="/included_dept.html">Follow this link for a full list of departments with current-year data on the site.</a></p>
+
+</div>
+            </section>
+
+          </div>
+        </div>
+      </div>
+<a href="expenditures.html" class="navigation navigation-prev " aria-label="Previous page"><i class="fa fa-angle-left"></i></a>
+<a href="spending-vs-vendor-reports.html" class="navigation navigation-next " aria-label="Next page"><i class="fa fa-angle-right"></i></a>
+    </div>
+  </div>
+<script src="libs/gitbook-2.6.7/js/app.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/lunr.js"></script>
+<script src="libs/gitbook-2.6.7/js/clipboard.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-search.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-sharing.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-fontsettings.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-bookdown.js"></script>
+<script src="libs/gitbook-2.6.7/js/jquery.highlight.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-clipboard.js"></script>
+<script>
+gitbook.require(["gitbook"], function(gitbook) {
+gitbook.start({
+"sharing": {
+"github": false,
+"facebook": false,
+"twitter": false,
+"linkedin": false,
+"weibo": false,
+"instapaper": false,
+"vk": false,
+"all": []
+},
+"fontsettings": {
+"theme": "white",
+"family": "sans",
+"size": 2
+},
+"edit": {
+"link": null,
+"text": null
+},
+"history": {
+"link": null,
+"text": null
+},
+"view": {
+"link": null,
+"text": null
+},
+"download": null,
+"toc": {
+"collapse": "subsection"
+},
+"search": true,
+"toolbar": {
+"position": "static"
+}
+});
+});
+</script>
+</body>
+<footer>
+	<div id="footer_content">
+		<a href="/terms-of-use.html">Terms of Use</a>
+	</div>
+</footer>
+
+</html>

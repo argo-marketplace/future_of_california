@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js" ></script>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta http-equiv="X-UA-Compatible" content="IE=11">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0" />
+    <title>State of California Expenditures | Open FISCal - Monthly Vendor Transaction Files</title>
+    <meta name="description" content="Open FISCal improves California's financial transparency by allowing citizens to search, explore, and download spending information for the State of California's departments.">
+    <meta name="keywords" content="california department spending, california expenditure, california state spending, financial transparency, california budgetary expenditures, california spending, transparency in financial reporting, california spending budget, california government spending, california infrastructure spending, accountability and transparency in public financial management, california state expenditures, california expenditures, california spending chart, california tax spending, transparency in financial management, state of california department expenditures, state of california government expenditures">
+
+    <html lang="en">
+<link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,600,700" rel="stylesheet">
+<link href="/css/bootstrap.min.css" rel="stylesheet">
+<link type="text/css" href="/css/openfiscal-global-header.css?v=20260716-align6" rel="stylesheet">
+<link type="text/css" href="/css/openfiscal-global.css" rel="stylesheet">
+<link type="text/css" href="/css/dataTables.bootstrap5.min.css" rel="stylesheet">
+
+<!--<link href="//cdn.datatables.net/1.13.7/css/jquery.dataTables.min.css" rel="stylesheet">-->
+
+<!--[if lt IE 9]>
+      <script type="text/javascript" src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+      <script type="text/javascript" src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+    <![endif]-->
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-125643297-1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { dataLayer.push(arguments); }
+  gtag('js', new Date());
+
+  gtag('config', 'UA-125643297-1');
+</script>
+
+<script>
+  function myFunction() {
+
+    var r = confirm("You will be taken to our survey. Are you sure you want to leave Open FI$Cal?");
+    if (r == true) {
+      window.location.href = "https://www.surveymonkey.com/r/9L9YNLR";
+    } else {
+
+    }
+  }
+</script>
+</head>
+
+<body>
+  <!-- JavaScript
+    ================================================== -->
+  <!-- Should be placed at the end of the document so the pages load faster -->
+
+  <!-- Updating the following due to security vulnerability -->
+  <!--<script type="text/javascript" src="/js/jquery.min.js"></script>-->
+  <script type="text/javascript" src="/js/jquery-3.7.1.min.js"></script>
+
+  <script type="text/javascript" src="/js/bootstrap.min.js"></script>
+  <script type="text/javascript" src="/js/jquery.csv.min.js"></script>
+  <script type="text/javascript" src="/js/csv_to_html_table.js"></script>
+  <!--<script type="text/javascript" src="/js/jquery.dataTables.min.js"></script>-->
+  <script type="text/javascript" src="//cdn.datatables.net/1.13.7/js/jquery.dataTables.min.js"></script>
+  <script type="text/javascript" src="/js/dataTables.bootstrap5.min.js"></script>
+
+  <header>
+
+    <!--<div id="alertmsg" class="alert alert-warning" style="display:block; color:black;">
+      <strong>Alert&nbsp;:</strong>&nbsp;&nbsp;Underlying links for Explore and Download Expenditures have been changed on Open FI$Cal. If you have those links bookmarked you need to navigate to them from the homepage and bookmark them again.
+   </div>   -->
+    <script>
+      function isIE() {
+        ua = navigator.userAgent;
+        /* MSIE used to detect old browsers and Trident used to newer ones*/
+        var is_ie = ua.indexOf("MSIE ") > -1 || ua.indexOf("Trident/") > -1;
+        return is_ie;
+      }
+      //if (isIE()){
+      // document.getElementById("alertmsg").style.display="block";
+      //}
+    </script>
+    <!--<link rel="stylesheet" href="/css/font-awesome.min.css">-->
+<link rel="stylesheet" href="/css/all.min.css">
+
+<div class="topnavigation">
+    <div class="topcontent">
+        <div class="ca-logo">
+            <a href="https://www.ca.gov/" tabindex="3"><img src="/images/ca-logo.png" alt="CA.gov" height="25px"
+                    width="45px"></a>
+        </div>
+        <!--<p class="official-tag" style="margin: auto; color: white;">Official website of the State of California</p>-->
+
+        <div class="social-icons">
+            <!--<div><a href="https://www.linkedin.com/company/fi-cal-project" aria-label="to our LinkedIn" tabindex="7"><i class="fa fa-linkedin" aria-hidden="true"></i></a></div>
+      <div><a href="https://www.youtube.com/channel/UCw6Dnnb_djBG4fRTqKobQ5w" aria-label="to our YouTube channel" tabindex="6"><i class="fa fa-youtube-play" aria-hidden="true"></i></a></div>
+      <div><a href="https://twitter.com/calfiscal" aria-label="to our X" tabindex="5"><i class="fa fa-twitter" aria-hidden="true"></i></a></div>
+      <div><a href="https://www.facebook.com/CalFiscal" aria-label="to our Facebook" tabindex="4"><i class="fa fa-facebook" aria-hidden="true"></i></a></div>-->
+
+
+            <div><a href="https://www.linkedin.com/company/fi-cal-project" aria-label="to our LinkedIn" tabindex="7"><i
+                        class="fa-brands fa-linkedin" aria-hidden="true"></i></a></div>
+            <div><a href="https://www.youtube.com/channel/UCw6Dnnb_djBG4fRTqKobQ5w" aria-label="to our YouTube channel"
+                    tabindex="6"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a></div>
+            <div><a href="https://x.com/calfiscal" aria-label="to our X" tabindex="5"><i class="fa-brands fa-x-twitter"
+                        aria-hidden="true"></i></a></div>
+            <div><a href="https://www.facebook.com/CalFiscal" aria-label="to our Facebook" tabindex="4"><i
+                        class="fa-brands fa-facebook" aria-hidden="true"></i></a></div>
+            <div><a href="https://www.Instagram.com/CalFiscal" aria-label="to our Instagram" tabindex="5"><i
+                        class="fa-brands fa-instagram" aria-hidden="true"></i></a></div>
+        </div>
+    </div>
+
+
+
+</div>
+
+<div class="navigation-of">
+    <nav>
+        <div class="logo">
+            <a href="http://fiscal.ca.gov/"><img src="/images/FICal-Logo-2026.png" style="max-width: 165px;" width="165"
+                    height="61" alt="FI$Cal  - One state. One system." /></a>
+        </div>
+
+        <div class="menu-item">
+            <a href="/index.html" data-nav="home">Home</a>
+            <a href="/datasets.html" data-nav="datasets">Data Sets</a>
+            <a href="/about.html" data-nav="about">About</a>
+            <a href="/learn.html" data-nav="learn">Learn</a>
+            <a href="/other-data.html" data-nav="other-data">Other Data</a>
+            <a href="#" onclick="myFunction()" role="button" data-nav="feedback"
+                aria-label="You will be taken to our survey to provide feedback">Feedback</a>
+            <a href="/contacts.html" data-nav="contacts">Contacts</a>
+        </div>
+    </nav>
+</div>
+<script>
+function myFunction() {
+  var r = confirm("You will be taken to our survey. Are you sure you want to leave Open FI$Cal?");
+  if (r == true) {
+    window.location.href = "https://www.surveymonkey.com/r/9L9YNLR";
+  }
+}
+(function () {
+  var path = (window.location.pathname || "/").toLowerCase();
+  if (path.length > 1 && path.charAt(path.length - 1) === "/") {
+    path = path.slice(0, -1);
+  }
+
+  var section = null;
+  if (path.indexOf("/learning-center") === 0 || path === "/learn.html" || path === "/faq.html") {
+    section = "learn";
+  } else if (
+    path === "/datasets.html" ||
+    path === "/transparency.html" ||
+    path === "/transparency2.html" ||
+    path === "/download-expenditures.html" ||
+    path.indexOf("/monthly_") === 0 ||
+    path.indexOf("/dept_") === 0
+  ) {
+    section = "datasets";
+  } else if (
+    path === "/about.html" ||
+    path === "/included_dept.html" ||
+    path === "/terms-of-use.html"
+  ) {
+    section = "about";
+  } else if (path === "/other-data.html") {
+    section = "other-data";
+  } else if (path === "/contacts.html") {
+    section = "contacts";
+  } else if (path === "" || path === "/" || path === "/index.html") {
+    section = "home";
+  }
+
+  if (!section) {
+    return;
+  }
+
+  var links = document.querySelectorAll(".menu-item a[data-nav]");
+  for (var i = 0; i < links.length; i++) {
+    var link = links[i];
+    if (link.getAttribute("data-nav") === section) {
+      link.classList.add("active");
+      link.setAttribute("aria-current", "page");
+    }
+  }
+})();
+</script>
+  </header>
+
+    <section id="subpage">
+      <div id="subpage_content">
+        <h1>Monthly Vendor Transaction Files</h1>
+
+        <p>Subset of spending transactions with associated vendor names, divided by department</p>
+
+  <!--
+  <div id="recaptchaContainer" style="display:none;">
+    <div class="g-recaptcha" data-sitekey="6LcJf-AlAAAAAE5yUCyv_9Y-jWVuG2AXi-H_XgOO" data-callback="recaptchaCallback" data-size="invisible"></div>
+  </div>
+  -->
+
+        <div id="table-container" style="display: block;">
+
+        </div>
+
+<script type="text/javascript">
+
+  let initialLoad = true;
+    let currentTime = Date.now();
+    let elaspedTime = 0;
+    let downloadTimer = 130;
+
+    function recaptchaCallback() {
+      initialLoad = false;
+      currentTime = Date.now();
+      const recaptchaResponse = grecaptcha.getResponse();
+      $.ajax({
+        url: "https://recaptchaservice.azurewebsites.net/api/captcha",
+        type: "POST",
+        data: JSON.stringify({
+          response: recaptchaResponse
+        }),
+        contentType: "application/json; charset=utf-8",
+        dataType: "json",
+        success: function (data) {
+          if (data.success) {
+            // Captcha is valid, execute the download
+            const a = document.createElement('a');
+            a.href = window.activeDownloadLink;
+            a.click();
+            grecaptcha.reset();
+          } else {
+            alert("reCAPTCHA validation failed.");
+          }
+        },
+        error: function (xhr, status, error) {
+          alert("Error validating reCAPTCHA: " + error);
+        },
+      });
+    }
+
+    function singleDownload(link) {
+      elaspedTime = Math.floor((Date.now() - currentTime) / 1000);
+      if ((elaspedTime >= downloadTimer) || (initialLoad == true)) {
+        window.activeDownloadLink = link;
+        //grecaptcha.execute();
+                let a = document.createElement('a');
+        a.href = window.activeDownloadLink;
+        a.click();
+      } else {
+        // Captcha is still valid, execute the download directly
+        let a = document.createElement('a');
+        a.href = window.activeDownloadLink;
+        a.click();
+      }
+    }
+
+function format_URL(link) {
+  if (link)
+      return "<button onclick=singleDownload('" + link + "')>Download</button>";
+  else
+      return "";
+}
+
+CsvToHtmlTable.init({
+  csv_path: 'https://adwoutputfilesadlsstore.blob.core.windows.net/transparency/MonthlyVendorTransactionPointer/MonthlyVendorTransactionPointer.csv',
+  element: 'table-container',
+  allow_download: false,
+  csv_options: {
+      separator: ',',
+      delimiter: '"'
+  },
+  datatables_options: {
+      "paging": true
+  },
+  custom_formatting: [
+      [3, format_URL]
+  ]
+});
+
+</script>
+      </div>
+    </section>
+
+    </body>
+<footer>
+	<div id="footer_content">
+		<a href="/terms-of-use.html">Terms of Use</a>
+	</div>
+</footer>
+
+</html>
+
