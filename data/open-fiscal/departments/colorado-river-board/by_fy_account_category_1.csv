@@ -1,0 +1,161 @@
+fiscal_year_begin,account_category_1,sum,count
+2016,Salaries & Wages,945206.36,130
+2016,Staff Benefits,323886.63,164
+2016,Consulting & Professional Svcs,248843.33,62
+2016,Facilities Operation,164557.58,17
+2016,Travel,79072.63,361
+2016,Information Technology,67281.62,51
+2016,Non-Capital Asset Purchases,18934.42,9
+2016,General Expense,18832.89,40
+2016,Consolidated Data Centers,8188.51,24
+2016,Communications,5608.75,55
+2016,Printing,3116.42,21
+2016,Postage,2337.83,6
+2016,Training,1086.33,4
+2016,Other Items of Expense,402.00,27
+2016,Departmental Services,250.01,2
+2016,Capital Asset Purchases,216.84,4
+2017,Salaries & Wages,940648.66,99
+2017,Consulting & Professional Svcs,427261.69,45
+2017,Staff Benefits,379789.78,123
+2017,Facilities Operation,154795.07,21
+2017,Travel,67069.01,271
+2017,Information Technology,49809.76,50
+2017,General Expense,24184.82,62
+2017,Communications,18132.75,62
+2017,Non-Capital Asset Purchases,10176.74,12
+2017,Consolidated Data Centers,8667.53,26
+2017,Departmental Services,8344.88,18
+2017,Printing,5521.61,26
+2017,Training,3036.96,12
+2017,Capital Asset Purchases,1691.83,4
+2017,Postage,1171.31,4
+2017,Insurance,15.00,1
+2018,Salaries & Wages,857184.03,93
+2018,Consulting & Professional Svcs,456476.28,34
+2018,Staff Benefits,349265.82,126
+2018,Facilities Operation,145733.59,16
+2018,Travel,60000.38,241
+2018,Information Technology,48710.08,32
+2018,General Expense,37091.13,47
+2018,Communications,15459.11,76
+2018,Non-Capital Asset Purchases,13325.23,5
+2018,Departmental Services,11930.49,35
+2018,Consolidated Data Centers,10386.91,26
+2018,Printing,5280.86,20
+2018,Training,1200.00,1
+2018,Postage,1053.84,7
+2018,Other Items of Expense,31.20,25
+2018,Insurance,17.00,1
+2019,Salaries & Wages,1035904.41,107
+2019,Staff Benefits,447286.85,151
+2019,Consulting & Professional Svcs,445804.36,25
+2019,Facilities Operation,197289.66,16
+2019,Information Technology,65011.24,44
+2019,Travel,40467.54,225
+2019,General Expense,22186.64,39
+2019,Communications,18764.13,91
+2019,Non-Capital Asset Purchases,18200.64,9
+2019,Consolidated Data Centers,8598.96,19
+2019,Capital Asset Purchases,7024.28,5
+2019,Departmental Services,6284.46,22
+2019,Printing,5941.36,21
+2019,Postage,2153.87,10
+2019,Training,2035.00,4
+2019,Other Items of Expense,1755.54,213
+2019,Insurance,17.00,1
+2020,Salaries & Wages,1238979.72,124
+2020,Staff Benefits,453741.84,163
+2020,Consulting & Professional Svcs,277284.20,22
+2020,Facilities Operation,175594.28,8
+2020,Information Technology,55230.69,47
+2020,Departmental Services,45005.72,49
+2020,Non-Capital Asset Purchases,18759.67,8
+2020,Communications,12990.74,60
+2020,Consolidated Data Centers,10621.11,13
+2020,General Expense,5020.22,30
+2020,Printing,2651.84,16
+2020,Training,2449.00,2
+2020,Other Items of Expense,2232.90,182
+2020,Travel,1962.96,12
+2020,Postage,648.48,7
+2020,Insurance,13.00,1
+2021,Salaries & Wages,1264275.80,134
+2021,Staff Benefits,537858.28,269
+2021,Facilities Operation,202397.97,10
+2021,Consulting & Professional Svcs,74490.33,13
+2021,Information Technology,59469.76,20
+2021,Travel,46719.09,107
+2021,Consolidated Data Centers,30171.46,15
+2021,Departmental Services,24319.46,35
+2021,General Expense,23495.29,18
+2021,Communications,10149.55,31
+2021,Non-Capital Asset Purchases,3714.45,2
+2021,Printing,2707.09,16
+2021,Training,1600.00,1
+2021,Insurance,23.00,1
+2021,Other Items of Expense,-104.80,246
+2022,Salaries & Wages,1204193.89,116
+2022,Staff Benefits,562648.96,240
+2022,Consulting & Professional Svcs,215025.84,14
+2022,Facilities Operation,93105.89,6
+2022,Information Technology,64534.75,28
+2022,Travel,25693.74,82
+2022,General Expense,20393.52,12
+2022,Non-Capital Asset Purchases,14981.46,5
+2022,Departmental Services,13029.85,22
+2022,Communications,9244.03,30
+2022,Printing,3379.58,11
+2022,Postage,1991.46,2
+2022,Training,1870.94,1
+2022,Consolidated Data Centers,291.78,16
+2022,Insurance,18.00,1
+2022,Other Items of Expense,0.00,153
+2023,Salaries & Wages,1103041.31,115
+2023,Staff Benefits,645153.53,406
+2023,Consulting & Professional Svcs,219375.40,24
+2023,Information Technology,147782.86,34
+2023,Facilities Operation,136285.75,12
+2023,Departmental Services,72451.03,19
+2023,Travel,68601.39,185
+2023,General Expense,42273.80,12
+2023,Communications,11292.90,47
+2023,,3704.91,1
+2023,Printing,2505.74,11
+2023,Training,2475.00,4
+2023,Postage,1455.47,2
+2023,Other Items of Expense,230.91,293
+2023,Insurance,24.00,1
+2023,Consolidated Data Centers,-28.04,1
+2024,Salaries & Wages,956501.88,157
+2024,Staff Benefits,468524.38,348
+2024,Consulting & Professional Svcs,198135.45,21
+2024,Facilities Operation,152825.54,18
+2024,Information Technology,96239.77,37
+2024,Travel,65009.33,173
+2024,General Expense,31409.52,11
+2024,Departmental Services,17767.49,28
+2024,Non-Capital Asset Purchases,12534.81,2
+2024,Communications,11164.10,41
+2024,,3704.91,1
+2024,Printing,2719.36,15
+2024,Training,1190.00,4
+2024,Postage,995.73,1
+2024,Insurance,24.00,1
+2024,Other Items of Expense,-0.00,258
+2025,Salaries & Wages,951079.47,139
+2025,Staff Benefits,592046.88,260
+2025,Facilities Operation,160320.27,11
+2025,Consulting & Professional Svcs,150342.16,25
+2025,Information Technology,99635.42,40
+2025,Travel,79810.26,274
+2025,Departmental Services,53418.98,21
+2025,General Expense,22175.28,12
+2025,Non-Capital Asset Purchases,15473.31,23
+2025,Communications,15154.96,44
+2025,Printing,6306.63,13
+2025,,3704.91,1
+2025,Training,3295.00,3
+2025,Insurance,24.00,1
+2025,Other Items of Expense,0.00,356
+2025,Unappropriated Expenses,-416.77,1

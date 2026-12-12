@@ -1,0 +1,367 @@
+fiscal_year_begin,account_description_1,sum,count
+2016,Earnings - Perm Civil Svc Empl,1952680.40,103
+2016,Retirement - General,509218.12,46
+2016,Rent -Bldgs&Grounds(Non State),315674.04,22
+2016,Flex Elect Contributions,168633.06,42
+2016,OASDI,112343.36,51
+2016,Accounting,110568.45,26
+2016,Goods - Other,79442.52,140
+2016,Consolidated Data Centers,61549.06,61
+2016,Health Insurance,54970.25,55
+2016,Administrative,32042.25,5
+2016,Medicare Taxation,27462.46,42
+2016,Communications - Other,18420.65,66
+2016,Printing - Other,14835.64,36
+2016,Other Items of Expense - Misc,10680.75,48
+2016,Rents and Leases,6240.57,18
+2016,Consult & Prof Svcs-Interdept,4806.65,19
+2016,Office Supplies - Misc,3329.46,23
+2016,Travel - In State - Other,3285.52,111
+2016,Dental Insurance,2487.45,32
+2016,Training - Tuition & Registrat,1450.00,4
+2016,Employee Transit Subsidies,832.56,10
+2016,Equipment,718.00,8
+2016,Vision Care,622.08,38
+2016,Office Equipment - Repairs,617.63,2
+2016,Postage - Other,576.41,10
+2016,Telephone Services,569.04,8
+2016,Technical Services,541.25,4
+2016,Facilities Planning -Gen Svcs,511.62,8
+2016,Life Insurance,292.56,28
+2016,Employee Assistance PGM Fee,214.72,54
+2016,"Postage Meters - Rental, Repai",195.30,2
+2016,Office Copiers - Maintenance,97.83,2
+2016,Workers' Compensation,35.70,4
+2016,Admin Fee - Health Benefits,8.98,5
+2016,Refunds to Reverted Approps,-16.36,3
+2016,Staff Benefits - Other,-245.88,27
+2017,Earnings - Perm Civil Svc Empl,2171066.77,138
+2017,Retirement - General,609012.57,76
+2017,Rent -Bldgs&Grounds(Non State),330344.10,22
+2017,Consolidated Benefits,188672.02,60
+2017,Accounting,131292.25,63
+2017,OASDI,122945.83,76
+2017,Alterations,80000.00,1
+2017,Goods - Other,79914.23,126
+2017,Health Insurance,47698.00,75
+2017,Consolidated Data Centers,42566.05,68
+2017,Rents and Leases,33066.20,43
+2017,Medicare Taxation,30425.29,72
+2017,Communications - Other,22653.87,102
+2017,Administrative,10680.75,24
+2017,IT Svcs-Oth(Security/Archival),8520.00,6
+2017,Delivery Services - Couriers,4660.00,60
+2017,Dental Insurance,2503.78,30
+2017,Employee Transit Subsidies,2473.23,23
+2017,Travel - In State - Other,1653.77,100
+2017,Office Supplies - Misc,944.13,4
+2017,Vision Care,613.44,50
+2017,Life Insurance,292.56,30
+2017,Employee Assistance PGM Fee,221.76,70
+2017,Workers' Compensation,50.40,4
+2017,Admin Fee - Health Benefits,4.89,6
+2017,Facilities Planning -Gen Svcs,0.00,37
+2017,Departmental Services - Other,0.00,4
+2017,Facilities Ops - Other (Svcs),0.00,2
+2017,Flex Elect Contributions,0.00,12
+2017,Insurance - Other,0.00,2
+2017,Staff Benefits - Other,-824.48,35
+2017,Refunds to Reverted Approps,-1573.02,3
+2017,Other Items of Expense - Misc,-10680.75,22
+2017,Printing - Other,-32970.53,44
+2018,Earnings - Perm Civil Svc Empl,2256770.08,73
+2018,Retirement - General,659717.72,32
+2018,Rents and Leases,272179.29,63
+2018,Consolidated Benefits,206951.44,24
+2018,Accounting,129771.53,58
+2018,OASDI,126293.72,50
+2018,Rent -Bldgs&Grounds(Non State),83358.87,12
+2018,Goods - Other,65307.25,116
+2018,Health Insurance,47729.12,44
+2018,Medicare Taxation,31698.43,30
+2018,Printing - Other,26648.57,61
+2018,Communications - Other,20971.67,102
+2018,Earnings - Temp Civil Svc Empl,16788.67,6
+2018,Administrative,10681.00,14
+2018,Delivery Services - Couriers,9010.06,74
+2018,Travel - In State - Other,3084.86,56
+2018,Dental Insurance,3052.07,28
+2018,Consolidated Data Centers,1372.99,35
+2018,Staff Benefits - Other,674.22,12
+2018,Vision Care,622.08,28
+2018,Janitorial Services,550.33,4
+2018,Employee Transit Subsidies,527.55,8
+2018,Facilities Planning -Gen Svcs,438.41,44
+2018,Life Insurance,383.31,26
+2018,Legal - Other Than Attorney Ge,266.87,11
+2018,Employee Assistance PGM Fee,236.72,57
+2018,Health and Medical,54.97,11
+2018,Workers' Compensation,49.00,4
+2018,Admin Fee - Health Benefits,3.28,8
+2018,Departmental Services - Other,0.00,12
+2018,Facilities Ops - Other (Svcs),0.00,2
+2018,IT Svcs -Interagency Agreement,0.00,4
+2018,Insurance - Other,0.00,2
+2018,Other Items of Expense - Misc,0.00,12
+2018,"Pamphlets, Leaflets, Brochures",0.00,4
+2018,Train-Oth-Svcs Excl Salary&Tvl,-90.20,3
+2019,Earnings - Perm Civil Svc Empl,2351913.60,104
+2019,Retirement - General,696312.87,36
+2019,Rents and Leases,360181.69,65
+2019,Consolidated Benefits,242114.03,24
+2019,OASDI,126760.72,34
+2019,Goods - Other,76225.03,140
+2019,IT Svcs -Interagency Agreement,72039.00,14
+2019,Accounting,60248.43,37
+2019,Health Insurance,44359.04,28
+2019,Printing - Other,34631.74,72
+2019,Medicare Taxation,32529.92,30
+2019,Communications - Other,21800.37,89
+2019,Consult & Prof Svcs-Interdept,17482.50,4
+2019,Administrative,6801.50,24
+2019,Delivery Services - Couriers,6629.00,66
+2019,IT Svcs-Oth(Security/Archival),6006.00,4
+2019,Disability Leave - Nonindustri,5803.31,2
+2019,Postage - Other,5000.00,6
+2019,Dental Insurance,3320.64,24
+2019,Travel - In State - Other,1573.88,41
+2019,Earnings - Temp Civil Svc Empl,1522.96,2
+2019,Facilities Planning -Gen Svcs,559.23,42
+2019,Vision Care,538.53,24
+2019,Life Insurance,334.56,24
+2019,Employee Assistance PGM Fee,206.80,50
+2019,Workers' Compensation,49.00,2
+2019,Late Pymt Penalties - GC 927,16.43,2
+2019,Admin Fee - Health Benefits,1.97,4
+2019,Departmental Services - Other,0.00,26
+2019,Facilities Ops - Other (Svcs),0.00,8
+2019,Health and Medical,0.00,8
+2019,Insurance - Other,0.00,2
+2019,Legal - Other Than Attorney Ge,0.00,8
+2019,SCO Inbound Interface Dept Exp,0.00,8
+2019,Staff Benefits - Other,0.00,4
+2019,Train-Oth-Svcs Excl Salary&Tvl,0.00,4
+2019,Refunds to Reverted Approps,-674.22,3
+2020,Earnings - Perm Civil Svc Empl,2187338.79,111
+2020,Retirement - General,614228.29,36
+2020,Rents and Leases,381196.82,66
+2020,Consolidated Benefits,247332.73,32
+2020,OASDI,127137.98,44
+2020,Accounting,97053.89,62
+2020,IT Svcs -Interagency Agreement,83301.15,21
+2020,Administrative,76810.50,12
+2020,Goods - Other,69626.03,130
+2020,Health Insurance,41041.97,32
+2020,Consult & Prof Svcs-Interdept,39484.00,10
+2020,Printing - Other,35846.75,93
+2020,Medicare Taxation,30585.73,36
+2020,Communications - Other,24534.23,99
+2020,Training - Tuition & Registrat,11186.00,2
+2020,Postage - Other,10022.05,10
+2020,Delivery Services - Couriers,9768.31,68
+2020,Dental Insurance,2914.88,28
+2020,Information Technology,765.00,2
+2020,Vision Care,578.90,28
+2020,Life Insurance,295.56,26
+2020,Employee Assistance PGM Fee,222.40,71
+2020,Departmental Services - Other,162.24,18
+2020,Unemployment Insurance,155.35,1
+2020,Travel - In State - Other,119.46,2
+2020,Workers' Compensation,51.45,4
+2020,Facilities Planning -Gen Svcs,50.85,28
+2020,Advertising,50.00,4
+2020,Admin Fee - Health Benefits,4.50,4
+2020,SCO Inbound Interface Dept Exp,0.00,98
+2020,Staff Benefits - Other,0.00,34
+2020,Facilities Ops - Other (Svcs),0.00,2
+2020,Health and Medical,0.00,2
+2020,Insurance - Other,0.00,2
+2020,Legal - Other Than Attorney Ge,0.00,2
+2020,"Pamphlets, Leaflets, Brochures",0.00,2
+2020,Refunds to Reverted Approps,-10000.00,3
+2021,Earnings - Perm Civil Svc Empl,2645559.52,125
+2021,Retirement - General,737470.54,38
+2021,Rents and Leases,412436.06,70
+2021,Consolidated Benefits,209091.64,30
+2021,IT Svcs -Interagency Agreement,198906.19,37
+2021,Accounting,180573.65,44
+2021,OASDI,153812.61,44
+2021,Earnings - Temp Civil Svc Empl,74289.24,2
+2021,OPEB Employer Contribution,49382.03,32
+2021,Consult & Prof Svcs-Interdept,40820.00,14
+2021,Health Insurance,39243.93,34
+2021,Medicare Taxation,37384.40,38
+2021,Goods - Other,33634.64,112
+2021,Printing - Other,26065.38,80
+2021,Communications - Other,24664.89,107
+2021,Delivery Services - Couriers,13273.69,52
+2021,Postage - Other,7000.00,2
+2021,Dental Insurance,2719.34,30
+2021,Travel - In State - Other,1192.50,30
+2021,Departmental Services - Other,694.51,18
+2021,Vision Care,686.41,28
+2021,Life Insurance,393.06,24
+2021,Employee Assistance PGM Fee,241.04,76
+2021,Workers' Compensation,53.90,4
+2021,Facilities Planning -Gen Svcs,23.00,28
+2021,Admin Fee - Health Benefits,4.02,4
+2021,SCO Inbound Interface Dept Exp,0.00,91
+2021,Est Distr Indirect & Recov Cst,0.00,6
+2021,Facilities Ops - Other (Svcs),0.00,2
+2021,Health and Medical,0.00,2
+2021,Insurance - Other,0.00,2
+2021,"Pamphlets, Leaflets, Brochures",0.00,4
+2021,Staff Benefits - Other,0.00,16
+2021,Refunds to Reverted Approps,-674.22,3
+2021,Administrative,-80395.00,12
+2022,Earnings - Perm Civil Svc Empl,2777656.47,145
+2022,Retirement - General,849396.52,32
+2022,Rents and Leases,444537.62,80
+2022,Consolidated Benefits,190533.47,30
+2022,OASDI,154727.83,56
+2022,Consult & Prof Svcs-Interdept,91862.78,16
+2022,IT Svcs -Interagency Agreement,85559.89,46
+2022,OPEB Employer Contribution,59245.56,32
+2022,Alterations,55000.00,1
+2022,Health Insurance,54146.93,38
+2022,Medicare Taxation,38519.07,42
+2022,Goods - Other,36052.32,106
+2022,Printing - Other,31960.19,110
+2022,Communications - Other,27340.58,113
+2022,Accounting,16030.46,37
+2022,Delivery Services - Couriers,13201.00,63
+2022,Dental Insurance,3130.44,26
+2022,Travel - In State - Other,970.00,32
+2022,Postage - Other,848.59,12
+2022,Vision Care,702.95,28
+2022,Life Insurance,412.56,24
+2022,Employee Assistance PGM Fee,257.60,88
+2022,Training Cntr-Interdept & Comm,175.00,4
+2022,Staff Benefits - Other,100.14,19
+2022,Workers' Compensation,58.80,4
+2022,Admin Fee - Health Benefits,12.59,8
+2022,SCO Inbound Interface Dept Exp,0.00,104
+2022,Est Distr Indirect & Recov Cst,0.00,6
+2022,Facilities Ops - Other (Svcs),0.00,2
+2022,Health and Medical,0.00,2
+2022,Insurance - Other,0.00,16
+2022,"Pamphlets, Leaflets, Brochures",0.00,2
+2022,Facilities Planning -Gen Svcs,-633.08,61
+2022,Departmental Services - Other,-694.51,16
+2022,Administrative,-13898.00,4
+2023,Earnings - Perm Civil Svc Empl,2980794.07,140
+2023,Retirement - General,939193.88,60
+2023,Rents and Leases,448918.08,81
+2023,Consolidated Benefits,216413.04,31
+2023,OASDI,170818.12,78
+2023,Consult & Prof Svcs-Interdept,163886.00,28
+2023,IT Svcs -Interagency Agreement,99230.00,14
+2023,Health Insurance,65006.71,34
+2023,OPEB Employer Contribution,55436.46,55
+2023,Communications - Other,41999.21,115
+2023,Medicare Taxation,41738.61,41
+2023,Goods - Other,24121.61,76
+2023,Printing - Other,23893.81,50
+2023,Postage - Other,19229.25,13
+2023,Accounting,13600.01,25
+2023,Computers & Computer Equipment,8534.52,2
+2023,Disability Leave - Nonindustri,3935.05,2
+2023,Dental Insurance,3151.86,27
+2023,Delivery Services - Couriers,2625.00,20
+2023,Travel - In State - Other,858.75,24
+2023,Vision Care,636.79,27
+2023,Life Insurance,412.56,24
+2023,Employee Assistance PGM Fee,272.88,65
+2023,Staff Benefits - Other,170.77,62
+2023,Training - Tuition & Registrat,99.00,2
+2023,Workers' Compensation,58.80,5
+2023,Admin Fee - Health Benefits,15.37,5
+2023,Facilities Planning -Gen Svcs,0.00,30
+2023,SCO Inbound Interface Dept Exp,0.00,85
+2023,Administrative,0.00,8
+2023,Departmental Services - Other,0.00,8
+2023,Est Distr Indirect & Recov Cst,0.00,6
+2023,Facilities Ops - Other (Svcs),0.00,2
+2023,Insurance - Other,0.00,2
+2023,Legal - Other Than Attorney Ge,0.00,2
+2023,"Pamphlets, Leaflets, Brochures",0.00,2
+2023,Refunds to Reverted Approps,-1327.48,33
+2023,Alterations,-55000.00,1
+2024,Earnings - Perm Civil Svc Empl,3239059.71,212
+2024,Retirement - General,838896.53,57
+2024,Rents and Leases,431430.23,70
+2024,Consolidated Benefits,235289.51,33
+2024,OASDI,195785.07,81
+2024,Consult & Prof Svcs-Interdept,181678.50,20
+2024,Goods - Other,131002.68,83
+2024,Health Insurance,84596.32,39
+2024,Earnings - Temp Civil Svc Empl,77806.10,2
+2024,OPEB Employer Contribution,62765.07,73
+2024,Disability Leave - Nonindustri,59063.99,18
+2024,Medicare Taxation,47411.89,37
+2024,Accounting,44334.46,44
+2024,Communications - Other,41860.98,105
+2024,IT Svcs -Interagency Agreement,39111.67,16
+2024,Administrative,29833.25,11
+2024,Printing - Other,23054.48,76
+2024,Consolidated Data Centers,16798.65,30
+2024,IT Svcs-Oth(Security/Archival),11051.96,37
+2024,Staff Benefits - Other,9935.19,67
+2024,Delivery Services - Couriers,4148.00,21
+2024,Facilities Planning -Gen Svcs,4042.11,28
+2024,Dental Insurance,2990.74,26
+2024,Travel - In State - Other,993.55,26
+2024,Postage - Other,937.97,15
+2024,Vision Care,767.86,26
+2024,Life Insurance,393.06,24
+2024,Legal - Other Than Attorney Ge,366.00,5
+2024,Employee Assistance PGM Fee,293.55,88
+2024,Departmental Services - Other,69.39,12
+2024,"Pamphlets, Leaflets, Brochures",44.24,11
+2024,Workers' Compensation,38.75,5
+2024,Admin Fee - Health Benefits,25.01,18
+2024,SCO Inbound Interface Dept Exp,0.00,119
+2024,Est Distr Indirect & Recov Cst,0.00,4
+2024,Facilities Ops - Other (Svcs),0.00,2
+2024,Insurance - Other,0.00,2
+2024,Training - Tuition & Registrat,0.00,4
+2024,Training Cntr-Interdept & Comm,0.00,2
+2025,Earnings - Perm Civil Svc Empl,3322644.89,263
+2025,Retirement - General,1009190.82,84
+2025,Rents and Leases,420931.23,34
+2025,Consolidated Benefits,257670.66,34
+2025,OASDI,195160.31,84
+2025,IT Svcs -Interagency Agreement,121927.68,29
+2025,Administrative,119313.00,20
+2025,Health Insurance,99945.39,26
+2025,Medicare Taxation,46996.77,48
+2025,Consolidated Data Centers,28639.80,50
+2025,Communications - Other,24269.58,65
+2025,Goods - Other,22448.91,98
+2025,Disability Leave - Nonindustri,17185.90,8
+2025,Facilities Planning -Gen Svcs,12324.09,43
+2025,Delivery Services - Couriers,10370.10,44
+2025,Facilities Ops - Other (Svcs),6402.00,5
+2025,Consult & Prof Svcs-Interdept,5719.60,2
+2025,Printing - Other,5546.87,43
+2025,Telephone Services,4348.93,26
+2025,IT Svcs-Oth(Security/Archival),3127.34,35
+2025,Dental Insurance,2946.00,26
+2025,OPEB Employer Contribution,2727.09,55
+2025,Earnings - Temp Civil Svc Empl,1301.32,2
+2025,Workers' Compensation,1146.76,32
+2025,Services & Rentals - Other,950.00,2
+2025,Staff Benefits - Other,862.55,56
+2025,Travel - In State - Other,810.65,20
+2025,Vision Care,753.30,28
+2025,Postage - Other,407.53,6
+2025,Life Insurance,402.81,24
+2025,Legal - Other Than Attorney Ge,366.00,5
+2025,Employee Assistance PGM Fee,287.85,88
+2025,Departmental Services - Other,181.65,17
+2025,Insurance - Other,48.00,5
+2025,Admin Fee - Health Benefits,1.04,6
+2025,SCO Inbound Interface Dept Exp,0.00,117
+2025,Est Distr Indirect & Recov Cst,0.00,4
+2025,Refunds to Reverted Approps,-1448.49,15
+2025,Accounting,-22221.30,40

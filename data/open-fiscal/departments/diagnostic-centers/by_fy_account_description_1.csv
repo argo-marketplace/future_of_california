@@ -1,0 +1,428 @@
+fiscal_year_begin,account_description_1,sum,count
+2019,Earnings - Perm Civil Svc Empl,6281563.66,376
+2019,Special Repairs & Defer Mainte,3058882.69,7
+2019,Retirement - General,2433957.12,195
+2019,Earnings-Exempt/Statutory Empl,2017942.86,21
+2019,Health Insurance,947954.45,188
+2019,Indirect Distributed Cost,622788.50,3
+2019,Flex Elect Contributions,392423.18,166
+2019,OASDI,349471.25,232
+2019,Other Land Vehicles,160657.23,4
+2019,Medicare Taxation,129474.39,196
+2019,Computers & Computer Equipment,119426.77,12
+2019,Facilities Ops - Other (Svcs),106874.56,69
+2019,Electricity,106063.03,34
+2019,Telephone Services,93771.82,87
+2019,Travel-In State-Per Diem Meals,92007.14,210
+2019,Facilities Ops -Other (Goods),84764.88,109
+2019,Workers' Compensation,76985.41,53
+2019,Facilities Maintenance Svcs,56466.81,48
+2019,Dental Insurance,53492.87,158
+2019,Educational Supplies,48468.96,64
+2019,(other),38509.79,1390
+2019,Earnings - Temp Civil Svc Empl,37414.49,33
+2019,Security,34429.22,31
+2019,"Cell Phones, PDAs, Pager Svcs",32048.72,41
+2019,Internet Service,31079.37,28
+2019,Consult & Prof Svcs Extern Oth,30901.50,41
+2019,Furniture,28600.08,11
+2019,Software,28170.95,22
+2019,Administrative,25408.66,58
+2019,IT Services - Software Maint,23229.78,19
+2019,Gasoline,19462.60,33
+2019,Subsistence and Personal Care,19122.53,27
+2019,Utilities - Other,17144.61,14
+2019,Travel - OST-Per Diem - Meals,17039.52,38
+2019,Training - Tuition & Registrat,16599.89,81
+2019,Travel-In State-Commercial Air,13529.65,33
+2019,Miscellaneous Equipment,12775.39,8
+2019,Office Copiers - Maintenance,12337.46,51
+2019,Goods - Other,12264.49,6
+2019,Office Supplies - Misc,12263.98,48
+2019,"IT Supplies (Paper, Toner, etc",12160.97,9
+2019,Water,11269.27,14
+2019,Office Equipment,10734.14,35
+2019,Natural Gas,10251.04,28
+2019,Travel - Out of State - Other,9803.00,37
+2019,Safety And Maintenance Equip,9747.36,1
+2019,Vision Care,8780.77,158
+2019,Facilities Planning -Gen Svcs,8734.60,5
+2019,Dues and Memberships,8704.00,68
+2019,Food,8549.50,8
+2019,Disability Leave - Industrial,7964.31,2
+2019,Quartering & Housekeeping Supp,7653.76,8
+2019,IT Services - Hardware Maint,6676.82,7
+2019,Vehicle Maintena & Repair Svcs,6288.05,27
+2019,Interpreters,5283.00,8
+2019,Waste Removal,4385.16,11
+2019,Sewer,4104.77,12
+2019,OT Earn Oth than to Temp Help,4097.18,13
+2019,Staff Benefits - Other,4023.80,217
+2019,Travel - OST - Commercial Air,3185.35,3
+2019,Other Vehicle Operations Svcs,3181.75,4
+2020,Earnings-Exempt/Statutory Empl,5995192.44,83
+2020,Earnings - Perm Civil Svc Empl,2664208.41,474
+2020,Retirement - General,2080165.69,162
+2020,Health Insurance,889053.32,146
+2020,Facilities Ops -Other (Goods),790869.27,137
+2020,Special Repairs & Defer Mainte,701008.95,24
+2020,Flex Elect Contributions,432851.58,141
+2020,OASDI,337200.33,191
+2020,Telephone Services,175492.78,176
+2020,Electricity,155638.56,47
+2020,Medicare Taxation,121206.59,180
+2020,Facilities Ops - Other (Svcs),93597.05,61
+2020,Security,70234.77,29
+2020,Internet Service,57782.00,48
+2020,"Cell Phones, PDAs, Pager Svcs",55038.26,65
+2020,Facilities Maintenance Svcs,53741.95,63
+2020,Dental Insurance,51867.07,135
+2020,Workers' Compensation,48439.02,90
+2020,Software,45983.18,42
+2020,Disability Leave - Industrial,41421.34,10
+2020,Utilities - Other,32882.23,25
+2020,Computers & Computer Equipment,26306.26,16
+2020,Water,23488.47,24
+2020,Training - Tuition & Registrat,22500.26,115
+2020,Natural Gas,17996.06,47
+2020,Miscellaneous Equipment,16918.05,10
+2020,Dues and Memberships,14934.80,82
+2020,Educational Supplies,14140.93,72
+2020,Office Copiers - Maintenance,12951.83,63
+2020,Office Supplies - Misc,11869.39,32
+2020,Earnings - Temp Civil Svc Empl,10457.26,20
+2020,Vehicle Maintena & Repair Svcs,9979.52,38
+2020,Unemployment Insurance,9759.19,11
+2020,Waste Removal,9120.48,23
+2020,Departmental Services - Other,8525.45,55
+2020,Sewer,8487.23,24
+2020,Office Equipment,8306.95,36
+2020,OT Earn Oth than to Temp Help,8247.31,11
+2020,Vision Care,8104.60,133
+2020,IT Services - Software Maint,7165.60,6
+2020,Other Items of Expense - Goods,6797.51,4
+2020,Goods - Other,6796.48,8
+2020,Subsistence and Personal Care,6527.70,38
+2020,"IT Supplies (Paper, Toner, etc",6403.76,16
+2020,Consult & Prof Svcs Extern Oth,5589.00,12
+2020,Library Pur excl UC/CSUC/Oth E,5576.35,24
+2020,Subscriptions,5572.50,8
+2020,Furniture,4723.25,12
+2020,Facilities Planning -Gen Svcs,4520.17,7
+2020,Interpreters,4355.00,9
+2020,Safety And Maintenance Equip,4007.69,1
+2020,Gasoline,3931.08,34
+2020,Other Vehicle Operations Svcs,3484.00,6
+2020,Insurance - Vehicle,3144.00,3
+2020,Advertising,1550.00,5
+2020,Office Copiers - Supplies,1500.66,1
+2020,Employee Assistance PGM Fee,1170.38,344
+2020,Information Technology,1062.58,5
+2020,Life Insurance,952.23,113
+2020,Quartering & Housekeeping Supp,758.25,2
+2020,(other),-620067.94,946
+2021,Earnings-Exempt/Statutory Empl,6759599.23,93
+2021,Earnings - Perm Civil Svc Empl,3088142.66,335
+2021,Retirement - General,2327429.12,169
+2021,Health Insurance,913260.23,155
+2021,Special Repairs & Defer Mainte,763000.15,10
+2021,Facilities Ops - Other (Svcs),432268.11,84
+2021,OASDI,359105.52,219
+2021,Computers & Computer Equipment,288027.67,37
+2021,OPEB Employer Contribution,265105.52,128
+2021,Flex Elect Contributions,230620.38,151
+2021,Workers' Compensation,159050.64,90
+2021,Medicare Taxation,133927.95,211
+2021,Facilities Ops -Other (Goods),124341.27,107
+2021,Software,68346.00,57
+2021,Dental Insurance,50948.94,148
+2021,Electricity,44617.62,53
+2021,Disability Leave - Industrial,32327.55,5
+2021,Travel-In State-Per Diem Meals,27527.99,134
+2021,Educational Supplies,25215.18,36
+2021,OT Earn Oth than to Temp Help,21215.24,19
+2021,Earnings - Temp Civil Svc Empl,18747.60,19
+2021,Facilities Maintenance Svcs,18287.90,80
+2021,"IT Supplies (Paper, Toner, etc",17036.73,31
+2021,Other Items of Expense - Goods,16522.94,14
+2021,Consult & Prof Svcs Extern Oth,15710.00,25
+2021,Miscellaneous Equipment,15651.67,2
+2021,Quartering & Housekeeping Supp,14617.51,18
+2021,Subsistence and Personal Care,10880.92,22
+2021,Natural Gas,10575.35,49
+2021,Office Equipment,9894.70,30
+2021,Office Copiers - Maintenance,9243.10,72
+2021,Medical Equipment,9137.35,3
+2021,Office Supplies - Misc,8911.65,31
+2021,Medical & Health Care Payments,8368.56,1
+2021,Tools,8269.61,4
+2021,Vision Care,7773.80,136
+2021,Vehicle Maintena & Repair Svcs,7509.07,45
+2021,IT Services - Hardware Maint,7314.41,4
+2021,Gasoline,7178.17,51
+2021,Communications Equipment,7013.48,9
+2021,Water,5931.49,26
+2021,Other Vehicle Operations Svcs,4513.14,9
+2021,Furniture,4482.30,4
+2021,Interpreters,4299.50,6
+2021,Goods - Other,4234.43,16
+2021,"Cell Phones, PDAs, Pager Svcs",4219.08,69
+2021,Security,4005.00,17
+2021,Travel - OST-Per Diem - Meals,3892.83,10
+2021,Insurance - Vehicle,3614.00,3
+2021,Kitchen And Laundry Equipment,3013.00,1
+2021,Postage - Other,2794.44,3
+2021,Travel-In State-Commercial Air,2721.59,4
+2021,Subscriptions,2199.75,3
+2021,Departmental Services - Other,1910.29,48
+2021,Printing - Other,1890.79,5
+2021,Health and Medical,1890.55,7
+2021,Travel - Out of State - Other,1834.00,9
+2021,Staff Benefits - Other,1822.67,83
+2021,Postage - General,1797.63,28
+2021,Training - Tuition & Registrat,1620.76,81
+2021,(other),-8063.69,1697
+2022,Earnings-Exempt/Statutory Empl,6802280.28,87
+2022,Earnings - Perm Civil Svc Empl,2805681.47,437
+2022,Retirement - General,2555887.94,191
+2022,Special Repairs & Defer Mainte,2191246.61,6
+2022,Health Insurance,921872.51,164
+2022,OASDI,359855.15,233
+2022,OPEB Employer Contribution,318846.75,153
+2022,Computers & Computer Equipment,303295.67,34
+2022,Flex Elect Contributions,219216.35,164
+2022,Facilities Ops - Other (Svcs),143494.28,78
+2022,Electricity,139467.37,36
+2022,Medicare Taxation,132341.97,216
+2022,Workers' Compensation,132297.68,121
+2022,Telephone Services,98941.24,77
+2022,Earnings - Temp Civil Svc Empl,98813.80,33
+2022,Software,74927.23,71
+2022,Travel-In State-Per Diem Meals,74258.59,322
+2022,Facilities Ops -Other (Goods),73929.81,74
+2022,"IT Supplies (Paper, Toner, etc",57092.68,24
+2022,Facilities Maintenance Svcs,54710.55,63
+2022,Dental Insurance,47870.80,140
+2022,OT Earn Oth than to Temp Help,47418.98,14
+2022,Educational Supplies,39326.91,52
+2022,Goods - Other,36141.00,19
+2022,Natural Gas,33975.25,27
+2022,"Cell Phones, PDAs, Pager Svcs",31526.74,46
+2022,Disability Leave - Industrial,29665.94,9
+2022,(other),24237.02,1643
+2022,Internet Service,23471.54,16
+2022,Gasoline,22403.94,42
+2022,Office Supplies - Misc,21158.35,49
+2022,Consult & Prof Svcs Extern Oth,20559.00,27
+2022,Other Land Vehicles,18577.13,1
+2022,Quartering & Housekeeping Supp,18443.54,21
+2022,Office Copiers - Maintenance,17880.51,55
+2022,Utilities - Other,16228.69,14
+2022,Vehicle Maintena & Repair Svcs,12919.04,60
+2022,Training - Tuition & Registrat,12824.39,77
+2022,Water,11367.20,18
+2022,Miscellaneous Equipment,9136.41,3
+2022,Library Pur excl UC/CSUC/Oth E,8711.44,8
+2022,Subsistence and Personal Care,7697.48,14
+2022,Dues and Memberships,7619.55,83
+2022,Vision Care,7533.97,136
+2022,Insurance - Vehicle,6666.00,3
+2022,Training - Other (Goods),6099.00,3
+2022,Travel - OST-Per Diem - Meals,5686.07,9
+2022,Furniture,5255.59,3
+2022,Waste Removal,5112.20,12
+2022,IT Services - Hardware Maint,5004.00,3
+2022,Security,4608.00,15
+2022,Interpreters,4580.47,8
+2022,Other Vehicle Operations Svcs,4563.97,8
+2022,Departmental Services - Other,4420.76,15
+2022,Travel - Out of State - Other,3519.00,9
+2022,"Postage Meters - Rental, Repai",3503.25,3
+2022,Sewer,3446.07,18
+2022,Travel-In State-Per Diem Lodgi,3294.08,4
+2022,Travel-In State-Commercial Air,3126.41,11
+2022,Staff Benefits - Other,3026.15,138
+2022,Food,3022.00,25
+2023,Earnings-Exempt/Statutory Empl,7283107.86,79
+2023,Retirement - General,2645668.60,170
+2023,Earnings - Perm Civil Svc Empl,2490782.53,386
+2023,Special Repairs & Defer Mainte,1199936.05,10
+2023,Health Insurance,1012898.22,180
+2023,Safety And Maintenance Equip,508527.19,1
+2023,OASDI,350235.75,225
+2023,Earnings - Temp Civil Svc Empl,335413.04,47
+2023,OPEB Employer Contribution,299366.36,153
+2023,Flex Elect Contributions,204189.94,151
+2023,Computers & Computer Equipment,186999.70,26
+2023,Electricity,163010.60,32
+2023,Facilities Ops - Other (Svcs),158738.92,89
+2023,Medicare Taxation,139241.89,201
+2023,Workers' Compensation,116247.27,113
+2023,Facilities Ops -Other (Goods),112084.51,75
+2023,Telephone Services,93731.03,96
+2023,Travel-In State-Per Diem Meals,77574.52,462
+2023,Facilities Maintenance Svcs,71261.53,74
+2023,Software,65430.77,51
+2023,OT Earn Oth than to Temp Help,54370.43,17
+2023,Dental Insurance,46347.25,135
+2023,Office Equipment,43940.54,7
+2023,Other Land Vehicles,35558.60,2
+2023,(other),33801.73,1790
+2023,Educational Supplies,29475.92,53
+2023,"Cell Phones, PDAs, Pager Svcs",27121.64,42
+2023,Training - Tuition & Registrat,26816.00,133
+2023,"IT Supplies (Paper, Toner, etc",25050.84,28
+2023,Internet Service,23654.20,18
+2023,Gasoline,22023.02,43
+2023,Disability Leave - Industrial,20800.15,1
+2023,Natural Gas,19735.85,28
+2023,Quartering & Housekeeping Supp,16882.39,20
+2023,Office Supplies - Misc,15522.40,31
+2023,Travel-In State-Per Diem Lodgi,15162.10,18
+2023,Utilities - Other,14843.57,15
+2023,Vehicle Maintena & Repair Svcs,14113.11,45
+2023,Water,13093.80,15
+2023,Office Copiers - Maintenance,12988.50,56
+2023,Dues and Memberships,9573.30,64
+2023,Other Vehicle Operations Svcs,9373.53,22
+2023,Travel - OST-Per Diem - Meals,9267.85,27
+2023,Communications Equipment,9031.10,6
+2023,Consult & Prof Svcs Extern Oth,8900.00,10
+2023,Subsistence and Personal Care,8732.52,14
+2023,Travel-In State-Commercial Air,8718.63,13
+2023,Travel - Out of State - Other,8701.00,24
+2023,Vision Care,7360.30,135
+2023,Disability Leave - Nonindustri,6990.61,2
+2023,Staff Benefits - Other,6780.45,192
+2023,Goods - Other,6661.15,14
+2023,Insurance - Vehicle,6657.00,3
+2023,Waste Removal,6502.48,12
+2023,Kitchen And Laundry Equipment,5842.55,2
+2023,Interpreters,5225.33,16
+2023,Departmental Services - Other,4617.96,4
+2023,Security,4149.00,15
+2023,Unemployment Insurance,4050.00,1
+2023,Sewer,4028.16,15
+2023,Travel - OST - Commercial Air,3473.41,8
+2024,Earnings-Exempt/Statutory Empl,8180665.33,297
+2024,Earnings - Perm Civil Svc Empl,2779211.31,768
+2024,Retirement - General,2541973.53,184
+2024,Health Insurance,1224996.01,171
+2024,Special Repairs & Defer Mainte,1120986.18,11
+2024,OASDI,380876.29,328
+2024,OPEB Employer Contribution,321940.06,165
+2024,Flex Elect Contributions,232422.48,147
+2024,Facilities Ops - Other (Svcs),190303.60,96
+2024,Electricity,166182.91,31
+2024,Facilities Maintenance Svcs,156988.41,90
+2024,Medicare Taxation,153092.96,400
+2024,Earnings - Temp Civil Svc Empl,147250.52,34
+2024,Workers' Compensation,133043.14,112
+2024,IT Svcs-Oth(Security/Archival),102268.56,44
+2024,Telephone Services,86728.30,93
+2024,Facilities Ops -Other (Goods),83784.54,106
+2024,Travel-In State-Per Diem Meals,66439.75,396
+2024,Computers & Computer Equipment,57611.17,22
+2024,OT Earn Oth than to Temp Help,56254.39,15
+2024,Travel-In State-Per Diem Lodgi,52820.41,67
+2024,Office Equipment,47263.64,18
+2024,Dental Insurance,46316.19,138
+2024,Software,46285.27,32
+2024,(other),44745.39,2091
+2024,Water,43899.16,28
+2024,Other Land Vehicles,38645.84,1
+2024,"Cell Phones, PDAs, Pager Svcs",37277.02,38
+2024,Training - Tuition & Registrat,33317.62,100
+2024,Communications Equipment Maint,24667.20,1
+2024,Internet Service,24204.70,14
+2024,Quartering & Housekeeping Supp,23616.26,18
+2024,Natural Gas,22217.71,29
+2024,Insurance - Vehicle,20470.00,3
+2024,Educational Supplies,19596.45,41
+2024,Consult & Prof Svcs Extern Oth,19562.00,19
+2024,Office Supplies - Misc,16899.43,28
+2024,Gasoline,14828.71,28
+2024,Office Copiers - Maintenance,14801.20,25
+2024,Subscriptions,12226.95,8
+2024,"IT Supplies (Paper, Toner, etc",12092.10,30
+2024,Security,11836.27,20
+2024,Interpreters,11001.32,11
+2024,Dues and Memberships,10571.15,102
+2024,Goods - Other,9919.65,8
+2024,Travel - OST-Per Diem -Lodging,9871.55,6
+2024,Travel - In State -Private Car,9722.40,83
+2024,Travel-In State-Commercial Air,9358.56,15
+2024,Waste Removal,9218.75,12
+2024,Vehicle Maintena & Repair Svcs,9176.83,50
+2024,Staff Benefits - Other,8296.65,237
+2024,Conferences,8218.85,28
+2024,Subsistence and Personal Care,8196.01,23
+2024,Sewer,8038.71,17
+2024,Vision Care,7941.88,135
+2024,Unemployment Insurance,7850.00,5
+2024,Travel - OST-Per Diem - Meals,6626.57,29
+2024,Other Items of Expense - Misc,6439.04,2
+2024,Other Vehicle Operations Svcs,6326.00,20
+2024,Disability Leave - Industrial,5787.88,3
+2024,Travel - Out of State - Other,4251.25,18
+2025,Earnings-Exempt/Statutory Empl,8398373.81,87
+2025,Earnings - Perm Civil Svc Empl,3251590.65,472
+2025,Retirement - General,3064097.85,214
+2025,Health Insurance,1385837.20,151
+2025,Special Repairs & Defer Mainte,859882.51,7
+2025,OASDI,410242.85,233
+2025,Internet Service,397637.04,27
+2025,Flex Elect Contributions,243351.51,148
+2025,Earnings - Temp Civil Svc Empl,212355.99,34
+2025,Facilities Maintenance Svcs,187891.65,146
+2025,Disability Leave - Industrial,175945.43,22
+2025,Medicare Taxation,169153.53,189
+2025,Computers & Computer Equipment,164767.49,3
+2025,Workers' Compensation,162954.74,116
+2025,Electricity,160839.39,31
+2025,Facilities Ops -Other (Goods),118553.71,60
+2025,Facilities Ops - Other (Svcs),109015.75,63
+2025,Travel-In State-Per Diem Meals,105532.60,613
+2025,Travel-In State-Per Diem Lodgi,89223.83,140
+2025,Telephone Services,72675.52,76
+2025,OT Earn Oth than to Temp Help,66751.67,16
+2025,Dental Insurance,48534.48,136
+2025,Water,40413.31,27
+2025,"Cell Phones, PDAs, Pager Svcs",40010.70,40
+2025,Subscriptions,37524.06,21
+2025,Insurance - Vehicle,37133.00,3
+2025,Information Technology,36122.31,2
+2025,Security,33952.16,22
+2025,Vehicle Maintena & Repair Svcs,29144.31,48
+2025,OPEB Employer Contribution,25595.92,44
+2025,Software,24989.92,33
+2025,Gasoline,24541.44,30
+2025,Natural Gas,22003.32,23
+2025,Educational Supplies,21047.16,26
+2025,Office Supplies - Misc,19263.66,27
+2025,Training - Tuition & Registrat,19207.25,117
+2025,(other),17518.72,2198
+2025,Miscellaneous Client Services,14827.17,10
+2025,Travel - OST - Commercial Air,14441.68,16
+2025,Office Copiers - Maintenance,13947.32,25
+2025,Dues and Memberships,12027.86,95
+2025,"IT Supplies (Paper, Toner, etc",10821.77,22
+2025,Consult & Prof Svcs Extern Oth,9639.00,10
+2025,Sewer,9435.25,16
+2025,Quartering & Housekeeping Supp,9323.20,12
+2025,Travel-In State-Commercial Air,8617.38,12
+2025,Travel - In State - Other,8498.45,53
+2025,Vision Care,8237.70,135
+2025,Waste Removal,7689.94,10
+2025,Interpreters,7573.59,11
+2025,Office Equipment,7307.92,13
+2025,Other Vehicle Operations Svcs,5896.00,16
+2025,"Postage Meters - Rental, Repai",5632.61,16
+2025,Staff Benefits - Other,4901.35,172
+2025,IT Services - Software Maint,4332.96,1
+2025,Travel - OST-Per Diem - Meals,4137.00,13
+2025,Travel - Out of State - Other,3578.00,10
+2025,Travel - In State - Rental Car,2557.81,8
+2025,Miscellaneous Equipment,2521.95,1
+2025,Departmental Services - Other,2320.00,4
+2025,Delivery Services - Couriers,1677.72,85

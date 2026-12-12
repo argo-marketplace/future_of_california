@@ -1,0 +1,153 @@
+fiscal_year_begin,account_category_1,sum,count
+2017,Salaries & Wages,2976097.88,120
+2017,Staff Benefits,1392736.24,627
+2017,Consulting & Professional Svcs,848279.62,14
+2017,Facilities Operation,412769.45,9
+2017,General Expense,72879.48,14
+2017,Communications,38946.39,7
+2017,Non-Capital Asset Purchases,33836.97,3
+2017,Training,32751.31,6
+2017,Travel,30964.13,151
+2017,Information Technology,14860.86,6
+2017,Departmental Services,6391.00,4
+2017,Postage,4057.94,3
+2017,Printing,180.00,1
+2018,Salaries & Wages,7498052.26,308
+2018,Staff Benefits,3535070.08,1334
+2018,Consulting & Professional Svcs,1833682.70,141
+2018,Facilities Operation,1171037.61,184
+2018,Non-Capital Asset Purchases,701674.47,181
+2018,Information Technology,567671.14,64
+2018,Communications,313073.83,160
+2018,General Expense,163380.65,265
+2018,Travel,94954.63,693
+2018,Training,27193.13,74
+2018,Postage,22573.12,44
+2018,Capital Asset Purchases,13865.62,12
+2018,Printing,12962.65,35
+2018,Other Special Items of Expense,6916.86,4
+2018,Other Items of Expense,4996.65,327
+2018,Departmental Services,-50.00,5
+2019,Salaries & Wages,8937669.50,490
+2019,Staff Benefits,4441117.51,1455
+2019,Facilities Operation,1555933.71,399
+2019,Consulting & Professional Svcs,542429.20,237
+2019,Information Technology,481446.07,108
+2019,General Expense,302953.05,449
+2019,Travel,131574.54,812
+2019,Capital Asset Purchases,112691.33,24
+2019,Communications,91219.58,246
+2019,Training,15259.36,135
+2019,Postage,13832.65,70
+2019,Other Special Items of Expense,3264.16,8
+2019,Printing,2306.59,23
+2019,Other Items of Expense,2173.24,758
+2019,Non-Capital Asset Purchases,481.44,337
+2019,Insurance,100.06,1
+2019,Unappropriated Expenses,0.00,2
+2020,Salaries & Wages,9750270.69,679
+2020,Staff Benefits,4743230.74,1858
+2020,Facilities Operation,1554068.35,248
+2020,Consulting & Professional Svcs,733586.98,117
+2020,Information Technology,662124.46,165
+2020,General Expense,379806.80,446
+2020,Non-Capital Asset Purchases,226762.28,243
+2020,Communications,132480.31,251
+2020,Capital Asset Purchases,59030.39,62
+2020,Postage,15207.95,57
+2020,Training,9403.60,30
+2020,Travel,2788.58,34
+2020,Other Items of Expense,860.47,383
+2020,Insurance,89.64,1
+2020,Printing,0.00,8
+2020,Unappropriated Expenses,-402.35,2
+2021,Salaries & Wages,10903442.19,608
+2021,Staff Benefits,5221126.29,2080
+2021,Facilities Operation,1933957.18,279
+2021,Information Technology,1452702.85,202
+2021,Consulting & Professional Svcs,473040.13,161
+2021,General Expense,345524.89,465
+2021,Non-Capital Asset Purchases,121604.16,165
+2021,Communications,112572.82,349
+2021,Travel,42221.31,254
+2021,Postage,16296.62,68
+2021,Printing,15149.20,115
+2021,Capital Asset Purchases,12312.93,22
+2021,Training,12132.97,28
+2021,Departmental Services,8400.00,5
+2021,Other Items of Expense,1373.16,438
+2021,Insurance,179.00,1
+2021,Unappropriated Expenses,-125.39,1
+2022,Salaries & Wages,11665849.33,524
+2022,Staff Benefits,5939795.60,1825
+2022,Consulting & Professional Svcs,1639027.60,292
+2022,Facilities Operation,1619378.25,450
+2022,Information Technology,1125698.89,198
+2022,General Expense,511541.90,486
+2022,Non-Capital Asset Purchases,339874.00,209
+2022,Travel,116238.25,640
+2022,Communications,110992.50,457
+2022,Printing,32508.10,93
+2022,Training,22785.00,38
+2022,Other Special Items of Expense,15000.00,21
+2022,Departmental Services,14365.82,66
+2022,Postage,13702.73,84
+2022,Other Items of Expense,2765.69,655
+2022,Capital Asset Purchases,520.63,10
+2022,Insurance,477.72,3
+2022,Unappropriated Expenses,-122.33,5
+2023,Salaries & Wages,12973808.75,362
+2023,Staff Benefits,6751120.35,1643
+2023,Facilities Operation,1556816.56,368
+2023,Information Technology,1091769.01,114
+2023,Non-Capital Asset Purchases,476749.46,236
+2023,General Expense,309200.48,346
+2023,Consulting & Professional Svcs,287319.04,202
+2023,Travel,113362.08,540
+2023,Communications,90267.43,395
+2023,,82316.01,28
+2023,Training,21628.81,7
+2023,Departmental Services,15090.01,40
+2023,Other Items of Expense,12820.67,532
+2023,Capital Asset Purchases,10234.57,16
+2023,Printing,9157.84,47
+2023,Capital Asset Construction,2809.00,5
+2023,Utilities,1002.94,5
+2023,Insurance,0.00,7
+2023,Unappropriated Expenses,-959.91,31
+2024,Salaries & Wages,14220621.86,623
+2024,Staff Benefits,6734731.51,1961
+2024,Facilities Operation,1683003.72,462
+2024,Information Technology,823233.92,130
+2024,,476725.74,127
+2024,General Expense,295799.05,221
+2024,Consulting & Professional Svcs,182005.77,146
+2024,Communications,125571.61,493
+2024,Travel,100119.77,472
+2024,Capital Asset Purchases,24536.41,5
+2024,Training,19946.04,25
+2024,Departmental Services,17387.31,21
+2024,Printing,17226.79,41
+2024,Postage,14582.62,37
+2024,Non-Capital Asset Purchases,13414.39,23
+2024,Other Items of Expense,2995.86,490
+2024,Insurance,825.60,2
+2024,Unappropriated Expenses,-959316.84,7
+2025,Salaries & Wages,14171872.89,512
+2025,Staff Benefits,7301204.36,1694
+2025,Facilities Operation,1698414.60,311
+2025,Non-Capital Asset Purchases,1050950.74,80
+2025,Information Technology,933865.07,113
+2025,General Expense,649590.30,329
+2025,,442333.34,117
+2025,Consulting & Professional Svcs,189013.02,160
+2025,Travel,132488.14,500
+2025,Departmental Services,131445.77,21
+2025,Printing,82931.51,77
+2025,Communications,80211.86,310
+2025,Capital Asset Purchases,23674.30,10
+2025,Postage,15672.73,67
+2025,Training,13855.61,15
+2025,Other Items of Expense,8315.99,571
+2025,Insurance,834.74,3
+2025,Unappropriated Expenses,73.05,26
