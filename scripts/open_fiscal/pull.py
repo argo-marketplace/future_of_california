@@ -57,6 +57,22 @@ def frames(path):
         yield path.name, pd.read_csv(path, dtype=str, low_memory=False, encoding_errors="replace")
 
 
+def department_urls(bu):
+    """Spending-file URLs for one business unit, read from the pointer CSV."""
+    pointer = ROOT / "discovery/pointers/DepartmentSpendingTransactionPointer.csv"
+    if not pointer.exists():
+        return []
+    code = re.compile(rf"(?<![0-9])0*{int(bu)}(?![0-9])")
+    urls = []
+    for line in pointer.read_text().splitlines():
+        found = re.findall(r"https?://[^\s,\"'<>]+", line)
+        name_part = re.sub(r"https?://[^\s,\"'<>]+", "", line)
+        file_names = " ".join(u.rsplit("/", 1)[-1] for u in found)
+        if found and (re.search(rf"BU_?0*{int(bu)}(?![0-9])", file_names, re.I) or code.search(name_part)):
+            urls.extend(found)
+    return sorted(set(urls))
+
+
 def pick(cols, rx):
     return [c for c in cols if rx.search(c)]
 
@@ -71,8 +87,7 @@ def main():
         if done.exists() and json.loads(done.read_text()).get("files") and row.get("refresh", "").strip() != "yes":
             print(f"{slug}: already pulled, skipping")
             continue
-        pat = re.compile(rf"(?:BU_?0*{int(bu)}\b|[_\-/]0*{bu}[_.\-])", re.I)
-        urls = [f["url"] for f in links if pat.search(f["url"].rsplit("/", 1)[-1]) and "spend" in f["url"].lower()]
+        urls = department_urls(bu)
         out.mkdir(parents=True, exist_ok=True)
         manifest = {"bu": bu, "name": row["name"], "matched_urls": urls, "files": [], "errors": {}}
         parts = []

@@ -74,6 +74,20 @@ def main():
         "errors": errors,
         "files": [{"url": f, "found_on": sorted(src)} for f, src in sorted(files.items())],
     }
+    # The download tables are filled from "pointer" CSVs on Azure blob storage.
+    # Save each one (it is the index of downloadable files) and add its links.
+    (OUT / "pointers").mkdir(exist_ok=True)
+    for f in [f for f in list(files) if f.lower().endswith("pointer.csv")]:
+        try:
+            text, _ = get(f)
+        except Exception as e:
+            errors[f] = repr(e)
+            continue
+        (OUT / "pointers" / f.rsplit("/", 1)[-1]).write_text(text)
+        for m in re.finditer(r"https?://[^\s,\"'<>]+", text):
+            files.setdefault(m.group(0), set()).add(f)
+    out["files"] = [{"url": f, "found_on": sorted(src)} for f, src in sorted(files.items())]
+    out["errors"] = errors
     (OUT / "links.json").write_text(json.dumps(out, indent=1))
     print(f"pages {len(seen) - len(errors)}, errors {len(errors)}, file links {len(files)}")
 
