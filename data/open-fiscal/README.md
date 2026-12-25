@@ -16,3 +16,10 @@ runners and commits small aggregates here.
   account category, fund, program, and month.
 
 Figures are unaudited expenditure data, as Open FI$Cal publishes them.
+
+To draft a post from these files, `python scripts/open_fiscal/factsheet.py <slug>`
+prints every total a post can cite, and
+`python scripts/open_fiscal/charts.py <slug> "<Department Name>"` draws the two
+standard charts into `content/california-counts/images/` (write `<slug>@2020`
+to start them at a later year when a department's first years are only partly
+recorded). Both need pandas; the charts also need matplotlib.
