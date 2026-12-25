@@ -38,9 +38,9 @@ It worked. California's final self-response rate hit 69.6 percent, beating the n
 
 ---
 
-But look at the composition of that spending. Of the $437 million in total consulting and professional services across the decade, the vast majority is categorized simply as "Consult & Prof Svcs Extern Oth." That's $415 million in a single line item description. The data tells you how much was spent, but not on whom or for what specific purpose, beyond the broadest category. This is the limitation of Open FI$Cal: it provides transparency at the accounting level, not the operational level. You can see the checks being cut. You can't see the work being done.
+But look at the composition of that spending. Of the $444 million in total consulting and professional services across the decade, the vast majority is categorized simply as "Consult & Prof Svcs Extern Oth." That's $419 million in a single line item description. The data tells you how much was spent, but not on whom or for what specific purpose, beyond the broadest category. This is the limitation of Open FI$Cal: it provides transparency at the accounting level, not the operational level. You can see the checks being cut. You can't see the work being done.
 
-This gap matters because of what the spending data reveals about the office's ongoing structure. After the Census surge receded, GovOps didn't return to its $3 million baseline. It settled into a new steady state of roughly $25 to $33 million per year. Personnel spending, which had tripled from $2.6 million in FY2016 to about $9.6 million by FY2020, stayed elevated. It even spiked to $14.4 million in FY2022 before settling around $10-11 million. The office had grown, and it wasn't shrinking back.
+This gap matters because of what the spending data reveals about the office's ongoing structure. After the Census surge receded, GovOps didn't return to its $3 million baseline. It settled into a new steady state of roughly $23 to $33 million per year. Personnel spending, which had tripled from $2.6 million in FY2016 to about $9.6 million by FY2020, stayed elevated. It even spiked to $14.4 million in FY2022 before settling around $10-11 million. The office had grown, and it wasn't shrinking back.
 
 ![GovOps Secretary Office: Personnel Spending](images/govops_personnel.png)
 
