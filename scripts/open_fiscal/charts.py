@@ -7,6 +7,8 @@ Usage: python scripts/open_fiscal/charts.py              (every department)
                                                           behind each chart)
        python scripts/open_fiscal/charts.py --series     (only the series
                                                           overview charts)
+       python scripts/open_fiscal/charts.py --csu        (only the CSU
+                                                          campuses charts)
 
 Reads only data/open-fiscal/departments/<slug>/by_fy*.csv (written by pull.py)
 and writes PNGs to content/california-counts/images/, so every chart in a post
@@ -62,6 +64,7 @@ CHART_START = {
     "military-department": 2018, "energy-commission": 2018, "conservation": 2018,
     "conservation-corps": 2018, "food-and-agriculture": 2018,
     "rehabilitation": 2020, "privacy-protection": 2022,
+    "api-affairs": 2021, "hsr-inspector-general": 2024,
 }
 SPECIAL = {"governors-office", "govops"}
 
@@ -425,6 +428,56 @@ def series(out):
     return found
 
 
+# ------------------------------------------------------------- CSU campuses
+
+def csu(out):
+    """Charts for the CSU campuses post: the 23 campus business units and the
+    trustees' fiscal management unit (6620), each a folder under DATA."""
+    slugs = [r["slug"] for r in csv.DictReader(open(REQUEST))
+             if 6620 <= int(r["bu"]) <= 6850 and r["bu"] != "6645"]
+    slugs = [s for s in slugs if (DATA / s / "by_fy.csv").exists()]
+    campuses = [s for s in slugs if s != "csu-trustees"]
+    years = list(range(2020, 2026))
+    xs = list(range(len(years)))
+    t = {s: totals(s, 2020, 2025).reindex(years, fill_value=0.0) for s in slugs}
+    camp = sum(t[s] for s in campuses)
+    found = {"campuses": camp, "trustees": t["csu-trustees"]}
+    fig, ax = axes(f"CSU Spending in Open FI$Cal: {len(campuses)} Campuses and the Trustees, {span(years)}")
+    ax.bar(xs, camp / 1e9, width=0.6, color=BLUE, label=f"{len(campuses)} campuses")
+    ax.bar(xs, t["csu-trustees"] / 1e9, bottom=camp / 1e9, width=0.6, color=ORANGE,
+           label="Trustees' fiscal management unit")
+    both = camp + t["csu-trustees"]
+    ax.set_xticks(xs, [fy(y) for y in years])
+    ax.set_ylabel("$ billion")
+    ax.set_ylim(0, both.max() / 1e9 * 1.15)
+    bar_labels(ax, xs, both.values, 1e9)
+    ax.legend(loc="upper left", fontsize=9)
+    save(fig, out / "csu_combined_spending.png")
+
+    names_ = names()
+    change = pd.Series({names_[s]: t[s][2025] / t[s][2020] - 1 for s in campuses}).sort_values()
+    found["change"] = change
+    fig, ax = plt.subplots(figsize=(8, 6.4))
+    ax.set_title(textwrap.fill(f"Change in Campus Spending, {span([2020, 2025])}", 62), pad=12)
+    ax.barh(range(len(change)), change.values * 100,
+            color=[BLUE if v >= 0 else ORANGE for v in change.values], height=0.7)
+    ax.set_yticks(range(len(change)), change.index, fontsize=8.5)
+    ax.axvline(0, color=MUTED, linewidth=0.8)
+    ax.xaxis.grid(True, color=GRID, linewidth=0.8)
+    ax.set_axisbelow(True)
+    for side in ("top", "right", "left"):
+        ax.spines[side].set_visible(False)
+    ax.tick_params(length=0)
+    ax.set_xlabel("percent change, FY20 to FY25")
+    for i, v in enumerate(change.values):
+        ax.text(v * 100 + (1 if v >= 0 else -1), i, f"{v * 100:+.0f}%", va="center",
+                ha="left" if v >= 0 else "right", fontsize=8, color=INK)
+    lo, hi = ax.get_xlim()
+    ax.set_xlim(lo - 8, hi + 8)
+    save(fig, out / "csu_campus_change.png")
+    return found
+
+
 # ------------------------------------------------------------------------ main
 
 def main(argv):
@@ -434,14 +487,18 @@ def main(argv):
     ap.add_argument("--check", action="store_true", help="print the figures behind each chart")
     ap.add_argument("--series", action="store_true",
                     help="draw only the series overview charts (series_*.png)")
+    ap.add_argument("--csu", action="store_true",
+                    help="draw only the CSU campuses charts (csu_*.png)")
     args = ap.parse_args(argv)
     style()
-    if args.series:
-        found = series(args.out)
+    if args.series or args.csu:
+        found = series(args.out) if args.series else csu(args.out)
         if args.check:
             for key, frame in found.items():
                 print(f"-- {key}")
-                print(frame.to_string() if key == "departments" else (frame / 1e9).round(1).to_string())
+                print(frame.to_string() if key == "departments"
+                      else (frame * 100).round(1).to_string() if key == "change"
+                      else (frame / 1e9).round(2).to_string())
         return
     have = sorted(p.name for p in DATA.iterdir() if (p / "by_fy.csv").exists())
     slugs = args.slugs or have
