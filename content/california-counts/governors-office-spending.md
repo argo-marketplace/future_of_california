@@ -16,7 +16,7 @@ I've been spending evenings poking around [Open FI$Cal](https://open.fiscal.ca.g
 
 So I looked at it. Specifically, at Department 0500: the Governor's Office.
 
-Not the entire executive branch. Not CalTrans or the prison system or the UC system. Just the office itself, the nerve center of California governance. Seven fiscal years of spending data, FY19 through FY25, about 15,000 individual line items. What follows is a first pass at what the numbers show.
+Not the entire executive branch. Not CalTrans or the prison system or the UC system. Just the office itself, the nerve center of California governance. Seven fiscal years of spending data, FY19 through FY25, about 16,000 individual line items. What follows is a first pass at what the numbers show.
 
 ---
 
@@ -68,7 +68,7 @@ IT spending fell from $2 million in FY19 to $1.2 million in FY24, a 39% decline.
 
 Travel roughly doubled from $220,000 in FY19 to $420,000 in FY22-FY24. More staff traveling for an office that's more than twice as large isn't surprising. On a per-capita basis, travel spending per employee may have actually decreased.
 
-Training spending tells a curious story. It was negligible in most years ($2,000 to $11,000) except for FY22, when it spiked to $420,000. What happened in FY22? If you know, I'd love to hear.
+Training spending tells a curious story. It was negligible in most years ($2,000 to $12,000) except for FY22, when it spiked to $420,000. What happened in FY22? If you know, I'd love to hear.
 
 Dues and memberships is a small but interesting line: $263,000 in FY19, then a collapse to $13,000 in FY24. I don't know what memberships the Governor's Office was paying for or why they stopped, but that's a 95% cut.
 
