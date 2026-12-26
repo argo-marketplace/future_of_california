@@ -5,6 +5,8 @@ Usage: python scripts/open_fiscal/charts.py              (every department)
        python scripts/open_fiscal/charts.py --out /tmp/x (write somewhere else)
        python scripts/open_fiscal/charts.py --check      (print the figures
                                                           behind each chart)
+       python scripts/open_fiscal/charts.py --series     (only the series
+                                                          overview charts)
 
 Reads only data/open-fiscal/departments/<slug>/by_fy*.csv (written by pull.py)
 and writes PNGs to content/california-counts/images/, so every chart in a post
@@ -369,6 +371,60 @@ def govops(out):
     return found
 
 
+# ---------------------------------------------------------------- the series
+
+def series(out):
+    """Charts for the series overview post: every department with FY19-FY25 data."""
+    have = [p.name for p in sorted(DATA.iterdir()) if (p / "by_fy.csv").exists()]
+    full = [s for s in have if totals(s).index.min() <= 2019 and totals(s).index.max() >= 2025]
+    years = list(range(2019, 2026))
+    xs = list(range(len(years)))
+    labels = [fy(y) for y in years]
+    funds = pd.concat([pivot(s, "fund_group_1", 2019, 2025).reindex(years, fill_value=0.0)
+                       for s in full], axis=1).T.groupby(level=0).sum().T
+    total = sum(totals(s, 2019, 2025).reindex(years, fill_value=0.0) for s in full)
+    groups = [("Federal Funds", "Federal", BLUE), ("General Fund", "General Fund", ORANGE),
+              ("Special Funds", "Special funds", GREEN),
+              ("Other NonGovt Cost Funds", "Other non-governmental", GOLD)]
+    named = [g for g, _, _ in groups]
+    rest = total - funds[named].sum(axis=1)  # bond funds and lines with no fund group
+    found = {"departments": pd.Series(full), "total": total, "funds": funds}
+    fig, ax = axes(f"Combined Spending of {len(full)} Departments by Fund, {span(years)}")
+    up = [0.0] * len(xs)
+    for col, label, color in groups + [(None, "Bond and unlabeled", GRAY)]:
+        vals = ((funds[col] if col else rest) / 1e9).tolist()
+        ax.bar(xs, vals, bottom=up, width=0.6, color=color, label=label,
+               edgecolor="white", linewidth=0.6)
+        up = [u + v for u, v in zip(up, vals)]
+    ax.set_xticks(xs, labels)
+    ax.set_ylabel("$ billion")
+    ax.set_ylim(0, max(up) * 1.12)
+    bar_labels(ax, xs, [u * 1e9 for u in up], 1e9)
+    ax.legend(loc="upper left", bbox_to_anchor=(1.01, 1.0), fontsize=9, borderaxespad=0)
+    save(fig, out / "series_combined_by_fund.png",
+         "Departments with files for every year FY19-FY25. Transfers between departments may be counted twice.")
+
+    frames = [pivot(s, "account_category_1", 2019, 2025).reindex(years, fill_value=0.0) for s in full]
+    cats = pd.concat(frames, axis=1).T.groupby(level=0).sum().T
+    picks = [("Grants and Subventions", "Grants", BLUE),
+             ("Consulting & Professional Svcs", "Consulting", ORANGE),
+             ("Salaries & Wages", "Salaries", GREEN),
+             ("Staff Benefits", "Benefits", PURPLE)]
+    found["categories"] = cats[[c for c, _, _ in picks]]
+    base = found["categories"].loc[2019]
+    fig, ax = axes("Growth Since FY19 in Four Kinds of Spending, All Departments")
+    for col, label, color in picks:
+        ax.plot(xs, (cats[col] / base[col]).tolist(), color=color, marker="o", linewidth=2,
+                label=f"{label} (${base[col] / 1e9:,.1f}B in FY19)")
+    ax.axhline(1, color=MUTED, linewidth=0.8)
+    ax.set_xticks(xs, labels)
+    ax.set_ylabel("times FY19 level")
+    ax.legend(loc="upper left", fontsize=9)
+    save(fig, out / "series_growth_by_kind.png",
+         "Same departments as the fund chart. Account categories as Open FI$Cal labels them.")
+    return found
+
+
 # ------------------------------------------------------------------------ main
 
 def main(argv):
@@ -376,8 +432,17 @@ def main(argv):
     ap.add_argument("slugs", nargs="*", help="department folders to draw (default: all)")
     ap.add_argument("--out", type=Path, default=OUT, help="where to write the PNGs")
     ap.add_argument("--check", action="store_true", help="print the figures behind each chart")
+    ap.add_argument("--series", action="store_true",
+                    help="draw only the series overview charts (series_*.png)")
     args = ap.parse_args(argv)
     style()
+    if args.series:
+        found = series(args.out)
+        if args.check:
+            for key, frame in found.items():
+                print(f"-- {key}")
+                print(frame.to_string() if key == "departments" else (frame / 1e9).round(1).to_string())
+        return
     have = sorted(p.name for p in DATA.iterdir() if (p / "by_fy.csv").exists())
     slugs = args.slugs or have
     unknown = [s for s in slugs if s not in names()]
