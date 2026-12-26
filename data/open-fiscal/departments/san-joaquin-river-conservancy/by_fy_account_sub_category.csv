@@ -1,0 +1,171 @@
+fiscal_year_begin,account_sub_category,sum,count
+2017,Interdepartmental,120252.02,38
+2017,External,109761.78,34
+2017,Civil Service Employees,107527.59,84
+2017,Exempt & Statutory Employees,106212.00,14
+2017,Retirment Benefits,60376.94,33
+2017,Facilities Operation,60335.59,61
+2017,General Benefits,39532.74,201
+2017,"Overtime, Holiday & Other",15402.77,30
+2017,Grants and Subventions,13687.73,30
+2017,Utilities,6886.84,46
+2017,Capital Asset Construction,6246.25,2
+2017,Information Technology,2996.28,2
+2017,In-State Travel,2048.38,38
+2017,General Expense,2037.34,13
+2017,Communications - Other,395.12,30
+2017,Postage,360.19,11
+2017,Delivery Services,36.14,1
+2017,Departmental Services,0.00,2
+2017,Other Items of Expense,-224923.23,22
+2018,External,119631.21,27
+2018,Civil Service Employees,111731.68,85
+2018,Exempt & Statutory Employees,90908.92,11
+2018,Interdepartmental,79456.62,33
+2018,Grants and Subventions,55250.54,4
+2018,Retirment Benefits,49998.75,27
+2018,General Benefits,31867.22,175
+2018,Facilities Operation,22349.50,35
+2018,"Overtime, Holiday & Other",13360.27,25
+2018,Utilities,5836.09,71
+2018,General Expense,2621.67,6
+2018,In-State Travel,2534.31,38
+2018,Equipment,1576.00,4
+2018,Capital Asset Construction,578.25,3
+2018,Communications - Other,217.37,16
+2018,Delivery Services,196.83,4
+2018,Postage,177.68,2
+2018,Other Items of Expense,-19312.59,8
+2019,Exempt & Statutory Employees,116388.00,12
+2019,Civil Service Employees,112861.30,88
+2019,Interdepartmental,105640.31,24
+2019,Retirment Benefits,69860.06,23
+2019,General Benefits,43274.77,189
+2019,Facilities Operation,20692.99,30
+2019,"Overtime, Holiday & Other",20177.01,23
+2019,External,19798.67,20
+2019,Utilities,5992.68,54
+2019,In-State Travel,5492.45,46
+2019,Equipment,2995.58,2
+2019,Out-of-State Travel,671.23,3
+2019,General Expense,400.04,4
+2019,Communications - Other,299.44,24
+2019,Delivery Services,132.46,10
+2019,Other Items of Expense,-15000.00,14
+2020,External,241708.54,13
+2020,Interdepartmental,139414.61,39
+2020,Civil Service Employees,129458.37,125
+2020,Exempt & Statutory Employees,105645.36,14
+2020,Retirment Benefits,65215.15,30
+2020,General Benefits,44974.64,239
+2020,Facilities Operation,35020.51,34
+2020,"Overtime, Holiday & Other",22586.62,28
+2020,Utilities,9102.26,37
+2020,Equipment,3143.59,1
+2020,Capital Asset Construction,3006.20,3
+2020,General Expense,2253.28,4
+2020,In-State Travel,1913.79,18
+2020,Printing,865.51,1
+2020,Other Items of Expense,669.80,65
+2020,Communications - Other,195.18,19
+2020,Departmental Services,50.43,3
+2020,Information Technology,15.00,1
+2020,Insurance,5.00,1
+2020,Delivery Services,-40.00,1
+2021,Civil Service Employees,157393.40,105
+2021,Exempt & Statutory Employees,121680.00,12
+2021,External,120963.95,6
+2021,Retirment Benefits,76344.95,24
+2021,General Benefits,55176.93,240
+2021,Interdepartmental,48133.38,27
+2021,Facilities Operation,26857.71,25
+2021,"Overtime, Holiday & Other",17980.88,24
+2021,Departmental Services,14014.00,1
+2021,Utilities,11137.00,39
+2021,Other Items of Expense,4900.49,54
+2021,In-State Travel,4195.45,29
+2021,Equipment,1620.65,1
+2021,Communications - Other,201.84,20
+2021,Out-of-State Travel,109.50,1
+2022,External,512976.52,14
+2022,Civil Service Employees,272645.40,117
+2022,Facilities Operation,164257.32,30
+2022,Interdepartmental,130739.64,16
+2022,Exempt & Statutory Employees,95030.86,10
+2022,Retirment Benefits,89289.95,27
+2022,General Benefits,64869.17,261
+2022,Other Items of Expense,31312.58,147
+2022,"Overtime, Holiday & Other",22003.38,33
+2022,Utilities,18186.64,46
+2022,Equipment,13604.61,2
+2022,In-State Travel,8949.12,63
+2022,General Expense,5485.54,9
+2022,Printing,1082.97,2
+2022,Out-of-State Travel,509.76,2
+2022,Information Technology,386.26,2
+2022,Communications - Other,153.78,16
+2022,Departmental Services,11.76,6
+2022,Insurance,8.00,1
+2023,Facilities Operation,316112.66,77
+2023,Civil Service Employees,277085.22,405
+2023,Interdepartmental,168870.81,29
+2023,External,157318.63,28
+2023,Retirment Benefits,97446.47,203
+2023,General Benefits,57970.28,1369
+2023,Departmental Services,50769.12,5
+2023,"Overtime, Holiday & Other",33773.72,274
+2023,Exempt & Statutory Employees,31875.00,3
+2023,Utilities,12635.83,46
+2023,General Expense,11783.89,4
+2023,Equipment,7643.60,3
+2023,In-State Travel,7166.67,70
+2023,Communications - Other,498.82,16
+2023,Postage,374.82,2
+2023,Information Technology,45.00,1
+2023,Insurance,11.00,1
+2023,Training,0.00,2
+2023,Other Items of Expense,-30160.64,160
+2024,Capital Asset Construction,1180057.64,3
+2024,Facilities Operation,841501.23,99
+2024,Civil Service Employees,375280.23,252
+2024,External,329801.35,15
+2024,Exempt & Statutory Employees,131328.00,12
+2024,Retirment Benefits,119710.54,77
+2024,General Benefits,83395.40,616
+2024,"Overtime, Holiday & Other",55736.60,97
+2024,Utilities,22257.82,30
+2024,In-State Travel,16061.13,37
+2024,Departmental Services,8776.56,5
+2024,Communications - Other,6305.49,14
+2024,Equipment,2300.46,4
+2024,Training,2072.14,7
+2024,General Expense,1232.30,10
+2024,Vehicle Ops excl Insur & Depr,28.50,1
+2024,Postage,26.13,2
+2024,Other Items of Expense,22.85,92
+2024,Insurance,11.00,1
+2024,Other Special Items of Expense,-3645.00,1
+2024,Interdepartmental,-7345.50,15
+2025,Facilities Operation,2807623.39,112
+2025,Civil Service Employees,320955.44,274
+2025,Interdepartmental,202774.54,28
+2025,Exempt & Statutory Employees,141359.76,13
+2025,Retirment Benefits,140291.00,81
+2025,External,130389.06,7
+2025,General Benefits,82332.28,635
+2025,"Overtime, Holiday & Other",56969.66,83
+2025,Equipment,37230.56,34
+2025,Utilities,33015.17,40
+2025,General Expense,17991.23,22
+2025,In-State Travel,15109.27,39
+2025,Other Items of Expense,8022.85,93
+2025,Departmental Services,7884.62,6
+2025,Information Technology,5238.87,11
+2025,Communications - Other,3740.94,12
+2025,,1083.50,1
+2025,Printing,806.35,9
+2025,Postage,761.74,3
+2025,Training,625.00,1
+2025,Insurance,11.00,1
+2025,Other Special Items of Expense,-599.00,1
+2025,Unappropriated Expenses,-25902.37,1
