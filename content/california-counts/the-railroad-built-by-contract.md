@@ -14,7 +14,7 @@ tags:
 
 ## High-Speed Rail spent $10.6 billion in seven years, and nine of every ten dollars went to outside firms
 
-The High-Speed Rail Authority recorded $10,643.8 million in spending across FY19 through FY25. In any given year, about nine-tenths of it sat in a single account category, consulting and professional services. The authority's own payroll doubled over the period and was still about 4% of its spending in FY25. The ledger shows an agency that builds a railroad almost entirely by contract, and that has changed where its money comes from.
+The High-Speed Rail Authority recorded $10,643.7 million in spending across FY19 through FY25. In any given year, about nine-tenths of it sat in a single account category, consulting and professional services. The authority's own payroll doubled over the period and was still about 4% of its spending in FY25. The ledger shows an agency that builds a railroad almost entirely by contract, and that has changed where its money comes from.
 
 ## The Topline: No Trend, Just Swings
 

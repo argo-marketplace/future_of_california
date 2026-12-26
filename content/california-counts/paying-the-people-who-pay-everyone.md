@@ -22,7 +22,7 @@ The State Controller's Office cuts the state's paychecks, audits local governmen
 
 FY19 includes $343.3 million in "Other Special Items of Expense" and $286.9 million in "Other Items of Expense - Misc," which together come to $630.2 million and do not recur in any later year. Without them, FY19 would have been about $238.3 million. The data does not say what those items were.
 
-From FY20 the climb is steady: $221.6 million, $257.3 million, $292.0 million, $319.0 million, $348.0 million and $443.7 million in FY25. That is a doubling in five years, and the last year alone added $95.7 million. The number of transactions rose from 303,372 in FY19 to 590,095 in FY25.
+From FY20 the climb is steady: $221.6 million, $257.3 million, $292.0 million, $319.0 million, $348.0 million and $443.7 million in FY25. That is a doubling in five years, and the last year alone added $95.6 million. The number of transactions rose from 303,372 in FY19 to 590,095 in FY25.
 
 ## Where the Growth Went
 
