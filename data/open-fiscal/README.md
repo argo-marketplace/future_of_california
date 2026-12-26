@@ -15,11 +15,13 @@ runners and commits small aggregates here.
   draws on: per fiscal year (`fiscal_year_begin`, so 2023 is FY 2023-24), per
   account category, fund, program, and month.
 
+- `scripts/open_fiscal/charts.py` redraws every post's chart images in
+  `content/california-counts/images/` from these totals. Run it from the repo
+  root after a pull (`pip install pandas matplotlib`); `--check` prints the
+  figures behind each chart.
+
 Figures are unaudited expenditure data, as Open FI$Cal publishes them.
 
 To draft a post from these files, `python scripts/open_fiscal/factsheet.py <slug>`
-prints every total a post can cite, and
-`python scripts/open_fiscal/charts.py <slug> "<Department Name>"` draws the two
-standard charts into `content/california-counts/images/` (write `<slug>@2020`
-to start them at a later year when a department's first years are only partly
-recorded). Both need pandas; the charts also need matplotlib.
+prints every total a post can cite. Its charts come from `charts.py` above; set
+a department's first charted year in that script's `CHART_START` when the post needs one.

@@ -18,15 +18,15 @@ The Department of Health Care Access and Information collects data on California
 
 ## The Topline: A Steep Climb
 
-![Department of Health Care Access and Information total spending, FY17-FY25](images/hcai_total_spending.png)
+![Department of Health Care Access and Information total spending, FY18-FY25](images/hcai_total_spending.png)
 
 The department recorded $29.9 million in FY17, $142.5 million in FY18, $166.7 million in FY19, $179.8 million in FY20, $195.7 million in FY21, $339.9 million in FY22, $448.4 million in FY23, $549.4 million in FY24 and $930.9 million in FY25.
 
-The FY17 figure is not a real low. It includes negative $112.5 million in "Other Items of Expense," an accounting entry; without it the year would have been $142.4 million, about the same as FY18. Measured from FY18, spending rose about 6.5 times. FY25 alone added $381.5 million, about 69% more than FY24.
+The FY17 figure is not a real low. It includes negative $112.5 million in "Other Items of Expense," an accounting entry; without it the year would have been $142.4 million, about the same as FY18. Measured from FY18, spending rose about 6.5 times, and the charts start there. FY25 alone added $381.5 million, about 69% more than FY24.
 
 ## Where the Money Goes
 
-![Department of Health Care Access and Information spending by category, FY17-FY25](images/hcai_category_mix.png)
+![Department of Health Care Access and Information spending by category, FY18-FY25](images/hcai_category_mix.png)
 
 Grants and subventions were $0.4 million in FY18, $16.6 million in FY19, $189.8 million in FY24 and $610.7 million in FY25. Most of the FY25 total, $535.1 million or about 88%, was "Grants & Subventions - Non-Gov," up $422.0 million from FY24. That one-year increase is larger than the growth of the whole department. Grants to governments were $76.7 million in FY24 and $75.6 million in FY25. The data does not name recipients.
 
