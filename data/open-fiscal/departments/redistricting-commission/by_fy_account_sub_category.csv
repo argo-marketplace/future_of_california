@@ -1,0 +1,175 @@
+fiscal_year_begin,account_sub_category,sum,count
+2016,Civil Service Employees,47389.60,52
+2016,Interdepartmental,25081.18,20
+2016,Retirment Benefits,10396.14,12
+2016,"Overtime, Holiday & Other",7741.28,12
+2016,Other Items of Expense,6330.00,11
+2016,Communications - Other,3311.98,12
+2016,General Benefits,2499.60,55
+2016,General Expense,1980.00,1
+2016,Facilities Operation,650.00,1
+2016,Postage,463.39,8
+2016,Consolidated Data Centers,116.48,7
+2016,Departmental Services,113.46,3
+2016,In-State Travel,9.38,4
+2016,Central Administrative Svcs,0.00,4
+2016,Salaries & Wages - Other,-30.06,2
+2016,External,-2434.26,16
+2016,Exempt & Statutory Employees,-4500.00,12
+2017,Civil Service Employees,46137.06,81
+2017,Interdepartmental,14976.25,24
+2017,Retirment Benefits,12109.92,12
+2017,General Benefits,11349.88,77
+2017,Out-of-State Travel,9136.36,6
+2017,General Expense,5597.66,3
+2017,In-State Travel,2955.75,12
+2017,Communications - Other,2821.94,14
+2017,Information Technology,2650.00,1
+2017,External,2349.25,5
+2017,Consolidated Data Centers,2144.66,12
+2017,Postage,510.25,8
+2017,Departmental Services,341.89,10
+2017,Facilities Operation,124.00,1
+2017,"Overtime, Holiday & Other",0.00,6
+2017,Other Items of Expense,-2848.75,2
+2018,Civil Service Employees,42325.10,39
+2018,Out-of-State Travel,32416.80,27
+2018,Consolidated Data Centers,8580.83,8
+2018,Retirment Benefits,5723.24,7
+2018,General Benefits,5310.71,37
+2018,External,3626.11,21
+2018,Interdepartmental,3290.00,6
+2018,Communications - Other,2889.50,22
+2018,General Expense,2314.36,4
+2018,In-State Travel,2195.91,34
+2018,Departmental Services,787.06,9
+2018,Postage,552.70,4
+2018,Training,510.00,1
+2018,Facilities Operation,416.00,2
+2018,Intangible Assets,270.61,1
+2018,Information Technology,145.22,6
+2018,Printing,77.04,1
+2018,Other Items of Expense,0.00,6
+2019,Civil Service Employees,30010.62,54
+2019,External,28128.91,61
+2019,Interdepartmental,24143.11,7
+2019,Out-of-State Travel,15759.64,25
+2019,In-State Travel,9194.40,58
+2019,Exempt & Statutory Employees,8400.00,4
+2019,Information Technology,7354.88,17
+2019,Communications - Other,2271.46,27
+2019,Facilities Operation,1098.00,2
+2019,General Expense,856.52,6
+2019,General Benefits,598.60,17
+2019,Postage,478.31,4
+2019,Departmental Services,205.66,10
+2019,Training,147.99,1
+2019,Other Items of Expense,0.00,26
+2019,Printing,-111.50,3
+2020,Exempt & Statutory Employees,1013066.30,36
+2020,External,613570.57,67
+2020,Civil Service Employees,557493.67,280
+2020,Retirment Benefits,192174.00,13
+2020,General Benefits,140005.79,127
+2020,Interdepartmental,63443.60,46
+2020,Information Technology,30919.51,10
+2020,Communications - Other,12769.34,41
+2020,General Expense,5645.50,15
+2020,In-State Travel,5280.91,91
+2020,Other Items of Expense,410.97,151
+2020,Printing,350.00,1
+2020,Departmental Services,302.06,12
+2020,Communications - Central,255.06,2
+2020,Postage,66.47,1
+2020,Unappropriated Expenses,0.00,6
+2020,Facilities Operation,0.00,2
+2020,Out-of-State Travel,0.00,6
+2021,External,2866990.82,139
+2021,Exempt & Statutory Employees,2713635.29,66
+2021,General Expense,1971384.33,108
+2021,Interdepartmental,1335985.78,80
+2021,Retirment Benefits,435966.83,25
+2021,General Benefits,370828.25,232
+2021,In-State Travel,104094.10,126
+2021,Communications - Other,30525.99,25
+2021,Postage,11628.04,20
+2021,Equipment,9197.00,1
+2021,"Overtime, Holiday & Other",8128.14,5
+2021,Information Technology,4597.64,17
+2021,Other Items of Expense,2998.64,280
+2021,Departmental Services,2619.66,18
+2021,Communications - Central,1320.30,7
+2021,Facilities Operation,218.79,3
+2021,Printing,135.76,13
+2021,Insurance,0.00,2
+2021,Unappropriated Expenses,0.00,2
+2021,Civil Service Employees,-107889.29,256
+2022,Civil Service Employees,1143143.71,303
+2022,Retirment Benefits,264651.12,45
+2022,Information Technology,212456.85,27
+2022,Exempt & Statutory Employees,200340.00,72
+2022,External,197975.05,56
+2022,General Benefits,181007.91,317
+2022,General Expense,167458.00,35
+2022,Interdepartmental,133949.33,41
+2022,In-State Travel,20206.20,141
+2022,Communications - Other,17807.49,14
+2022,Intangible Assets,8775.14,4
+2022,Printing,4700.00,3
+2022,Departmental Services,2788.00,7
+2022,Facilities Operation,1779.90,13
+2022,Other Items of Expense,1674.89,151
+2022,Communications - Central,1500.39,13
+2022,Postage,876.03,15
+2022,"Overtime, Holiday & Other",599.01,2
+2022,Insurance,0.00,2
+2022,Unappropriated Expenses,-626.96,6
+2023,Exempt & Statutory Employees,148554.00,36
+2023,Civil Service Employees,57378.30,239
+2023,General Benefits,35006.85,153
+2023,Retirment Benefits,32369.38,15
+2023,External,12435.36,19
+2023,Communications - Other,3637.49,10
+2023,Information Technology,2765.85,10
+2023,Communications - Central,588.02,5
+2023,Departmental Services,558.14,6
+2023,Facilities Operation,538.68,4
+2023,Other Items of Expense,109.92,64
+2023,Printing,-140.00,2
+2023,Postage,-681.34,2
+2023,In-State Travel,-3597.56,17
+2023,Interdepartmental,-28555.46,31
+2023,General Expense,-36188.96,12
+2024,Civil Service Employees,57827.05,146
+2024,Exempt & Statutory Employees,37277.47,33
+2024,Information Technology,35295.18,39
+2024,General Benefits,11794.41,31
+2024,Interdepartmental,10077.25,7
+2024,General Expense,4785.67,5
+2024,In-State Travel,4455.70,17
+2024,,2991.54,26
+2024,Communications - Other,1431.85,15
+2024,Other Items of Expense,746.87,47
+2024,Communications - Central,670.77,15
+2024,Departmental Services,459.66,8
+2024,Delivery Services,202.09,7
+2024,Consolidated Data Centers,39.13,1
+2024,Facilities Operation,0.00,2
+2024,Retirment Benefits,-3849.97,2
+2024,External,-4387.36,6
+2025,Civil Service Employees,93495.35,109
+2025,General Benefits,77635.75,35
+2025,Information Technology,41357.63,43
+2025,Exempt & Statutory Employees,18643.91,34
+2025,General Expense,13720.77,7
+2025,Interdepartmental,6862.00,7
+2025,In-State Travel,1462.61,22
+2025,Communications - Other,1248.48,13
+2025,External,1175.00,4
+2025,Retirment Benefits,1125.65,3
+2025,Facilities Operation,930.69,2
+2025,Communications - Central,723.25,17
+2025,Other Items of Expense,664.82,51
+2025,,246.45,27
+2025,Delivery Services,236.01,12
+2025,Departmental Services,51.64,5

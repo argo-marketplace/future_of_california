@@ -1,0 +1,481 @@
+fiscal_year_begin,account_description_1,sum,count
+2016,Earnings - Perm Civil Svc Empl,545519.06,49
+2016,Retirement - General,139402.06,13
+2016,Rent -Bldgs&Grounds(Non State),72311.59,11
+2016,Accounting,43805.07,7
+2016,IT Svcs -Interagency Agreement,32965.50,9
+2016,OASDI,31306.78,14
+2016,Health Insurance,25826.72,15
+2016,Travel-In State-Commercial Air,20920.28,14
+2016,Flex Elect Contributions,18827.25,12
+2016,Administrative,14979.70,6
+2016,Reim Exp -Nontaxable (Non Emp),7806.67,19
+2016,Medicare Taxation,7785.19,13
+2016,Telephone Services,4451.18,12
+2016,Office Supplies - Misc,3903.82,13
+2016,"Postage Meters - Rental, Repai",3592.92,4
+2016,Office Copiers - Maintenance,3537.11,23
+2016,Goods - Other,3315.11,4
+2016,Facilities Planning -Gen Svcs,2867.40,8
+2016,Earnings - Temp Civil Svc Empl,2855.71,3
+2016,Dental Insurance,2297.11,12
+2016,Office Copiers - Supplies,2232.90,3
+2016,Consult & Prof Svcs-Interdept,1511.00,2
+2016,"Pamphlets, Leaflets, Brochures",1175.43,7
+2016,Food,1022.94,7
+2016,OT Earn Oth than to Temp Help,702.24,1
+2016,Travel-In State-Per Diem Lodgi,690.72,11
+2016,Technical Services,550.00,1
+2016,Meetings,518.00,1
+2016,Vision Care,492.48,12
+2016,Travel - In State -Private Car,347.27,18
+2016,Consolidated Data Centers,277.77,10
+2016,Legal - Other Than Attorney Ge,276.92,4
+2016,Reim Exp - Taxable (Non Emp),265.36,1
+2016,Travel-In St-Trav Agcy Mgt Fee,260.00,1
+2016,Training - Tuition & Registrat,235.00,2
+2016,Travel-In State-Per Diem Meals,229.00,11
+2016,Subscriptions,192.07,13
+2016,Travel - In State - Rental Car,188.92,6
+2016,Forms and Stationery,110.00,2
+2016,Advertising,90.00,1
+2016,Freight and Drayage,89.74,7
+2016,Travel - In State - State Vehi,88.55,1
+2016,Travel-In State-Taxi & Shuttle,84.70,9
+2016,Life Insurance,82.80,12
+2016,Workers' Compensation,11.90,1
+2016,Admin Fee - Health Benefits,2.06,1
+2016,Other Items of Expense - Misc,0.00,17
+2016,Conferences,0.00,4
+2016,Insurance - Vehicle,0.00,2
+2016,Staff Benefits - Other,-4484.77,38
+2017,Earnings - Perm Civil Svc Empl,543871.11,89
+2017,Retirement - General,135575.59,28
+2017,Rent -Bldgs&Grounds(Non State),78999.52,11
+2017,Accounting,35000.00,4
+2017,Health Insurance,29945.38,17
+2017,OASDI,29370.33,30
+2017,Consolidated Benefits,21888.23,12
+2017,Consult & Prof Svcs-Interdept,19018.19,2
+2017,Travel-In State-Commercial Air,17070.88,16
+2017,Administrative,16747.00,6
+2017,IT Svcs -Interagency Agreement,14457.15,28
+2017,Reim Exp -Nontaxable (Non Emp),13003.82,28
+2017,Disability Leave - Nonindustri,10154.56,2
+2017,Medicare Taxation,7873.87,23
+2017,Telephone Services,4598.51,14
+2017,Earnings - Temp Civil Svc Empl,4011.41,3
+2017,Office Copiers - Maintenance,3613.29,18
+2017,Dental Insurance,2024.94,14
+2017,Training - Tuition & Registrat,1793.00,4
+2017,Facilities Planning -Gen Svcs,1595.00,11
+2017,Subscriptions,1590.00,3
+2017,Facilities Ops - Other (Svcs),1489.00,1
+2017,Office Supplies - Misc,1140.09,15
+2017,OT Earn Oth than to Temp Help,921.69,1
+2017,Travel-In St-Trav Agcy Mgt Fee,624.00,13
+2017,"Postage Meters - Rental, Repai",565.09,1
+2017,Food,541.59,9
+2017,Health and Medical,520.00,2
+2017,Departmental Services - Other,518.43,5
+2017,Technical Services,500.00,1
+2017,Vision Care,466.56,16
+2017,"Pamphlets, Leaflets, Brochures",360.27,7
+2017,Travel - In State - State Vehi,307.62,1
+2017,Travel - In State -Private Car,298.76,10
+2017,Travel - In State - Rental Car,226.53,3
+2017,Goods - Other,203.76,4
+2017,Printing - Other,175.00,3
+2017,Travel-In State-Taxi & Shuttle,159.12,3
+2017,Travel-In State-Per Diem Lodgi,138.66,1
+2017,Freight and Drayage,92.43,8
+2017,Life Insurance,82.80,14
+2017,Travel-In State-Per Diem Meals,80.00,1
+2017,Employee Assistance PGM Fee,63.36,11
+2017,Consolidated Data Centers,37.60,2
+2017,Admin Fee - Health Benefits,20.05,3
+2017,Workers' Compensation,19.20,1
+2017,Admin Fee-PT/Seasonal/Temp Emp,13.35,2
+2017,Flex Elect Contributions,0.00,6
+2017,Legal - Other Than Attorney Ge,-90.19,1
+2017,Staff Benefits - Other,-743.90,23
+2018,Earnings - Perm Civil Svc Empl,360188.85,55
+2018,Retirement - General,104234.97,17
+2018,Rent -Bldgs&Grounds(Non State),82108.86,11
+2018,Consult & Prof Svcs-Interdept,56421.97,6
+2018,IT Svcs -Interagency Agreement,35932.69,26
+2018,Health Insurance,27389.79,13
+2018,OASDI,21048.58,17
+2018,Reim Exp -Nontaxable (Non Emp),18182.48,34
+2018,Administrative,17010.00,5
+2018,Office Supplies - Misc,10836.57,19
+2018,Travel-In State-Commercial Air,9450.03,13
+2018,Office Copiers - Maintenance,5901.94,16
+2018,Consolidated Benefits,5048.90,12
+2018,Medicare Taxation,4998.69,18
+2018,Telephone Services,4604.08,13
+2018,Travel-In State-Per Diem Lodgi,2522.41,5
+2018,Subscriptions,2160.00,1
+2018,Dental Insurance,1985.71,13
+2018,Facilities Ops - Other (Svcs),1585.00,1
+2018,Printing - Other,1357.00,2
+2018,"Postage Meters - Rental, Repai",1342.09,3
+2018,Facilities Planning -Gen Svcs,1260.17,10
+2018,Training - Tuition & Registrat,1090.00,3
+2018,"Pamphlets, Leaflets, Brochures",493.54,1
+2018,Vision Care,492.48,12
+2018,Food,416.37,5
+2018,Travel - In State - Rental Car,255.35,3
+2018,Travel-In St-Trav Agcy Mgt Fee,243.00,10
+2018,Departmental Services - Other,226.68,5
+2018,Travel - In State -Private Car,219.38,6
+2018,Travel-In State-Per Diem Meals,197.00,3
+2018,Travel-In State-Taxi & Shuttle,161.12,3
+2018,Employee Transit Subsidies,157.50,4
+2018,Accounting,155.00,3
+2018,Employee Assistance PGM Fee,71.28,12
+2018,Staff Benefits - Other,41.25,1
+2018,Freight and Drayage,27.72,6
+2018,Admin Fee-PT/Seasonal/Temp Emp,26.70,3
+2018,Health and Medical,23.00,1
+2018,Workers' Compensation,14.70,1
+2018,Insurance - Other,12.00,1
+2018,Travel-In State-Per Diem Other,10.00,2
+2018,Other Items of Expense - Misc,0.00,2
+2018,SCO Inbound Interface Dept Exp,0.00,2
+2018,Goods - Other,-18.00,1
+2019,Earnings - Perm Civil Svc Empl,494068.54,50
+2019,Retirement - General,152015.11,15
+2019,Rent -Bldgs&Grounds(Non State),92927.34,12
+2019,Administrative,28980.00,5
+2019,OASDI,28836.73,18
+2019,Consolidated Benefits,27026.22,13
+2019,Health Insurance,23767.59,16
+2019,Travel-In State-Commercial Air,17880.51,17
+2019,Travel-In State-Per Diem Lodgi,16791.66,6
+2019,Reim Exp -Nontaxable (Non Emp),14543.20,42
+2019,IT Svcs -Interagency Agreement,9348.77,14
+2019,Medicare Taxation,6773.11,15
+2019,Subscriptions,6739.96,7
+2019,Telephone Services,4686.30,15
+2019,Office Copiers - Maintenance,4593.45,14
+2019,Office Supplies - Misc,3658.59,11
+2019,Consult & Prof Svcs Extern Oth,2390.00,2
+2019,Technical Services,2160.30,1
+2019,Training - Tuition & Registrat,2065.00,3
+2019,Facilities Planning -Gen Svcs,1923.08,10
+2019,Dental Insurance,1582.54,13
+2019,Facilities Ops - Other (Svcs),1266.00,1
+2019,Services & Rentals - Other,1211.63,1
+2019,"Pamphlets, Leaflets, Brochures",995.83,5
+2019,Food,777.71,7
+2019,Travel - In State -Private Car,578.24,11
+2019,Travel-In State-Per Diem Meals,555.00,7
+2019,"Postage Meters - Rental, Repai",530.89,3
+2019,Goods - Other,468.71,1
+2019,Advertising,440.00,3
+2019,Vision Care,337.09,13
+2019,Printing - Other,325.00,7
+2019,Departmental Services - Other,301.12,5
+2019,Travel-In State-Taxi & Shuttle,263.56,8
+2019,Travel-In St-Trav Agcy Mgt Fee,208.00,8
+2019,Travel - In State - Other,199.45,8
+2019,Life Insurance,175.50,12
+2019,Interpreters,170.00,1
+2019,Travel -OST-Trav Agcy Mgt Fees,156.00,3
+2019,Staff Benefits - Other,130.00,14
+2019,Travel-In State - Rail & Bus,120.00,2
+2019,Travel - In State - Rental Car,106.93,2
+2019,Employee Transit Subsidies,102.50,2
+2019,Employee Assistance PGM Fee,79.20,13
+2019,IT Services - Software Maint,62.98,1
+2019,Travel-In State-Per Diem Other,40.00,7
+2019,Freight and Drayage,38.50,3
+2019,Special Repairs & Defer Mainte,25.00,1
+2019,Workers' Compensation,19.60,1
+2019,Health and Medical,19.00,1
+2019,Admin Fee - Health Benefits,14.05,3
+2019,Other Items of Expense - Misc,11.18,3
+2019,Insurance - Other,10.00,1
+2019,SCO Inbound Interface Dept Exp,0.00,8
+2020,Earnings - Perm Civil Svc Empl,615037.03,53
+2020,Retirement - General,174181.10,15
+2020,Rent -Bldgs&Grounds(Non State),96013.20,12
+2020,OASDI,36947.18,13
+2020,Consolidated Benefits,29317.03,13
+2020,Health Insurance,29283.61,12
+2020,Administrative,25740.00,9
+2020,IT Svcs -Interagency Agreement,9825.93,9
+2020,Medicare Taxation,8703.92,13
+2020,Subscriptions,7012.26,12
+2020,Software,6379.73,1
+2020,Telephone Services,3974.39,13
+2020,Office Copiers - Maintenance,3276.22,13
+2020,Dental Insurance,2058.28,12
+2020,Facilities Planning -Gen Svcs,1905.32,18
+2020,Consult & Prof Svcs-Interdept,1801.00,2
+2020,Consult & Prof Svcs Extern Oth,1500.00,3
+2020,"Pamphlets, Leaflets, Brochures",819.38,4
+2020,Office Supplies - Misc,663.10,4
+2020,Vision Care,496.20,12
+2020,Training - Tuition & Registrat,330.00,2
+2020,Life Insurance,234.00,12
+2020,Departmental Services - Other,185.64,2
+2020,Travel - In State -Private Car,182.94,6
+2020,Employee Assistance PGM Fee,98.01,14
+2020,Printing - Other,60.00,1
+2020,Accounting,40.00,2
+2020,OE&E - Special Adjustments,37.00,2
+2020,Workers' Compensation,22.05,1
+2020,Freight and Drayage,21.00,1
+2020,Facilities Ops - Other (Svcs),0.00,2
+2020,Health and Medical,0.00,2
+2020,Insurance - Other,0.00,2
+2020,"Postage Meters - Rental, Repai",0.00,4
+2020,SCO Inbound Interface Dept Exp,0.00,43
+2020,Staff Benefits - Other,0.00,20
+2021,Earnings - Perm Civil Svc Empl,657116.68,59
+2021,Retirement - General,179294.49,14
+2021,Rent -Bldgs&Grounds(Non State),100328.61,12
+2021,OASDI,39133.98,15
+2021,Health Insurance,36398.52,14
+2021,Travel-In St-Trav Agcy Mgt Fee,19935.68,1
+2021,Administrative,18342.00,5
+2021,OPEB Employer Contribution,16103.41,11
+2021,IT Svcs -Interagency Agreement,13413.19,7
+2021,Consolidated Benefits,12611.42,12
+2021,Disability Leave - Nonindustri,12322.80,2
+2021,Subscriptions,10903.65,20
+2021,Medicare Taxation,9216.07,13
+2021,Salaries and Wages - Other,6961.94,2
+2021,Telephone Services,6918.39,12
+2021,Facilities Planning -Gen Svcs,5367.36,12
+2021,Office Copiers - Maintenance,3826.70,15
+2021,Reim Exp -Nontaxable (Non Emp),2412.83,8
+2021,Dental Insurance,2106.94,13
+2021,Facilities Ops - Other (Svcs),1679.00,1
+2021,Training - Tuition & Registrat,1157.00,3
+2021,"Pamphlets, Leaflets, Brochures",940.82,3
+2021,Travel-In State-Commercial Air,912.72,1
+2021,Office Supplies - Misc,853.48,9
+2021,Conferences,595.00,2
+2021,Unemployment Insurance,580.90,1
+2021,"Postage Meters - Rental, Repai",566.60,1
+2021,Vision Care,496.20,12
+2021,Travel-In State-Per Diem Meals,405.36,3
+2021,Departmental Services - Other,247.52,4
+2021,Life Insurance,195.00,12
+2021,Employee Assistance PGM Fee,99.36,14
+2021,Travel - In State -Private Car,94.67,2
+2021,Travel-In State-Taxi & Shuttle,50.81,1
+2021,Health and Medical,46.00,1
+2021,Freight and Drayage,29.50,2
+2021,Workers' Compensation,22.05,1
+2021,Travel - In State - Rental Car,12.29,1
+2021,Insurance - Other,12.00,1
+2021,Admin Fee - Health Benefits,2.01,1
+2021,SCO Inbound Interface Dept Exp,0.00,54
+2021,Consult & Prof Svcs-Interdept,0.00,2
+2021,Staff Benefits - Other,-0.00,8
+2022,Earnings - Perm Civil Svc Empl,778592.97,87
+2022,Retirement - General,216925.28,15
+2022,Rent -Bldgs&Grounds(Non State),105999.18,11
+2022,Consolidated Benefits,44835.65,15
+2022,OASDI,44740.30,23
+2022,Health Insurance,37763.95,17
+2022,IT Svcs -Interagency Agreement,31456.23,7
+2022,OPEB Employer Contribution,22303.53,15
+2022,Conferences,16839.21,8
+2022,Medicare Taxation,10627.56,18
+2022,Travel-In State-Per Diem Lodgi,9892.21,6
+2022,Interpreters,8952.00,4
+2022,Subscriptions,8701.43,18
+2022,Disability Leave - Nonindustri,8215.20,2
+2022,Facilities Ops -Other (Goods),7702.00,1
+2022,Travel-In State-Commercial Air,7117.85,9
+2022,Administrative,6522.00,2
+2022,Telephone Services,6246.81,17
+2022,Furniture,5297.90,1
+2022,Reim Exp -Nontaxable (Non Emp),5007.91,25
+2022,Facilities Planning -Gen Svcs,4914.56,17
+2022,Facilities Ops - Other (Svcs),3764.00,3
+2022,Office Copiers - Maintenance,3641.45,12
+2022,Consult & Prof Svcs Extern Oth,2660.00,1
+2022,Salaries and Wages - Other,2142.23,1
+2022,Dental Insurance,1945.26,12
+2022,Unemployment Insurance,1942.71,1
+2022,"Postage Meters - Rental, Repai",1843.75,4
+2022,Consult & Prof Svcs-Interdept,1304.88,2
+2022,Food,962.38,4
+2022,Training - Tuition & Registrat,875.00,2
+2022,Technical Services,600.00,1
+2022,Vision Care,421.77,12
+2022,Life Insurance,273.00,14
+2022,Departmental Services - Other,260.03,6
+2022,Travel - In State - Rental Car,226.37,2
+2022,Travel-In State-Per Diem Meals,168.64,4
+2022,Advertising,165.00,1
+2022,Employee Assistance PGM Fee,90.16,14
+2022,Accounting,90.08,3
+2022,Printing - Other,85.00,1
+2022,Office Supplies - Misc,73.12,9
+2022,Travel-In State-Taxi & Shuttle,71.36,1
+2022,Health and Medical,46.00,1
+2022,Postage - Registered and Certi,43.11,1
+2022,Workers' Compensation,22.05,1
+2022,Admin Fee - Health Benefits,13.74,3
+2022,Freight and Drayage,11.55,3
+2022,SCO Inbound Interface Dept Exp,0.00,54
+2022,Staff Benefits - Other,0.00,20
+2022,Insurance - Other,0.00,2
+2022,Travel-In St-Trav Agcy Mgt Fee,-19578.68,10
+2023,Earnings - Perm Civil Svc Empl,697332.38,67
+2023,Retirement - General,235120.74,16
+2023,Rent -Bldgs&Grounds(Non State),75974.61,9
+2023,Health Insurance,52081.14,13
+2023,Consolidated Benefits,43603.62,12
+2023,OASDI,39923.12,19
+2023,Administrative,30962.00,4
+2023,OPEB Employer Contribution,22516.69,16
+2023,Conferences,16090.62,20
+2023,Travel-In State-Per Diem Lodgi,12250.89,13
+2023,Subscriptions,11151.43,23
+2023,Medicare Taxation,9348.72,14
+2023,Travel-In State-Commercial Air,8412.39,15
+2023,Information Technology,7609.00,4
+2023,Reim Exp -Nontaxable (Non Emp),6822.26,32
+2023,IT Svcs -Interagency Agreement,6283.64,4
+2023,Telephone Services,4636.39,15
+2023,Food,3803.02,8
+2023,Staff Benefits - Other,3350.31,25
+2023,Facilities Planning -Gen Svcs,2336.55,13
+2023,Dental Insurance,1752.30,12
+2023,Consult & Prof Svcs-Interdept,1693.31,2
+2023,Consult & Prof Svcs Extern Oth,1595.00,3
+2023,Travel - In State -Private Car,1329.83,10
+2023,Travel-In State-Per Diem Meals,1240.00,9
+2023,Training - Tuition & Registrat,1134.99,5
+2023,IT Services - Software Maint,987.84,1
+2023,Furniture,766.43,4
+2023,Office Supplies - Misc,632.02,5
+2023,Facilities Ops - Other (Svcs),573.30,5
+2023,Vision Care,438.31,12
+2023,Accounting,418.54,5
+2023,Travel-In State-Taxi & Shuttle,313.80,10
+2023,Advertising,245.00,2
+2023,"Pamphlets, Leaflets, Brochures",238.55,1
+2023,Life Insurance,234.00,12
+2023,Departmental Services - Other,204.93,7
+2023,Interpreters,200.00,1
+2023,Travel-In St-Trav Agcy Mgt Fee,179.50,10
+2023,Employee Assistance PGM Fee,96.66,14
+2023,Printing - Other,85.00,4
+2023,Travel-In State - Rail & Bus,62.00,1
+2023,Travel - In State - Rental Car,42.43,1
+2023,"Postage - Stamps, Stamped Enve",33.70,1
+2023,Workers' Compensation,22.05,1
+2023,Insurance - Other,13.00,1
+2023,Admin Fee - Health Benefits,7.35,1
+2023,Facilities Ops -Other (Goods),0.00,2
+2023,Postage - Registered and Certi,0.00,2
+2023,Refunds to Reverted Approps,0.00,12
+2023,SCO Inbound Interface Dept Exp,-0.00,58
+2024,Earnings - Perm Civil Svc Empl,733013.52,67
+2024,Retirement - General,190780.51,12
+2024,Rent -Bldgs&Grounds(Non State),100411.38,12
+2024,Health Insurance,67081.99,12
+2024,Consolidated Benefits,46945.74,12
+2024,OASDI,42029.26,13
+2024,Administrative,31762.00,4
+2024,OPEB Employer Contribution,20718.88,12
+2024,Conferences,12185.03,13
+2024,Computers & Computer Equipment,11450.71,2
+2024,Medicare Taxation,9829.26,13
+2024,Subscriptions,9287.45,15
+2024,Information Technology,7938.50,14
+2024,IT Svcs -Interagency Agreement,6358.64,4
+2024,Telephone Services,5764.90,14
+2024,Facilities Planning -Gen Svcs,3937.90,11
+2024,Travel-In State-Per Diem Lodgi,3903.79,6
+2024,Reim Exp -Nontaxable (Non Emp),3539.03,19
+2024,Staff Benefits - Other,3519.30,13
+2024,Consult & Prof Svcs Extern Oth,2990.00,2
+2024,Travel-In State-Commercial Air,2665.43,9
+2024,Dental Insurance,1826.24,12
+2024,Food,1810.76,4
+2024,Consult & Prof Svcs-Interdept,1777.00,1
+2024,"Pamphlets, Leaflets, Brochures",1732.39,5
+2024,Advertising,664.00,2
+2024,Compliance Inspect & Investiga,558.00,1
+2024,Office Supplies - Misc,460.44,7
+2024,Vision Care,449.75,12
+2024,Travel - In State -Private Car,337.82,6
+2024,Departmental Services - Other,282.80,6
+2024,Life Insurance,234.00,12
+2024,Travel-In State-Oth Transporta,215.00,4
+2024,Travel-In State - Rail & Bus,202.00,3
+2024,"Postage - Stamps, Stamped Enve",151.69,3
+2024,Goods - Other,129.34,1
+2024,Travel-In State-Taxi & Shuttle,101.06,4
+2024,Employee Assistance PGM Fee,97.85,14
+2024,Travel - In State - Rental Car,95.71,1
+2024,Travel-In State-Per Diem Meals,94.50,3
+2024,Travel-In St-Trav Agcy Mgt Fee,81.50,9
+2024,Accounting,29.02,4
+2024,Postage - Registered and Certi,17.01,1
+2024,Insurance - Other,13.00,1
+2024,Workers' Compensation,12.40,1
+2024,Facilities Ops -Other (Goods),10.00,1
+2024,Facilities Ops - Other (Svcs),0.00,2
+2024,IT Services - Software Maint,0.00,2
+2024,SCO Inbound Interface Dept Exp,0.00,41
+2024,Training - Tuition & Registrat,0.00,2
+2024,Refunds to Reverted Approps,-245.46,1
+2025,Earnings - Perm Civil Svc Empl,770669.24,76
+2025,Retirement - General,229731.26,13
+2025,Rent -Bldgs&Grounds(Non State),103423.71,12
+2025,Health Insurance,83044.93,15
+2025,Consolidated Benefits,50313.80,12
+2025,OASDI,44789.44,19
+2025,Administrative,31756.00,4
+2025,Medicare Taxation,10485.01,14
+2025,Subscriptions,10194.08,15
+2025,IT Svcs -Interagency Agreement,6583.64,4
+2025,Information Technology,6523.75,14
+2025,Telephone Services,6073.04,14
+2025,Conferences,4898.39,14
+2025,Interpreters,4750.00,1
+2025,Facilities Planning -Gen Svcs,4064.55,11
+2025,Software,3296.22,1
+2025,Travel-In State-Per Diem Lodgi,3027.33,6
+2025,Travel-In State-Commercial Air,2825.17,5
+2025,Reim Exp -Nontaxable (Non Emp),2755.06,9
+2025,Departmental Services - Other,1991.60,8
+2025,OPEB Employer Contribution,1801.76,3
+2025,Dental Insurance,1723.02,12
+2025,Staff Benefits - Other,1236.57,21
+2025,Food,898.28,2
+2025,Advertising,804.00,2
+2025,"Pamphlets, Leaflets, Brochures",679.48,5
+2025,Compliance Inspect & Investiga,544.00,1
+2025,Vision Care,453.60,12
+2025,Office Supplies - Misc,442.94,6
+2025,Delivery Services - Couriers,433.72,4
+2025,Life Insurance,234.00,12
+2025,Travel-In State - Rail & Bus,197.60,3
+2025,Travel-In State-Per Diem Meals,193.00,2
+2025,Employee Assistance PGM Fee,81.70,14
+2025,Travel-In St-Trav Agcy Mgt Fee,40.50,4
+2025,Travel-In State-Taxi & Shuttle,39.54,2
+2025,Accounting,24.64,3
+2025,Travel-In State-Oth Transporta,20.00,2
+2025,Insurance - Other,13.00,1
+2025,Workers' Compensation,10.85,1
+2025,Admin Fee - Health Benefits,0.82,3
+2025,SCO Inbound Interface Dept Exp,0.00,43
+2025,Facilities Ops - Other (Svcs),0.00,2
+2025,Facilities Ops -Other (Goods),0.00,2
+2025,"Postage - Stamps, Stamped Enve",0.00,2
+2025,Computers & Computer Equipment,-6.41,3
+2025,Goods - Other,-129.34,1
+2025,Refunds to Reverted Approps,-309.99,2
