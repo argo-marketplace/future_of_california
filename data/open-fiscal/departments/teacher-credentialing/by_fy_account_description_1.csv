@@ -1,0 +1,611 @@
+fiscal_year_begin,account_description_1,sum,count
+2016,Schol/Grant/Fell(Svc not Perf),10572917.64,27
+2016,Earnings - Perm Civil Svc Empl,10165117.17,273
+2016,Indirect Distributed Cost,4757780.59,378
+2016,Legal - Attorney General,3289841.52,76
+2016,Consult & Prof Svcs Extern Oth,3137062.24,127
+2016,Retirement - General,2585213.50,230
+2016,Health Insurance,1085226.01,279
+2016,Information Technology,790054.50,24
+2016,Rent -Bldgs&Grounds(Non State),750720.00,89
+2016,Other Special Items of Expense,638030.00,33
+2016,IT Services - Software Maint,611360.17,118
+2016,Computers & Computer Equipment,561897.48,142
+2016,OASDI,559961.53,324
+2016,Flex Elect Contributions,501776.23,193
+2016,Earnings - Temp Civil Svc Empl,488348.05,116
+2016,Consolidated Data Centers,385819.00,162
+2016,IT Svcs-Oth(Security/Archival),337058.34,174
+2016,Accounting,307931.13,38
+2016,Office of Adminis Hearings,299465.25,23
+2016,Administrative,247093.36,289
+2016,Travel-In State-Commercial Air,185213.21,224
+2016,Reim Exp -Nontaxable (Non Emp),174660.53,514
+2016,Medicare Taxation,147770.34,224
+2016,Scholar/Grant/Fellow(Svc Perf),141735.72,17
+2016,Consult & Prof Svcs-Interdept,135719.46,151
+2016,Telephone Services,121053.66,212
+2016,IT Services - Hardware Maint,120056.78,45
+2016,Furniture,103479.01,77
+2016,Training - Tuition & Registrat,74544.00,133
+2016,Workers' Compensation,65720.54,240
+2016,Dental Insurance,64280.00,184
+2016,Services & Rentals - Other,47964.46,196
+2016,IT equipment leases,43878.57,35
+2016,OT Earn Oth than to Temp Help,42627.34,51
+2016,Software - Amortizable,36371.70,11
+2016,Dues and Memberships,35287.33,27
+2016,"Pamphlets, Leaflets, Brochures",33426.51,2
+2016,Travel-In State-Per Diem Other,33393.99,314
+2016,Conferences,27300.20,60
+2016,Office Supplies - Misc,25961.25,125
+2016,Clerical & Nonprofessional Svc,24095.01,2
+2016,Legal - Other Than Attorney Ge,21097.20,135
+2016,Software,20294.46,39
+2016,"Cell Phones, PDAs, Pager Svcs",20238.86,150
+2016,Travel - In State -Private Car,19503.19,417
+2016,"Postage Meters - Rental, Repai",19106.25,15
+2016,Training Cntr-Interdept & Comm,19065.00,73
+2016,Subscriptions,18449.56,154
+2016,Facilities Planning -Gen Svcs,18000.16,43
+2016,Facilities Ops - Other (Svcs),14398.92,156
+2016,"IT Supplies (Paper, Toner, etc",13859.99,57
+2016,Office Equipment,12766.00,24
+2016,Travel - In State - Rental Car,12754.57,264
+2016,Goods - Other,12751.15,70
+2016,Vision Care,10679.04,187
+2016,Travel-In State-Per Diem Lodgi,10211.33,49
+2016,Staff Benefits - Other,9581.90,241
+2016,"Postage - Stamps, Stamped Enve",9238.39,106
+2016,Photocopy Paper,8200.23,54
+2016,Travel-In State-Per Diem Meals,7829.29,139
+2016,(other),-4679999.52,2101
+2017,Schol/Grant/Fell(Svc not Perf),13116842.02,42
+2017,Earnings - Perm Civil Svc Empl,10532842.68,335
+2017,Legal - Attorney General,3305005.52,81
+2017,Retirement - General,2964410.79,286
+2017,Consult & Prof Svcs Extern Oth,1715845.02,45
+2017,Health Insurance,1122043.18,360
+2017,Rent -Bldgs&Grounds(Non State),828000.00,96
+2017,Office of Adminis Hearings,673671.00,36
+2017,Consolidated Benefits,584712.01,177
+2017,OASDI,580343.37,526
+2017,Earnings - Temp Civil Svc Empl,506688.21,179
+2017,IT Services - Software Maint,444260.48,117
+2017,Reim Exp -Nontaxable (Non Emp),381022.63,1178
+2017,Other Special Items of Expense,308000.00,6
+2017,Accounting,302000.00,56
+2017,Information Technology,298476.78,67
+2017,Administrative,232513.50,287
+2017,Consolidated Data Centers,166762.80,175
+2017,Medicare Taxation,154322.95,332
+2017,Technical Services,142606.97,9
+2017,Computers & Computer Equipment,104270.28,73
+2017,Telephone Services,99931.03,136
+2017,Consult & Prof Svcs-Interdept,81855.49,310
+2017,Training - Tuition & Registrat,76213.00,210
+2017,Legal - Other Than Attorney Ge,71075.72,216
+2017,Tort Pymt-Damage not Phys Inju,65000.00,8
+2017,Dental Insurance,64151.74,213
+2017,Workers' Compensation,60738.95,288
+2017,Travel-In State-Commercial Air,59999.40,320
+2017,OT Earn Oth than to Temp Help,59267.98,64
+2017,"Postage - Stamps, Stamped Enve",58314.12,147
+2017,Indirect Distributed Cost,52148.53,276
+2017,IT Services - Hardware Maint,49126.20,19
+2017,IT Svcs-Oth(Security/Archival),35581.07,157
+2017,Office Equipment,35300.00,45
+2017,Travel-In State-Per Diem Lodgi,34394.32,81
+2017,Travel-In State-Per Diem Other,31606.28,635
+2017,Legal - Attorney Fees,30000.00,8
+2017,Office Supplies - Misc,29870.47,128
+2017,"Cell Phones, PDAs, Pager Svcs",27620.90,196
+2017,Dues and Memberships,26038.00,23
+2017,Facilities Planning -Gen Svcs,22973.08,103
+2017,Training Cntr-Interdept & Comm,22143.00,66
+2017,Conferences,16182.80,34
+2017,Travel - In State - Rental Car,14996.97,514
+2017,Facilities Ops - Other (Svcs),14454.90,152
+2017,Auditing,13834.00,16
+2017,Subscriptions,13173.16,131
+2017,Departmental Services - Other,11291.49,58
+2017,Travel - OST-Per Diem - Meals,11194.93,127
+2017,Vision Care,11093.76,206
+2017,Travel-In St-Trav Agcy Mgt Fee,9914.00,38
+2017,Forms and Stationery,8728.89,16
+2017,Travel - In State - State Vehi,8350.54,128
+2017,Library Pur excl UC/CSUC/Oth E,7484.42,24
+2017,Health and Medical,7375.00,4
+2017,"IT Supplies (Paper, Toner, etc",6923.59,30
+2017,Travel - In State -Private Car,6635.77,668
+2017,Furniture,6561.52,24
+2017,Photocopy Paper,6400.18,42
+2017,(other),-16997.81,3514
+2018,Schol/Grant/Fell(Svc not Perf),33826446.94,51
+2018,Earnings - Perm Civil Svc Empl,11156988.95,266
+2018,Scholar/Grant/Fellow(Svc Perf),9438477.00,1
+2018,Retirement - General,3272041.47,361
+2018,Legal - Attorney General,2675986.31,100
+2018,Consult & Prof Svcs Extern Oth,2004125.13,152
+2018,Health Insurance,1125927.60,296
+2018,Rent -Bldgs&Grounds(Non State),905280.00,96
+2018,Office of Adminis Hearings,855895.00,49
+2018,Technical Services,826693.03,12
+2018,Consolidated Benefits,721255.84,171
+2018,Earnings - Temp Civil Svc Empl,639272.32,141
+2018,OASDI,621567.53,459
+2018,IT Services - Software Maint,404885.24,162
+2018,Other Special Items of Expense,308000.00,8
+2018,Reim Exp -Nontaxable (Non Emp),275748.86,1247
+2018,Administrative,186208.87,336
+2018,Consolidated Data Centers,165448.38,198
+2018,Medicare Taxation,164299.34,212
+2018,"Postage - Stamps, Stamped Enve",144263.50,59
+2018,Telephone Services,120225.32,126
+2018,Computers & Computer Equipment,117482.36,63
+2018,Consult & Prof Svcs-Interdept,111317.72,355
+2018,IT Svcs-Oth(Security/Archival),93171.46,123
+2018,Software,92567.53,21
+2018,Workers' Compensation,90482.40,315
+2018,Legal - Other Than Attorney Ge,75724.71,265
+2018,Dental Insurance,63281.62,160
+2018,Travel-In State-Commercial Air,59383.49,290
+2018,Office Supplies - Misc,58936.51,167
+2018,Conferences,50437.29,96
+2018,Travel-In State-Per Diem Lodgi,46384.54,90
+2018,Train-Oth-Svcs Excl Salary&Tvl,44435.11,55
+2018,OT Earn Oth than to Temp Help,44389.99,41
+2018,(other),42439.49,3285
+2018,Dues and Memberships,38652.00,35
+2018,Office Equipment,38022.30,18
+2018,Travel-In State-Per Diem Other,35926.54,631
+2018,Tort Pymt-Damage not Phys Inju,31500.00,16
+2018,Library Pur excl UC/CSUC/Oth E,21960.31,52
+2018,Facilities Planning -Gen Svcs,19675.33,142
+2018,Training Cntr-Interdept & Comm,18759.00,120
+2018,Travel - In State - Rental Car,16468.04,501
+2018,"IT Supplies (Paper, Toner, etc",15212.55,76
+2018,Unemployment Insurance,14951.11,16
+2018,Forms and Stationery,14381.91,38
+2018,IT Services - Hardware Maint,13753.28,16
+2018,Retirement - Pub Empl Misc,13599.28,18
+2018,Travel - OST-Per Diem - Meals,13156.32,113
+2018,Vision Care,11162.88,141
+2018,Legal - Witness Fees,11125.00,4
+2018,Travel - In State -Private Car,11081.29,646
+2018,Subscriptions,9084.95,110
+2018,Travel-In State-Per Diem Meals,7433.97,76
+2018,Travel-In St-Trav Agcy Mgt Fee,7044.00,19
+2018,Indirect Distributed Cost,6804.86,138
+2018,Travel - In State - State Vehi,6570.00,150
+2018,"Cell Phones, PDAs, Pager Svcs",6410.37,147
+2018,Communications Equipment,6359.33,2
+2018,Miscellaneous Client Services,5743.86,2
+2018,Facilities Ops - Other (Svcs),5647.92,172
+2019,Earnings - Perm Civil Svc Empl,11709432.27,394
+2019,Schol/Grant/Fell(Svc not Perf),7058776.01,30
+2019,Retirement - General,3605340.54,311
+2019,Legal - Attorney General,2372983.35,106
+2019,Health Insurance,1170074.68,297
+2019,Rent -Bldgs&Grounds(Non State),924374.76,97
+2019,Consolidated Benefits,829754.89,163
+2019,IT Svcs-Oth(Security/Archival),637820.32,175
+2019,OASDI,634282.86,403
+2019,Computers & Computer Equipment,538284.56,142
+2019,Earnings - Temp Civil Svc Empl,507282.22,101
+2019,Grants and Subventions - Gov,417427.38,9
+2019,Office of Adminis Hearings,319026.40,36
+2019,Consolidated Data Centers,282275.81,153
+2019,Reim Exp -Nontaxable (Non Emp),266229.94,942
+2019,Software,235753.05,117
+2019,Medicare Taxation,168197.35,190
+2019,Consult & Prof Svcs-Interdept,148050.13,287
+2019,Telephone Services,111378.52,126
+2019,Consult & Prof Svcs Extern Oth,97921.50,78
+2019,Workers' Compensation,88966.82,325
+2019,IT Services - Software Maint,84513.20,12
+2019,Dental Insurance,66036.67,144
+2019,Travel-In State-Commercial Air,56993.72,255
+2019,Legal - Other Than Attorney Ge,55567.07,200
+2019,Training Cntr-Interdept & Comm,54271.00,141
+2019,Office Supplies - Misc,41344.30,180
+2019,Travel-In State-Per Diem Other,40467.47,597
+2019,Conferences,39639.10,90
+2019,Furniture,30376.00,47
+2019,OT Earn Oth than to Temp Help,25525.65,36
+2019,Office Equipment,23262.82,103
+2019,Travel-In State-Per Diem Lodgi,20073.15,64
+2019,Travel - In State - Rental Car,19419.06,476
+2019,IT Services - Hardware Maint,17741.81,20
+2019,Facilities Ops - Other (Svcs),17562.75,159
+2019,Facilities Planning -Gen Svcs,17508.28,86
+2019,Library Pur excl UC/CSUC/Oth E,15600.00,54
+2019,Disability Leave - Nonindustri,14058.37,4
+2019,Administrative,12393.70,256
+2019,Subscriptions,11864.43,38
+2019,Dues and Memberships,11127.00,35
+2019,Vision Care,10949.32,145
+2019,"IT Supplies (Paper, Toner, etc",10521.79,69
+2019,Facilities Maintenance Svcs,9544.98,122
+2019,Tort Pymt-Damage not Phys Inju,9500.00,8
+2019,Train-Oth-Svcs Excl Salary&Tvl,8154.50,33
+2019,Forms and Stationery,7614.50,57
+2019,Software - Amortizable,6500.00,2
+2019,Travel - In State -Private Car,6205.81,583
+2019,Travel-In St-Trav Agcy Mgt Fee,5896.00,25
+2019,Employee Transit Subsidies,5690.00,77
+2019,Travel - In State - State Vehi,5072.80,116
+2019,Security,4195.74,25
+2019,Training - Other (Goods),4088.65,10
+2019,Postage - Parcel Post,3746.83,123
+2019,Training - Tuition & Registrat,3590.78,59
+2019,Miscellaneous Client Services,3127.84,26
+2019,"Postage Meters - Rental, Repai",3012.70,10
+2019,Travel - OST-Per Diem - Meals,2878.83,38
+2019,(other),-712.12,3353
+2020,Grants and Subventions - Gov,27089931.80,94
+2020,Earnings - Perm Civil Svc Empl,11630319.32,557
+2020,Retirement - General,3266417.82,403
+2020,Legal - Attorney General,2802306.60,46
+2020,Consult & Prof Svcs Extern Oth,1352302.87,58
+2020,Health Insurance,1125595.19,354
+2020,Schol/Grant/Fell(Svc not Perf),1044492.17,10
+2020,Rent -Bldgs&Grounds(Non State),927360.00,89
+2020,Consolidated Benefits,906801.96,294
+2020,IT Svcs-Oth(Security/Archival),818461.10,208
+2020,Earnings - Temp Civil Svc Empl,710607.21,126
+2020,OASDI,653269.05,473
+2020,Office of Adminis Hearings,631939.75,36
+2020,Computers & Computer Equipment,383305.82,176
+2020,Consolidated Data Centers,331795.42,113
+2020,Software,299835.66,156
+2020,Medicare Taxation,173348.47,324
+2020,Consult & Prof Svcs-Interdept,119489.71,280
+2020,Telephone Services,110490.79,151
+2020,Workers' Compensation,92033.12,311
+2020,IT Services - Software Maint,90591.06,32
+2020,Dental Insurance,63751.13,171
+2020,Legal - Other Than Attorney Ge,53421.61,216
+2020,Software - Amortizable,51312.12,36
+2020,Disability Leave - Nonindustri,45065.35,20
+2020,"Postage - Stamps, Stamped Enve",30240.00,16
+2020,Administrative,26865.25,164
+2020,Office Supplies - Misc,25941.22,120
+2020,Training Cntr-Interdept & Comm,24604.00,67
+2020,Dues and Memberships,21821.00,35
+2020,Library Pur excl UC/CSUC/Oth E,15275.00,58
+2020,Facilities Planning -Gen Svcs,14877.47,89
+2020,IT Services - Hardware Maint,11088.93,17
+2020,Vision Care,10469.82,254
+2020,OT Earn Oth than to Temp Help,9105.19,28
+2020,Unemployment Insurance,8964.20,45
+2020,(other),8944.95,2048
+2020,Reim Exp -Nontaxable (Non Emp),6979.36,84
+2020,Forms and Stationery,6556.60,23
+2020,Goods - Other,6307.23,68
+2020,Facilities Ops - Other (Svcs),5966.91,184
+2020,Travel-In State-Commercial Air,5926.76,80
+2020,Late Pymt Penalties - GC 927,5159.02,24
+2020,Travel - In State - State Vehi,4705.90,124
+2020,Photocopy Paper,4195.59,24
+2020,"IT Supplies (Paper, Toner, etc",4084.60,24
+2020,Travel-In State-Per Diem Meals,3738.00,29
+2020,Subscriptions,3633.78,34
+2020,"Postage Meters - Rental, Repai",3145.78,29
+2020,Furniture,2778.00,45
+2020,Travel - In State - Rental Car,2588.96,60
+2020,Life Insurance,2579.58,195
+2020,Travel-In State-Per Diem Other,2552.63,63
+2020,Train-Oth-Svcs Excl Salary&Tvl,2335.00,14
+2020,Postage - Parcel Post,2292.54,112
+2020,"Cell Phones, PDAs, Pager Svcs",2155.91,92
+2020,Admin Fee-Alt Retire PGM (ARP),2000.00,10
+2020,Travel - In State -Private Car,1934.37,36
+2020,Office Copiers - Supplies,1860.96,25
+2020,Advertising,1793.00,16
+2020,Employee Assistance PGM Fee,1709.04,348
+2021,Grants and Subventions - Gov,32542117.31,120
+2021,Earnings - Perm Civil Svc Empl,13224872.79,479
+2021,Retirement - General,3702479.48,387
+2021,Legal - Attorney General,3015389.70,52
+2021,Health Insurance,1191595.01,381
+2021,Earnings - Temp Civil Svc Empl,1158516.85,171
+2021,Rent -Bldgs&Grounds(Non State),938400.00,97
+2021,Office of Adminis Hearings,787982.25,31
+2021,Consult & Prof Svcs Extern Oth,718549.13,12
+2021,OASDI,712058.08,494
+2021,Consolidated Benefits,581096.80,221
+2021,OPEB Employer Contribution,379736.35,190
+2021,Software,349898.23,199
+2021,Consolidated Data Centers,326417.49,114
+2021,IT Svcs-Oth(Security/Archival),216302.03,168
+2021,Medicare Taxation,196677.89,256
+2021,Computers & Computer Equipment,193027.11,127
+2021,Consult & Prof Svcs-Interdept,139086.56,277
+2021,Schol/Grant/Fell(Svc not Perf),134338.81,8
+2021,Software - Amortizable,124464.42,24
+2021,Telephone Services,99911.37,179
+2021,Legal - Other Than Attorney Ge,80076.57,268
+2021,Dental Insurance,64809.66,215
+2021,Administrative,60567.67,218
+2021,OT Earn Oth than to Temp Help,48318.31,63
+2021,Workers' Compensation,46398.04,278
+2021,"Postage - Stamps, Stamped Enve",40265.00,16
+2021,Reim Exp -Nontaxable (Non Emp),38516.52,105
+2021,Train-Oth-Svcs Excl Salary&Tvl,30162.75,86
+2021,IT Services - Hardware Maint,27842.03,4
+2021,Office Supplies - Misc,24942.84,148
+2021,Dues and Memberships,23784.28,72
+2021,Library Pur excl UC/CSUC/Oth E,17292.00,43
+2021,Goods - Other,16742.07,66
+2021,Disability Leave - Nonindustri,15961.92,13
+2021,Subscriptions,15943.87,38
+2021,Conferences,14216.58,34
+2021,Travel-In State-Per Diem Lodgi,13385.19,121
+2021,Disability Leave - Industrial,13307.76,51
+2021,IT Services - Software Maint,12959.80,19
+2021,Vision Care,10527.71,198
+2021,Unemployment Insurance,10367.87,50
+2021,Travel-In State-Commercial Air,10065.46,107
+2021,Facilities Ops - Other (Svcs),9724.50,201
+2021,Admin Fee-Alt Retire PGM (ARP),8610.77,19
+2021,Photocopy Paper,7307.14,32
+2021,Furniture,6413.33,35
+2021,Travel-In State-Per Diem Other,5913.06,198
+2021,Advertising,5095.00,12
+2021,"IT Supplies (Paper, Toner, etc",4426.65,43
+2021,Travel - In State - State Vehi,4381.09,124
+2021,"Postage Meters - Rental, Repai",4087.60,48
+2021,Travel - In State - Rental Car,3788.50,140
+2021,Forms and Stationery,3412.00,19
+2021,Life Insurance,2540.58,160
+2021,Training - Tuition & Registrat,2535.00,25
+2021,Claims Against the State,2314.88,8
+2021,Training Cntr-Interdept & Comm,1964.00,32
+2021,Travel - In State -Private Car,1780.07,165
+2021,Employee Assistance PGM Fee,1757.20,339
+2021,(other),-13254.28,2126
+2022,Grants and Subventions - Gov,90166027.96,207
+2022,Earnings - Perm Civil Svc Empl,15281537.67,686
+2022,Consult & Prof Svcs Extern Oth,5270723.73,10
+2022,Retirement - General,4783748.38,432
+2022,Tort Pymt-Damage not Phys Inju,3300000.00,4
+2022,Legal - Attorney General,2771663.73,33
+2022,Earnings - Temp Civil Svc Empl,1351125.52,200
+2022,Health Insurance,1323947.63,496
+2022,Rent -Bldgs&Grounds(Non State),949439.92,148
+2022,OASDI,835658.51,646
+2022,Consolidated Benefits,779605.87,319
+2022,Office of Adminis Hearings,739981.43,37
+2022,OPEB Employer Contribution,536611.47,388
+2022,Software,489446.87,277
+2022,Consolidated Data Centers,434558.50,177
+2022,Medicare Taxation,228623.12,380
+2022,Consult & Prof Svcs-Interdept,210187.77,392
+2022,Legal - Other Than Attorney Ge,119558.39,454
+2022,Reim Exp -Nontaxable (Non Emp),93717.80,710
+2022,Computers & Computer Equipment,88317.44,120
+2022,Disability Leave - Nonindustri,69198.42,24
+2022,Administrative,61862.34,346
+2022,Telephone Services,60787.50,217
+2022,Dental Insurance,60216.87,287
+2022,"Postage - Stamps, Stamped Enve",55905.00,31
+2022,IT Svcs-Oth(Security/Archival),55244.85,220
+2022,OT Earn Oth than to Temp Help,54414.81,65
+2022,Office Supplies - Misc,40598.83,231
+2022,Travel-In State-Per Diem Lodgi,30951.56,195
+2022,IT Services - Software Maint,29180.76,75
+2022,Software - Amortizable,25107.72,12
+2022,Travel-In State-Commercial Air,24772.15,260
+2022,IT Services - Hardware Maint,20417.90,37
+2022,Travel-In State-Per Diem Other,20032.78,631
+2022,Library Pur excl UC/CSUC/Oth E,17346.00,48
+2022,Goods - Other,15183.12,104
+2022,Dues and Memberships,14353.99,49
+2022,Facilities Ops - Other (Svcs),13658.81,230
+2022,Conferences,13356.17,62
+2022,Travel - In State -Private Car,12051.34,481
+2022,Vision Care,11379.52,263
+2022,Workers' Compensation,11378.10,366
+2022,Subscriptions,11137.58,77
+2022,Alterations,9662.66,22
+2022,Unemployment Insurance,8785.57,46
+2022,Training Cntr-Interdept & Comm,8440.00,36
+2022,Photocopy Paper,8097.40,45
+2022,Furniture,6585.00,44
+2022,"IT Supplies (Paper, Toner, etc",6545.19,84
+2022,Travel - In State - Rental Car,6544.86,247
+2022,Staff Benefits - Other,6404.30,536
+2022,Travel - In State - State Vehi,4492.26,169
+2022,Travel-In State-Taxi & Shuttle,3664.55,258
+2022,Life Insurance,3651.87,192
+2022,"Pamphlets, Leaflets, Brochures",3185.00,8
+2022,"Postage Meters - Rental, Repai",2972.15,59
+2022,Forms and Stationery,2860.00,26
+2022,Facilities Planning -Gen Svcs,2603.05,46
+2022,Travel-In St-Trav Agcy Mgt Fee,2518.01,48
+2022,Employee Assistance PGM Fee,2025.02,489
+2022,(other),-292722.84,2457
+2023,Grants and Subventions - Gov,651259927.86,247
+2023,Consult & Prof Svcs Extern Oth,20589992.96,40
+2023,Earnings - Perm Civil Svc Empl,16098535.05,511
+2023,Retirement - General,5189649.64,324
+2023,Legal - Attorney General,3695669.79,42
+2023,Health Insurance,1570639.76,423
+2023,Earnings - Temp Civil Svc Empl,1250202.25,162
+2023,Office of Adminis Hearings,1029359.08,35
+2023,Consolidated Benefits,959504.81,220
+2023,OASDI,881221.83,503
+2023,Rent -Bldgs&Grounds(Non State),728394.67,103
+2023,Consolidated Data Centers,660095.27,133
+2023,Software,560174.47,268
+2023,OPEB Employer Contribution,517829.47,302
+2023,Computers & Computer Equipment,513328.95,50
+2023,Consult & Prof Svcs-Interdept,244849.93,387
+2023,Medicare Taxation,238949.77,263
+2023,Reim Exp -Nontaxable (Non Emp),174579.04,1118
+2023,Rents and Leases,161920.00,20
+2023,Schol/Grant/Fell(Svc not Perf),142151.30,17
+2023,Facilities Ops - Other (Svcs),135526.48,184
+2023,"IT Supplies (Paper, Toner, etc",124751.58,50
+2023,Legal - Other Than Attorney Ge,103421.52,374
+2023,Transcribers,95644.50,73
+2023,IT Services - Hardware Maint,79036.03,41
+2023,IT Svcs-Oth(Security/Archival),76841.80,137
+2023,Disability Leave - Nonindustri,62990.45,27
+2023,Dental Insurance,62931.79,189
+2023,Workers' Compensation,59768.73,171
+2023,Unemployment Insurance,33462.14,86
+2023,Telephone Services,31851.04,165
+2023,"Postage - Stamps, Stamped Enve",30310.00,37
+2023,OT Earn Oth than to Temp Help,29944.24,43
+2023,Training - Tuition & Registrat,29172.00,148
+2023,Travel-In State-Per Diem Lodgi,25327.09,161
+2023,Travel-In State-Commercial Air,24943.91,227
+2023,Administrative,20884.02,232
+2023,Dues and Memberships,19494.77,76
+2023,Library Pur excl UC/CSUC/Oth E,17603.78,44
+2023,Goods - Other,17078.51,101
+2023,Office Supplies - Misc,15247.86,127
+2023,Photocopy Paper,13920.62,39
+2023,IT Services - Software Maint,12105.60,10
+2023,Vision Care,11578.00,193
+2023,Subscriptions,10795.88,45
+2023,Travel - In State - Rental Car,10513.41,257
+2023,Office Equipment - Maintenance,9309.03,21
+2023,Travel-In State-Per Diem Other,7673.16,499
+2023,Conferences,6340.00,45
+2023,Travel - In State - State Vehi,5366.85,151
+2023,Travel - In State -Private Car,4425.22,444
+2023,Alterations,4037.50,11
+2023,Training Cntr-Interdept & Comm,3984.00,37
+2023,Life Insurance,3954.57,180
+2023,Travel-In St-Trav Agcy Mgt Fee,3385.48,28
+2023,"Postage Meters - Rental, Repai",3094.08,58
+2023,Employee Assistance PGM Fee,2169.38,426
+2023,Forms and Stationery,2112.50,5
+2023,Waste Removal,1855.00,40
+2023,Travel-In State-Taxi & Shuttle,1413.25,141
+2023,(other),-24887.00,2639
+2024,Earnings - Perm Civil Svc Empl,16537361.27,968
+2024,Consult & Prof Svcs Extern Oth,7927630.14,37
+2024,Retirement - General,4253136.01,357
+2024,Legal - Attorney General,4030306.94,39
+2024,Health Insurance,1563801.47,337
+2024,Rent - Bldgs & Grounds (State),1226134.04,54
+2024,Grants and Subventions - Gov,1158656.33,353
+2024,Consolidated Benefits,1023519.54,253
+2024,OASDI,872106.89,533
+2024,Office of Adminis Hearings,741635.25,30
+2024,Earnings - Temp Civil Svc Empl,654788.31,160
+2024,Consolidated Data Centers,592616.28,151
+2024,Software,500808.90,283
+2024,OPEB Employer Contribution,493977.58,332
+2024,Medicare Taxation,236673.24,281
+2024,Consult & Prof Svcs-Interdept,190317.21,402
+2024,Reim Exp -Nontaxable (Non Emp),189150.73,1024
+2024,Transcribers,180138.95,175
+2024,Tort Pymt-Damage not Phys Inju,75000.00,1
+2024,Dental Insurance,57527.85,295
+2024,IT Svcs-Oth(Security/Archival),56972.00,160
+2024,"Postage - Stamps, Stamped Enve",55350.00,62
+2024,Disability Leave - Nonindustri,45394.05,21
+2024,Unemployment Insurance,41554.70,111
+2024,Telephone Services,40753.67,176
+2024,Subscriptions,40241.12,178
+2024,Training - Tuition & Registrat,35479.00,86
+2024,Computers & Computer Equipment,27542.95,72
+2024,Administrative,24038.44,218
+2024,Travel-In State-Per Diem Lodgi,20661.18,145
+2024,IT Services - Software Maint,19553.08,33
+2024,Forms and Stationery,19458.40,31
+2024,Staff Benefits - Other,17041.77,630
+2024,Dues and Memberships,15597.00,30
+2024,Training Cntr-Interdept & Comm,14170.22,28
+2024,Travel-In State-Commercial Air,12739.46,178
+2024,Office Supplies - Misc,12255.24,195
+2024,Workers' Compensation,11751.15,156
+2024,OT Earn Oth than to Temp Help,10709.36,16
+2024,Vision Care,10708.41,238
+2024,"IT Supplies (Paper, Toner, etc",9721.15,46
+2024,Photocopy Paper,9444.78,35
+2024,Travel-In State-Per Diem Other,8095.98,304
+2024,Travel - In State -Private Car,7635.86,459
+2024,Travel - In State - State Vehi,5811.27,164
+2024,Interpreters,5420.51,86
+2024,Conferences,5263.98,28
+2024,Employee Transit Subsidies,4710.00,91
+2024,Life Insurance,3841.68,224
+2024,Travel - In State - Rental Car,3736.51,184
+2024,Late Pymt Penalties - GC 927,3712.64,34
+2024,"Postage Meters - Rental, Repai",3356.62,79
+2024,Employee Assistance PGM Fee,2025.40,468
+2024,"Cell Phones, PDAs, Pager Svcs",1981.61,23
+2024,Travel-In St-Trav Agcy Mgt Fee,1935.25,24
+2024,Waste Removal,1800.00,66
+2024,Travel-In State-Per Diem Meals,1657.00,48
+2024,Travel-In State-Taxi & Shuttle,1261.12,112
+2024,Travel - OST-Per Diem - Meals,887.57,14
+2024,Postage - Parcel Post,859.29,131
+2024,(other),-736548.06,1637
+2025,Grants and Subventions - Gov,421009360.40,683
+2025,Earnings - Perm Civil Svc Empl,17032339.13,935
+2025,Retirement - General,5138006.13,437
+2025,Legal - Attorney General,4427175.82,57
+2025,Consult & Prof Svcs Extern Oth,4026862.59,76
+2025,IT Svcs-Oth(Security/Archival),2001104.00,66
+2025,Rent - Bldgs & Grounds (State),1991061.68,61
+2025,Health Insurance,1615274.41,439
+2025,Consolidated Benefits,1144059.51,280
+2025,OASDI,929703.46,627
+2025,Office of Adminis Hearings,889129.45,52
+2025,Consolidated Data Centers,704272.96,183
+2025,Software,487113.05,200
+2025,Earnings - Temp Civil Svc Empl,327715.20,85
+2025,Medicare Taxation,245320.63,333
+2025,Consult & Prof Svcs-Interdept,195071.15,448
+2025,Reim Exp -Nontaxable (Non Emp),142374.65,855
+2025,"Postage Meters - Rental, Repai",72697.28,190
+2025,Disability Leave - Nonindustri,58766.12,19
+2025,IT Services - Software Maint,58625.62,27
+2025,Dental Insurance,55544.15,382
+2025,Subscriptions,41841.35,211
+2025,OPEB Employer Contribution,35274.21,284
+2025,Telephone Services,32002.15,200
+2025,Office Supplies - Misc,30191.67,179
+2025,Staff Benefits - Other,24526.84,547
+2025,Training - Tuition & Registrat,24360.00,157
+2025,IT Services - Hardware Maint,21374.28,26
+2025,Administrative,17952.01,207
+2025,Photocopy Paper,16479.90,54
+2025,Dues and Memberships,15947.00,48
+2025,Travel-In State-Commercial Air,14056.68,145
+2025,Training Cntr-Interdept & Comm,14044.00,27
+2025,Travel-In State-Per Diem Lodgi,12057.99,94
+2025,Vision Care,10359.90,248
+2025,Travel - In State -Private Car,9650.24,593
+2025,Conferences,8820.00,43
+2025,Travel-In State-Per Diem Other,6585.75,217
+2025,Travel - In State - State Vehi,6084.06,179
+2025,Interpreters,5758.00,67
+2025,Computers & Computer Equipment,5611.93,24
+2025,"IT Supplies (Paper, Toner, etc",5435.55,91
+2025,Waste Removal,4140.00,132
+2025,Life Insurance,4053.16,188
+2025,Workers' Compensation,3558.40,76
+2025,Employee Transit Subsidies,3475.00,138
+2025,Travel - In State - Rental Car,3468.92,60
+2025,Facilities Ops - Other (Svcs),2750.00,21
+2025,Meetings,2532.25,15
+2025,Travel-In State-Taxi & Shuttle,2351.64,141
+2025,Employee Assistance PGM Fee,2003.55,520
+2025,Forms and Stationery,1752.39,5
+2025,OT Earn Oth than to Temp Help,1333.33,22
+2025,Travel-In St-Trav Agcy Mgt Fee,1299.05,25
+2025,Travel - OST-Per Diem - Meals,1213.24,26
+2025,Miscellaneous Equipment,979.20,14
+2025,Travel-In State-Per Diem Meals,969.75,129
+2025,Departmental Services - Other,743.40,48
+2025,Postage - Parcel Post,631.34,116
+2025,Legal - Other Than Attorney Ge,519.61,78
+2025,(other),-1716041.23,1529
