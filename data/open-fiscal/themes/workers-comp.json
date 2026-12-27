@@ -1,0 +1,8 @@
+{
+ "title": "Workers' Compensation Charges",
+ "column": "account_description_1",
+ "values": [
+  "Workers' Compensation"
+ ],
+ "kind": "amount"
+}

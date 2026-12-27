@@ -1,0 +1,11 @@
+{
+ "title": "Share of the Year's Spending Posted in June",
+ "period": [
+  12
+ ],
+ "top_title": "Share of FY25 Spending Posted in June: Highest",
+ "min_base": 50000000.0,
+ "kind": "amount",
+ "max_value": 1.05,
+ "note_top": "Departments spending at least $50 million in FY25. Shares above 105% are left out."
+}

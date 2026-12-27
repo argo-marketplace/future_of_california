@@ -25,3 +25,9 @@ Figures are unaudited expenditure data, as Open FI$Cal publishes them.
 To draft a post from these files, `python scripts/open_fiscal/factsheet.py <slug>`
 prints every total a post can cite. Its charts come from `charts.py` above; set
 a department's first charted year in that script's `CHART_START` when the post needs one.
+
+Cross-department theme charts come from the same script:
+`python scripts/open_fiscal/charts.py --theme <name> [--check]` reads
+`data/open-fiscal/themes/<name>.json` (a column, the values to add up, and a
+kind: amount, count, share or ratio) and draws the combined total for the
+departments with every year, plus a ranking of departments.

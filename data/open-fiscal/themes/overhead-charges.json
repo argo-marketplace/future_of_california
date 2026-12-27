@@ -1,0 +1,8 @@
+{
+ "title": "Departmental Services Charges (Central Overhead)",
+ "column": "account_category_1",
+ "values": [
+  "Departmental Services"
+ ],
+ "kind": "amount"
+}

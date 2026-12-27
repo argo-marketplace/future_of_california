@@ -1,0 +1,8 @@
+{
+ "title": "Debt Service",
+ "column": "account_category_1",
+ "values": [
+  "Debt Service"
+ ],
+ "kind": "amount"
+}

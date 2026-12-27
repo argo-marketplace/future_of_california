@@ -1,0 +1,11 @@
+{
+ "title": "Federal Pandemic Relief Funds",
+ "column": "fund_description_1",
+ "values": [
+  "CORONAVIRUS FISCAL RECOVERY FD",
+  "Coronavirus Relief Fund",
+  "Coronavirus Fiscal Recovery Fd"
+ ],
+ "kind": "amount",
+ "rank_year": "sum"
+}

@@ -1,0 +1,19 @@
+{
+ "title": "Staff Benefits per Salary Dollar",
+ "column": "account_category_1",
+ "values": [
+  "Staff Benefits"
+ ],
+ "kind": "ratio",
+ "denominator": {
+  "column": "account_category_1",
+  "values": [
+   "Salaries & Wages"
+  ]
+ },
+ "percent": false,
+ "ylabel": "dollars per salary dollar",
+ "top_title": "Staff Benefits per Salary Dollar: Highest, FY25",
+ "min_base": 20000000.0,
+ "note_top": "Departments with at least $20 million in salaries in FY25."
+}

@@ -9,6 +9,9 @@ Usage: python scripts/open_fiscal/charts.py              (every department)
                                                           overview charts)
        python scripts/open_fiscal/charts.py --csu        (only the CSU
                                                           campuses charts)
+       python scripts/open_fiscal/charts.py --theme NAME (a cross-department
+                                                          post's charts, from
+                                                          data/open-fiscal/themes/NAME.json)
 
 Reads only data/open-fiscal/departments/<slug>/by_fy*.csv (written by pull.py)
 and writes PNGs to content/california-counts/images/, so every chart in a post
@@ -36,6 +39,7 @@ matplotlib.
 """
 import argparse
 import csv
+import json
 import sys
 import textwrap
 from pathlib import Path
@@ -478,6 +482,145 @@ def csu(out):
     return found
 
 
+# ------------------------------------------------------------------- themes
+
+THEMES = Path("data/open-fiscal/themes")
+
+
+def theme_measure(spec, slug):
+    """One department's yearly figure for a theme spec, in dollars (or a count).
+
+    spec["kind"] is "amount" (sum of the matching lines), "count" (their
+    transaction count), "share" (matching lines over the department total), or
+    "ratio" (matching lines over spec["denominator"], another column/values pair).
+    A spec can instead name "period": a list of accounting periods (1 is July)
+    whose spending is measured against the year's total.
+    """
+    years = list(range(spec.get("start", 2019), 2026))
+    if "period" in spec:
+        d = load(slug, "by_period")
+        tot = d.groupby("fiscal_year_begin")["sum"].sum().reindex(years)
+        part = d[d["accounting_period"].isin(spec["period"])].groupby(
+            "fiscal_year_begin")["sum"].sum().reindex(years, fill_value=0.0)
+        return part.where(tot.notna()), tot
+
+    def pick(column, values, field="sum"):
+        if column == "*total*":  # the department's own yearly total or count
+            t = load(slug).set_index("fiscal_year_begin")[field]
+            return t.reindex(years)
+        path = DATA / slug / f"by_fy_{column}.csv"
+        if not path.exists():
+            return pd.Series(float("nan"), index=years)
+        d = pd.read_csv(path, keep_default_na=False)
+        have = set(d["fiscal_year_begin"])
+        got = d[d[column].isin(values)].groupby("fiscal_year_begin")[field].sum()
+        return pd.Series([got.get(y, 0.0) if y in have else float("nan") for y in years], index=years)
+
+    field = "count" if spec.get("kind") == "count" else "sum"
+    num = pick(spec["column"], spec["values"], field)
+    if spec.get("kind") == "ratio":
+        den = pick(spec["denominator"]["column"], spec["denominator"]["values"])
+    else:
+        den = totals(slug).reindex(years)
+    return num, den
+
+
+def theme(name, out):
+    """Charts for a cross-department post, from data/open-fiscal/themes/<name>.json."""
+    spec = json.loads((THEMES / f"{name}.json").read_text())
+    years = list(range(spec.get("start", 2019), 2026))
+    labels = [fy(y) for y in years]
+    xs = list(range(len(years)))
+    have = sorted(p.name for p in DATA.iterdir() if (p / "by_fy.csv").exists())
+    nm = names()
+    num, den = {}, {}
+    for s in have:
+        num[s], den[s] = theme_measure(spec, s)
+    num, den = pd.DataFrame(num).T, pd.DataFrame(den).T
+    full = [s for s in have if num.loc[s].notna().all()]
+    kind = spec.get("kind", "amount")
+    per = kind in ("share", "ratio") or "period" in spec
+    comb_num, comb_den = num.loc[full].sum(), den.loc[full].sum()
+    combined = comb_num / comb_den if per else comb_num
+    found = {"departments_in_combined": pd.Series({"count": len(full)}), "combined": combined,
+             "numerator_combined": comb_num, "denominator_combined": comb_den}
+    prefix = f"theme_{name.replace('-', '_')}"
+
+    fig, ax = axes(f"{spec['title']}, {len(full)} Departments Combined, {span(years)}")
+    if per:
+        vals = (combined * (100 if spec.get("percent", True) else 1)).tolist()
+        ax.bar(xs, vals, width=0.6, color=BLUE)
+        unit = "%" if spec.get("percent", True) else ""
+        for x, v in zip(xs, vals):
+            ax.text(x, v, f"{v:,.1f}{unit}" if unit else f"${v:,.2f}", ha="center",
+                    va="bottom", fontsize=9, color=INK)
+        ax.set_ylabel(spec.get("ylabel", "percent"))
+        ax.set_ylim(0, max(vals) * 1.15)
+    elif kind == "count":
+        ax.bar(xs, (combined / 1e6).tolist(), width=0.6, color=BLUE)
+        for x, v in zip(xs, combined):
+            ax.text(x, v / 1e6, f"{v / 1e6:,.1f}M", ha="center", va="bottom", fontsize=9, color=INK)
+        ax.set_ylabel("transactions, millions")
+        ax.set_ylim(0, combined.max() / 1e6 * 1.15)
+    else:
+        scale, unit = unit_for(combined.values)
+        ax.bar(xs, combined / scale, width=0.6, color=BLUE)
+        ax.set_ylabel(f"$ {unit}")
+        ax.axhline(0, color=MUTED, linewidth=0.8)
+        lo, hi = ax.get_ylim()
+        ax.set_ylim(min(lo, 0), hi * 1.08)
+        bar_labels(ax, xs, combined.values, scale)
+    ax.set_xticks(xs, labels)
+    save(fig, out / f"{prefix}_total.png", spec.get("note_total",
+         "Departments with files for every year shown. Totals may miss small lines in large departments."))
+
+    last = years[-1]
+    when = spec.get("rank_year", last)  # a year, or "sum" for the total over all years
+    if per:
+        pool = [s for s in have if pd.notna(num.loc[s, last]) and den.loc[s, last] > spec.get("min_base", 1e6)]
+        rank = (num.loc[pool, last] / den.loc[pool, last]).dropna()
+        if "max_value" in spec:  # shares above this come from net totals shrunk by offsets
+            rank = rank[rank <= spec["max_value"]]
+        rank = rank * (100 if spec.get("percent", True) else 1)
+    elif when == "sum":
+        rank = num.sum(axis=1, min_count=1).dropna()
+    else:
+        rank = num[when].dropna()
+    rank = rank.sort_values(ascending=spec.get("ascending", False)).head(spec.get("top", 15))[::-1]
+    found["top"] = rank
+    fig, ax = plt.subplots(figsize=(8, 5.6))
+    default = (f"{spec['title']}: Top Departments, {span(years)} Combined" if when == "sum"
+               else f"{spec['title']}: Top Departments, {fy(when)}")
+    ax.set_title(textwrap.fill(spec.get("top_title", default), 46), pad=12)
+    if per or kind == "count":
+        vals, scale, unit = rank.values, 1, ""
+    else:
+        scale, unit = unit_for(rank.values)
+        vals = rank.values / scale
+    ax.barh(range(len(rank)), vals, color=[BLUE if v >= 0 else ORANGE for v in vals], height=0.7)
+    ax.set_yticks(range(len(rank)), [textwrap.shorten(nm.get(s, s), 46) for s in rank.index], fontsize=8.5)
+    ax.xaxis.grid(True, color=GRID, linewidth=0.8)
+    ax.set_axisbelow(True)
+    for side in ("top", "right", "left"):
+        ax.spines[side].set_visible(False)
+    ax.tick_params(length=0)
+    pct = per and spec.get("percent", True)
+    ax.set_xlabel(spec.get("top_xlabel", "percent" if pct else ("transactions" if kind == "count"
+                  else (spec.get("ylabel", "ratio") if per else f"$ {unit}"))))
+    for i, v in enumerate(vals):
+        mixed = scale == 1e9 and min(abs(x) for x in vals) < 0.1  # small bars would read $0.0
+        txt = (f"{v:,.1f}%" if pct else f"{v:,.2f}" if per else f"{v:,.0f}" if kind == "count"
+               else (money(v * scale, 1e6, "M") if mixed and abs(v) < 1 else
+                     money(v * scale, scale, "B") if mixed else money(v * scale, scale)))
+        ax.text(v, i, " " + txt, va="center", ha="left" if v >= 0 else "right", fontsize=8, color=INK)
+    lo, hi = ax.get_xlim()
+    ax.set_xlim(min(lo, 0), hi * 1.15)
+    save(fig, out / f"{prefix}_top.png", spec.get("note_top"))
+    found["by_department"] = (num if not per else num / den)
+    found["numerator_by_department"] = num
+    return found
+
+
 # ------------------------------------------------------------------------ main
 
 def main(argv):
@@ -489,8 +632,29 @@ def main(argv):
                     help="draw only the series overview charts (series_*.png)")
     ap.add_argument("--csu", action="store_true",
                     help="draw only the CSU campuses charts (csu_*.png)")
+    ap.add_argument("--theme", metavar="NAME",
+                    help="draw a cross-department post's charts from data/open-fiscal/themes/NAME.json")
     args = ap.parse_args(argv)
     style()
+    if args.theme:
+        found = theme(args.theme, args.out)
+        if args.check:
+            pd.set_option("display.width", 250)
+            nm = names()
+            for key, frame in found.items():
+                print(f"-- {key}")
+                if isinstance(frame, pd.DataFrame):
+                    f = frame.copy()
+                    f.index = [nm.get(i, i) for i in f.index]
+                    f.columns = [fy(c) for c in f.columns]
+                    f = f.dropna(how="all")
+                    f = f.reindex(f.abs().max(axis=1).sort_values(ascending=False).index)
+                    print((f if "numerator" not in key and f.abs().max().max() < 100
+                           else f / 1e6).round(3 if f.abs().max().max() < 100 else 1).to_string())
+                else:
+                    f = frame.rename(index=lambda i: nm.get(i, i) if isinstance(i, str) else fy(i))
+                    print((f / 1e6 if f.abs().max() > 1e4 else f).round(3).to_string())
+        return
     if args.series or args.csu:
         found = series(args.out) if args.series else csu(args.out)
         if args.check:

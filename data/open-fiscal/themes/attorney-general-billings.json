@@ -1,0 +1,8 @@
+{
+ "title": "Legal Services Billed by the Attorney General",
+ "column": "account_description_1",
+ "values": [
+  "Legal - Attorney General"
+ ],
+ "kind": "amount"
+}
