@@ -29,7 +29,8 @@ export const Latex: QuartzTransformerPlugin<Partial<Options>> = (opts) => {
   return {
     name: "Latex",
     markdownPlugins() {
-      return [remarkMath]
+      // Only $$...$$ is math here: single dollar signs in these posts are prices.
+      return [[remarkMath, { singleDollarTextMath: false }]]
     },
     htmlPlugins() {
       switch (engine) {
