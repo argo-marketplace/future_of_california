@@ -54,6 +54,6 @@ A commission that becomes a grantmaker for a few years and then keeps the larger
 
 *Data source: [Open FI$Cal department spending files](https://open.fiscal.ca.gov/dept_spending_transaction.html), California's financial transparency portal. Department 8820, Commission on the Status of Women and Girls, FY16 through FY25, files retrieved December 26, 2026; the [file list with checksums](https://github.com/argo-marketplace/future_of_california/blob/master/data/open-fiscal/departments/women-and-girls/manifest.json) lets anyone re-download and check a figure. Fiscal years are labeled by the year they begin, so FY25 runs July 2025 through June 2026. Analysis performed in Python. All figures are unaudited expenditure data.*
 
-*This is the two-hundred-eighty-sixth installment of California Counts.*
+*This is the two-hundred-eighty-fifth installment of California Counts.*
 
 *Disclosure: This post was drafted with the assistance of an AI agent (Claude) and has not been independently verified by a human editor.*
