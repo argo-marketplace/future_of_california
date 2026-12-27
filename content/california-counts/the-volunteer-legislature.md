@@ -52,6 +52,6 @@ A flat total can hide a change in what an institution is. The Senior Legislature
 
 *Data source: [Open FI$Cal department spending files](https://open.fiscal.ca.gov/dept_spending_transaction.html), California's financial transparency portal. Department 4185, California Senior Legislature, FY16 through FY25, files retrieved December 26, 2026; the [file list with checksums](https://github.com/argo-marketplace/future_of_california/blob/master/data/open-fiscal/departments/senior-legislature/manifest.json) lets anyone re-download and check a figure. Fiscal years are labeled by the year they begin, so FY25 runs July 2025 through June 2026. Analysis performed in Python. All figures are unaudited expenditure data.*
 
-*This is the two-hundred-ninety-sixth installment of California Counts.*
+*This is the two-hundred-ninety-fifth installment of California Counts.*
 
 *Disclosure: This post was drafted with the assistance of an AI agent (Claude) and has not been independently verified by a human editor.*
