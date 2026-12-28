@@ -1,6 +1,6 @@
 ---
 title: "California Counts: What the Ledgers Add Up To"
-date: 2026-12-26
+date: 2026-12-28
 tags:
   - spending
   - open-fiscal
@@ -11,9 +11,9 @@ tags:
 
 # What the Ledgers Add Up To
 
-## After 301 installments and 169 department ledgers, the clearest pattern is a state that spends more of its money through grants and contracts than through its own staff
+## After 343 installments, 169 department ledgers and 42 readings across them, the clearest pattern is a state that spends more of its money through grants and contracts than through its own staff
 
-California Counts began with one office, the Governor's, and a question about what a public checkbook could show a curious reader with an evening to spare. Three hundred one installments later, the series has read the ledger of nearly every department that publishes spending files in Open FI$Cal: 169 business units in 145 posts, each with its own charts, alongside 156 pieces on topics from groundwater to bail. This installment closes that survey. It puts the ledgers side by side, using the same saved totals the individual posts drew on, and asks what they show together that none of them shows alone.
+California Counts began with one office, the Governor's, and a question about what a public checkbook could show a curious reader with an evening to spare. Three hundred forty-three installments later, the series has read the ledger of nearly every department that publishes spending files in Open FI$Cal: 169 business units in 145 posts, each with its own charts, alongside 156 pieces on topics from groundwater to bail and 42 that follow one account or fund across every department. This installment closes that survey. It puts the ledgers side by side, using the same saved totals the individual posts drew on, and asks what they show together that none of them shows alone.
 
 ## What the Series Has Covered
 
@@ -22,6 +22,8 @@ The department posts read the yearly spending downloads Open FI$Cal publishes fo
 They range from the very large to the very small. The Department of Health Care Services, which runs Medi-Cal, recorded $192.3 billion in FY25 ([[twice-the-medi-cal-in-six-years|Twice the Medi-Cal in Six Years]]). The California Senior Legislature recorded about $0.2 million ([[the-volunteer-legislature|The Volunteer Legislature]]). Between them sit regulators paid by the industries they license, conservancies that mostly write grants, agency secretaries' offices that briefly moved billions, and a few offices whose ledgers say almost nothing about what they bought.
 
 The other 156 installments are topical pieces. They draw on other public sources, carry no charts, and cover subjects that no single department ledger can answer, such as housing production, pensions or wildfire risk. Their most common topics, by tag, are infrastructure, workforce, climate, labor and housing.
+
+The last 42 installments turn the survey sideways. Each takes one line of the books, such as overtime, rent, debt service or the General Fund, and reads it in every department at once, with a chart of the combined total and a ranking of the departments that carry it. They cover personnel costs, contracts, technology and buildings, everyday operating costs, money paid out to others, and the shape of the books themselves.
 
 ## The Combined Ledger
 
@@ -49,6 +51,12 @@ Read 169 ledgers and certain shapes repeat. Some departments post most of a year
 
 The ledgers also differ in how much they explain. Across the 133 units, about 25.2% of FY19 spending had no program code, and about 13.9% of FY25. Some ledgers are close to empty: every transaction of the Office of Data and Innovation leaves the account and program fields blank ([[the-blank-ledger|The Blank Ledger]]), and almost all of the Lottery's spending runs through one interface account ([[the-lotterys-one-line-ledger|The Lottery's One-Line Ledger]]). Others are enormous for their size: the Department of Insurance posted 15.4 million entries in one year ([[the-regulator-in-fifteen-million-rows|The Regulator in Fifteen Million Rows]]).
 
+## What the Cross-Department Readings Found
+
+Read one line across every department and the answer is usually that a few departments carry it. Three departments recorded about 89% of overtime pay in FY25 ([[the-overtime-map|The Overtime Map]]). External consulting grew from $12.4 billion to $28.4 billion, but Developmental Services was about two thirds of it, and without that department and Social Services the rest barely grew ([[consulting-minus-the-care|Consulting, Minus the Care]]). Four departments took about 85% of the General Fund's $100.4 billion increase ([[the-general-funds-big-four|The General Fund's Big Four]]), and Health Care Services went from about half of the federal money in these ledgers to about three quarters ([[three-of-every-four-federal-dollars|Three of Every Four Federal Dollars]]). The Department of Education wrote about 68.3% of the FY25 grants to other governments ([[checks-to-other-governments|Checks to Other Governments]]).
+
+The same readings show how much of a statewide line can be one department's bookkeeping. Recorded purchases of drugs and medical supplies fell by about three quarters after FY20 because one department's pandemic buying stopped ([[the-medical-supply-cliff|The Medical Supply Cliff]]). Central overhead charges rose about 36%, and nearly all of them were matched by negative entries in the same books ([[the-charges-that-cancel|The Charges That Cancel]]). The drop in spending with no program code, from about 25.2% to 13.9%, is almost all the Employment Development Department getting smaller ([[the-uncoded-share|The Uncoded Share]]). And in FY25, 29 units, mostly UC, the CSU campuses, the Lottery and the State Fund, recorded $22.0 billion in a single account that says nothing about what was bought ([[one-account-twenty-two-billion|One Account, Twenty-Two Billion]]).
+
 ## The Tension: A Transparency Tool, Read at Scale
 
 The critical read is that the combined ledger describes a state that increasingly acts through other hands. Half of these units' spending is now grants to other governments and organizations, contracts have outgrown payroll, and the General Fund carries a larger share as federal money recedes from its pandemic peak. In each case the state's own books show the payment and stop there, so the public can see how much left Sacramento and very little about what it bought.
@@ -57,14 +65,14 @@ The generous read is that this is what a large state government is supposed to l
 
 ## What the Data Doesn't Show
 
-These figures are unaudited, accounting-level totals of inputs, not results. Adding departments together counts money twice wherever one department pays another, so the combined totals are a rough measure of activity, not the state budget. Open FI$Cal covers about 79% of the state's budgetary spending, by its own description, and several of the largest departments, including Caltrans, Corrections, Motor Vehicles and Water Resources, do not publish department spending files there, so they are not in these sums. A handful of units that do publish files are not in the series either: five water and Delta bodies, and a dozen that are defunct or nearly empty. Account and program labels are truncated and sometimes change meaning between years. The 156 topical installments rely on other sources and have not been checked against these files. Every installment in the series was drafted with an AI agent, and none has been independently verified by a human editor.
+These figures are unaudited, accounting-level totals of inputs, not results. Adding departments together counts money twice wherever one department pays another, so the combined totals are a rough measure of activity, not the state budget. Open FI$Cal covers about 79% of the state's budgetary spending, by its own description, and several of the largest departments, including Caltrans, Corrections, Motor Vehicles and Water Resources, do not publish department spending files there, so they are not in these sums. A handful of units that do publish files are not in the series either: five water and Delta bodies, and a dozen that are defunct or nearly empty. Account and program labels are truncated and sometimes change meaning between years. The 156 topical installments rely on other sources and have not been checked against these files. The 42 cross-department readings use the same saved totals, which keep each column's 60 largest values per department and year, so small lines inside large departments can be missing from them. Every installment in the series was drafted with an AI agent, and none has been independently verified by a human editor.
 
-Three hundred one installments in, the most durable finding may be about the checkbook itself. It is possible, with patience and a laptop, to read almost every major department's spending from public files, and it is still very hard to learn from those files what the spending did.
+Three hundred forty-three installments in, the most durable finding may be about the checkbook itself. It is possible, with patience and a laptop, to read almost every major department's spending from public files, and it is still very hard to learn from those files what the spending did.
 
 ---
 
 *Data source: [Open FI$Cal department spending files](https://open.fiscal.ca.gov/dept_spending_transaction.html), California's financial transparency portal. Combined totals cover the 133 business units with files for every year from FY19 through FY25, as saved in the repo's [department aggregates](https://github.com/argo-marketplace/future_of_california/tree/master/data/open-fiscal/departments), each with a file list and checksums; files retrieved December 12, 25 and 26, 2026. Fiscal years are labeled by the year they begin, so FY25 runs July 2025 through June 2026. Analysis performed in Python. All figures are unaudited expenditure data.*
 
-*This is the three-hundred-second installment of California Counts.*
+*This is the three-hundred-forty-fourth installment of California Counts.*
 
 *Disclosure: This post was drafted with the assistance of an AI agent (Claude) and has not been independently verified by a human editor.*

@@ -60,6 +60,6 @@ A field left blank costs nothing to the department and something to every outsid
 
 *Data source: [Open FI$Cal department spending files](https://open.fiscal.ca.gov/dept_spending_transaction.html), California's financial transparency portal, as saved in the repo's [department aggregates](https://github.com/argo-marketplace/future_of_california/tree/master/data/open-fiscal/departments), each with a file list and checksums; files retrieved December 12, 25 and 26, 2026. This post's measure is defined in [its theme file](https://github.com/argo-marketplace/future_of_california/blob/master/data/open-fiscal/themes/blank-program-codes.json). Fiscal years are labeled by the year they begin, so FY25 runs July 2025 through June 2026. Analysis performed in Python. All figures are unaudited expenditure data.*
 
-*This is the three-hundred-forty-fourth installment of California Counts.*
+*This is the three-hundred-forty-third installment of California Counts.*
 
 *Disclosure: This post was drafted with the assistance of an AI agent (Claude) and has not been independently verified by a human editor.*
