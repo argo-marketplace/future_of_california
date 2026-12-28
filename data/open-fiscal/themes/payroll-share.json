@@ -1,0 +1,13 @@
+{
+ "title": "Salaries and Benefits as a Share of Spending",
+ "column": "account_category_1",
+ "values": [
+  "Salaries & Wages",
+  "Staff Benefits"
+ ],
+ "kind": "share",
+ "top_title": "Salaries and Benefits as a Share of Spending: Highest, FY25",
+ "min_base": 50000000.0,
+ "max_value": 1.05,
+ "note_top": "Departments spending at least $50 million in FY25. Shares above 105% are left out."
+}

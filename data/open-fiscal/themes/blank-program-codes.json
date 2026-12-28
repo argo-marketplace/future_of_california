@@ -1,0 +1,12 @@
+{
+ "title": "Spending With No Program Code",
+ "column": "program_description",
+ "values": [
+  ""
+ ],
+ "kind": "share",
+ "top_title": "Share of Spending With No Program Code: Highest, FY25",
+ "min_base": 50000000.0,
+ "max_value": 1.05,
+ "note_top": "Departments spending at least $50 million in FY25."
+}

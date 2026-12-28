@@ -1,0 +1,11 @@
+{
+ "title": "General Fund Share of Spending",
+ "column": "fund_group_1",
+ "values": [
+  "General Fund"
+ ],
+ "kind": "share",
+ "top_title": "General Fund Share of Spending: Largest Departments by GF, FY25",
+ "min_base": 500000000.0,
+ "note_top": "Departments spending at least $500 million in FY25."
+}

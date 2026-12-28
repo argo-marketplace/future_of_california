@@ -1,0 +1,8 @@
+{
+ "title": "Spending Recorded Only in the Interface Account",
+ "column": "account_description_1",
+ "values": [
+  "SCO Inbound Interface Dept Exp"
+ ],
+ "kind": "amount"
+}

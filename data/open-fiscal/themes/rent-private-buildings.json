@@ -1,0 +1,8 @@
+{
+ "title": "Rent Paid for Privately Owned Buildings",
+ "column": "account_description_1",
+ "values": [
+  "Rent -Bldgs&Grounds(Non State)"
+ ],
+ "kind": "amount"
+}

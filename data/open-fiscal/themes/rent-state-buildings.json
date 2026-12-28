@@ -1,0 +1,8 @@
+{
+ "title": "Rent Paid for State-Owned Buildings",
+ "column": "account_description_1",
+ "values": [
+  "Rent - Bldgs & Grounds (State)"
+ ],
+ "kind": "amount"
+}

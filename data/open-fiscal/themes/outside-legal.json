@@ -1,0 +1,10 @@
+{
+ "title": "Outside Legal Services and Attorney Fees",
+ "column": "account_description_1",
+ "values": [
+  "Legal - Other Than Attorney Ge",
+  "Legal - Attorney Fees",
+  "Attorney Pymts - IRC 6045(f)"
+ ],
+ "kind": "amount"
+}

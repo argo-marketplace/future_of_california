@@ -1,0 +1,8 @@
+{
+ "title": "Exempt and Statutory Employee Earnings",
+ "column": "account_sub_category",
+ "values": [
+  "Exempt & Statutory Employees"
+ ],
+ "kind": "amount"
+}
